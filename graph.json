@@ -1,0 +1,2763 @@
+{
+ "generated": "2026-12-16",
+ "nodes": [
+  {
+   "slug": "ai-workload-onboarding",
+   "type": "Workflow",
+   "path": "pages/workflows/ai-workload-onboarding.md",
+   "tags": [
+    "workflow",
+    "ai",
+    "gpu",
+    "kubernetes",
+    "platform"
+   ],
+   "sources": [
+    "cncf-survey-2025",
+    "cncf-heterogeneous",
+    "cncf-k8s-ready-for-ai",
+    "k8s-wg-device-management",
+    "otel-genai",
+    "finops-2026",
+    "ai-sre-market-map",
+    "cncf-meta-kargo",
+    "cncf-platform-maturity"
+   ]
+  },
+  {
+   "slug": "application-lifecycle",
+   "type": "Workflow",
+   "path": "pages/workflows/application-lifecycle.md",
+   "tags": [
+    "workflow",
+    "lifecycle",
+    "catalog"
+   ],
+   "sources": [
+    "platformeng-maturity-2026",
+    "backstage-docs",
+    "argocd-docs",
+    "kargo-docs",
+    "cncf-meta-kargo",
+    "finops-2026",
+    "cncf-platform-maturity",
+    "emergen-platform-market",
+    "aws-devops-agent-ga",
+    "gcp-cloud-assist",
+    "azure-sre-agent"
+   ]
+  },
+  {
+   "slug": "backup-and-recovery",
+   "type": "Workflow",
+   "path": "pages/workflows/backup-and-recovery.md",
+   "tags": [
+    "workflow",
+    "reliability"
+   ],
+   "sources": [
+    "velero-docs",
+    "sre-book",
+    "k8s-docs",
+    "cncf-heterogeneous",
+    "finops-2026"
+   ]
+  },
+  {
+   "slug": "capacity-planning",
+   "type": "Workflow",
+   "path": "pages/workflows/capacity-planning.md",
+   "tags": [
+    "workflow",
+    "cost",
+    "kubernetes"
+   ],
+   "sources": [
+    "cncf-heterogeneous",
+    "cncf-survey-2025",
+    "cncf-k8s-ready-for-ai",
+    "k8s-wg-device-management",
+    "finops-2026",
+    "k8s-docs"
+   ]
+  },
+  {
+   "slug": "change-management",
+   "type": "Workflow",
+   "path": "pages/workflows/change-management.md",
+   "tags": [
+    "workflow",
+    "lifecycle",
+    "gitops"
+   ],
+   "sources": [
+    "argocd-docs",
+    "kargo-docs",
+    "cncf-meta-kargo",
+    "kyverno-docs",
+    "backstage-docs",
+    "aws-devops-agent-ga",
+    "platformeng-maturity-2026"
+   ]
+  },
+  {
+   "slug": "cluster-provisioning",
+   "type": "Workflow",
+   "path": "pages/workflows/cluster-provisioning.md",
+   "tags": [
+    "workflow",
+    "infrastructure-as-code",
+    "kubernetes",
+    "platform"
+   ],
+   "sources": [
+    "k8s-docs",
+    "terraform-docs",
+    "crossplane-docs",
+    "cncf-survey-2025",
+    "cncf-heterogeneous",
+    "platformeng-maturity-2026",
+    "k8s-wg-device-management",
+    "emergen-platform-market"
+   ]
+  },
+  {
+   "slug": "cost-management",
+   "type": "Workflow",
+   "path": "pages/workflows/cost-management.md",
+   "tags": [
+    "workflow",
+    "finops",
+    "cost",
+    "lifecycle"
+   ],
+   "sources": [
+    "finops-2026",
+    "finops-framework",
+    "emergen-platform-market",
+    "ai-sre-market-map",
+    "traversal-series-b",
+    "cncf-survey-2025"
+   ]
+  },
+  {
+   "slug": "deprecation-and-decommission",
+   "type": "Workflow",
+   "path": "pages/workflows/deprecation-and-decommission.md",
+   "tags": [
+    "workflow",
+    "lifecycle",
+    "cost"
+   ],
+   "sources": [
+    "backstage-docs",
+    "platformeng-maturity-2026",
+    "finops-2026",
+    "argocd-docs",
+    "k8s-docs"
+   ]
+  },
+  {
+   "slug": "incident-response",
+   "type": "Workflow",
+   "path": "pages/workflows/incident-response.md",
+   "tags": [
+    "workflow",
+    "incident",
+    "sre",
+    "aiops"
+   ],
+   "sources": [
+    "datadog-bits-sre",
+    "datadog-sre-page",
+    "resolve-sre1",
+    "traversal-series-b",
+    "aws-devops-agent-ga",
+    "gcp-cloud-assist",
+    "azure-sre-agent",
+    "kubesense-ai-sre",
+    "ai-sre-market-map",
+    "splunk-downtime",
+    "sre-book",
+    "dynatrace-davis",
+    "pagerduty-aiops"
+   ]
+  },
+  {
+   "slug": "observability-onboarding",
+   "type": "Workflow",
+   "path": "pages/workflows/observability-onboarding.md",
+   "tags": [
+    "workflow",
+    "observability",
+    "sre",
+    "telemetry"
+   ],
+   "sources": [
+    "otel-docs",
+    "otel-genai",
+    "prometheus-docs",
+    "sre-book",
+    "datadog-bits-sre",
+    "cncf-survey-2025",
+    "platformeng-maturity-2026",
+    "dynatrace-davis",
+    "aws-devops-agent-ga",
+    "ai-sre-market-map"
+   ]
+  },
+  {
+   "slug": "platform-upgrade",
+   "type": "Workflow",
+   "path": "pages/workflows/platform-upgrade.md",
+   "tags": [
+    "workflow",
+    "upgrade",
+    "kubernetes",
+    "lifecycle",
+    "reliability"
+   ],
+   "sources": [
+    "k8s-docs",
+    "k8s-wg-device-management",
+    "cncf-heterogeneous",
+    "cncf-k8s-ready-for-ai",
+    "cncf-meta-kargo",
+    "platformeng-maturity-2026"
+   ]
+  },
+  {
+   "slug": "provision-a-new-service",
+   "type": "Workflow",
+   "path": "pages/workflows/provision-a-new-service.md",
+   "tags": [
+    "workflow",
+    "lifecycle",
+    "portal",
+    "gitops",
+    "developer-experience"
+   ],
+   "sources": [
+    "platformeng-maturity-2026",
+    "backstage-docs",
+    "backstage-mcp-actions",
+    "argocd-docs",
+    "kyverno-docs",
+    "cncf-platform-maturity",
+    "otel-genai",
+    "aws-devops-agent-ga",
+    "gcp-cloud-assist",
+    "azure-sre-agent",
+    "emergen-platform-market"
+   ]
+  },
+  {
+   "slug": "secrets-and-workload-identity",
+   "type": "Workflow",
+   "path": "pages/workflows/secrets-and-workload-identity.md",
+   "tags": [
+    "workflow",
+    "security",
+    "secrets",
+    "identity",
+    "policy"
+   ],
+   "sources": [
+    "vault-docs",
+    "kyverno-docs",
+    "k8s-docs",
+    "aws-devops-agent-ga",
+    "gcp-cloud-assist",
+    "azure-sre-agent",
+    "k8s-wg-device-management"
+   ]
+  },
+  {
+   "slug": "aiops",
+   "type": "Capability",
+   "path": "pages/capabilities/aiops.md",
+   "tags": [
+    "capability",
+    "aiops",
+    "ai",
+    "sre",
+    "observability"
+   ],
+   "sources": [
+    "datadog-bits-sre",
+    "resolve-sre1",
+    "aws-devops-agent-ga",
+    "gcp-cloud-assist",
+    "azure-sre-agent",
+    "ai-sre-market-map",
+    "dynatrace-davis",
+    "pagerduty-aiops",
+    "kubesense-ai-sre",
+    "traversal-series-b"
+   ]
+  },
+  {
+   "slug": "finops",
+   "type": "Capability",
+   "path": "pages/capabilities/finops.md",
+   "tags": [
+    "capability",
+    "finops",
+    "cost",
+    "lifecycle"
+   ],
+   "sources": [
+    "finops-framework",
+    "finops-2026",
+    "ai-sre-market-map",
+    "emergen-platform-market"
+   ]
+  },
+  {
+   "slug": "gitops",
+   "type": "Capability",
+   "path": "pages/capabilities/gitops.md",
+   "tags": [
+    "capability",
+    "gitops",
+    "lifecycle",
+    "kubernetes"
+   ],
+   "sources": [
+    "argocd-docs",
+    "kargo-docs",
+    "cncf-meta-kargo",
+    "platformeng-maturity-2026",
+    "kyverno-docs"
+   ]
+  },
+  {
+   "slug": "golden-path",
+   "type": "Capability",
+   "path": "pages/capabilities/golden-path.md",
+   "tags": [
+    "capability",
+    "developer-experience",
+    "telemetry"
+   ],
+   "sources": [
+    "backstage-docs",
+    "cncf-platform-maturity",
+    "platformeng-maturity-2026",
+    "kyverno-docs",
+    "argocd-docs",
+    "backstage-mcp-actions"
+   ]
+  },
+  {
+   "slug": "infrastructure-as-code",
+   "type": "Capability",
+   "path": "pages/capabilities/infrastructure-as-code.md",
+   "tags": [
+    "capability",
+    "infrastructure-as-code",
+    "lifecycle"
+   ],
+   "sources": [
+    "terraform-docs",
+    "crossplane-docs",
+    "cncf-heterogeneous",
+    "platformeng-maturity-2026",
+    "aws-devops-agent-ga",
+    "emergen-platform-market"
+   ]
+  },
+  {
+   "slug": "internal-developer-platform",
+   "type": "Capability",
+   "path": "pages/capabilities/internal-developer-platform.md",
+   "tags": [
+    "capability",
+    "portal",
+    "catalog",
+    "developer-experience"
+   ],
+   "sources": [
+    "backstage-docs",
+    "backstage-mcp-actions",
+    "port-docs",
+    "platformeng-maturity-2026",
+    "cncf-platform-maturity",
+    "otel-genai",
+    "emergen-platform-market"
+   ]
+  },
+  {
+   "slug": "kubernetes-platform",
+   "type": "Capability",
+   "path": "pages/capabilities/kubernetes-platform.md",
+   "tags": [
+    "capability",
+    "kubernetes",
+    "platform"
+   ],
+   "sources": [
+    "k8s-docs",
+    "cncf-survey-2025",
+    "k8s-wg-device-management",
+    "cncf-heterogeneous",
+    "cncf-k8s-ready-for-ai",
+    "azure-sre-agent",
+    "emergen-platform-market"
+   ]
+  },
+  {
+   "slug": "observability",
+   "type": "Capability",
+   "path": "pages/capabilities/observability.md",
+   "tags": [
+    "capability",
+    "observability",
+    "telemetry"
+   ],
+   "sources": [
+    "otel-docs",
+    "prometheus-docs",
+    "sre-book",
+    "otel-genai",
+    "cncf-survey-2025",
+    "datadog-bits-sre",
+    "dynatrace-davis",
+    "ai-sre-market-map"
+   ]
+  },
+  {
+   "slug": "platform-engineering",
+   "type": "Capability",
+   "path": "pages/capabilities/platform-engineering.md",
+   "tags": [
+    "capability",
+    "platform",
+    "developer-experience"
+   ],
+   "sources": [
+    "cncf-platform-maturity",
+    "platformeng-maturity-2026",
+    "emergen-platform-market",
+    "finops-2026",
+    "backstage-docs",
+    "backstage-mcp-actions",
+    "cncf-meta-kargo"
+   ]
+  },
+  {
+   "slug": "service-mesh",
+   "type": "Capability",
+   "path": "pages/capabilities/service-mesh.md",
+   "tags": [
+    "capability",
+    "networking",
+    "security",
+    "observability"
+   ],
+   "sources": [
+    "istio-docs",
+    "linkerd-docs",
+    "k8s-docs",
+    "sre-book"
+   ]
+  },
+  {
+   "slug": "site-reliability-engineering",
+   "type": "Capability",
+   "path": "pages/capabilities/site-reliability-engineering.md",
+   "tags": [
+    "capability",
+    "sre",
+    "reliability"
+   ],
+   "sources": [
+    "sre-book",
+    "ai-sre-market-map",
+    "datadog-bits-sre",
+    "resolve-sre1",
+    "platformeng-maturity-2026",
+    "traversal-series-b"
+   ]
+  },
+  {
+   "slug": "argocd",
+   "type": "Tool",
+   "path": "pages/tools/argocd.md",
+   "tags": [
+    "tool",
+    "gitops",
+    "kubernetes",
+    "open-source"
+   ],
+   "sources": [
+    "argocd-docs",
+    "kargo-docs",
+    "cncf-meta-kargo",
+    "kyverno-docs"
+   ]
+  },
+  {
+   "slug": "backstage",
+   "type": "Tool",
+   "path": "pages/tools/backstage.md",
+   "tags": [
+    "tool",
+    "portal",
+    "catalog",
+    "open-source"
+   ],
+   "sources": [
+    "backstage-docs",
+    "backstage-mcp-actions",
+    "platformeng-maturity-2026",
+    "otel-genai"
+   ]
+  },
+  {
+   "slug": "crossplane",
+   "type": "Tool",
+   "path": "pages/tools/crossplane.md",
+   "tags": [
+    "tool",
+    "infrastructure-as-code",
+    "kubernetes",
+    "open-source"
+   ],
+   "sources": [
+    "crossplane-docs",
+    "terraform-docs",
+    "cncf-heterogeneous"
+   ]
+  },
+  {
+   "slug": "datadog",
+   "type": "Tool",
+   "path": "pages/tools/datadog.md",
+   "tags": [
+    "tool",
+    "observability",
+    "ai-sre",
+    "vendor"
+   ],
+   "sources": [
+    "datadog-bits-sre",
+    "datadog-sre-page",
+    "ai-sre-market-map",
+    "otel-genai"
+   ]
+  },
+  {
+   "slug": "hashicorp-vault",
+   "type": "Tool",
+   "path": "pages/tools/hashicorp-vault.md",
+   "tags": [
+    "tool",
+    "secrets",
+    "identity",
+    "security"
+   ],
+   "sources": [
+    "vault-docs",
+    "aws-devops-agent-ga"
+   ]
+  },
+  {
+   "slug": "kubernetes",
+   "type": "Tool",
+   "path": "pages/tools/kubernetes.md",
+   "tags": [
+    "tool",
+    "kubernetes",
+    "open-source"
+   ],
+   "sources": [
+    "k8s-docs",
+    "cncf-survey-2025",
+    "k8s-wg-device-management",
+    "cncf-k8s-ready-for-ai",
+    "argocd-docs"
+   ]
+  },
+  {
+   "slug": "kyverno",
+   "type": "Tool",
+   "path": "pages/tools/kyverno.md",
+   "tags": [
+    "tool",
+    "policy",
+    "security",
+    "kubernetes",
+    "open-source"
+   ],
+   "sources": [
+    "kyverno-docs",
+    "k8s-docs",
+    "argocd-docs"
+   ]
+  },
+  {
+   "slug": "opentelemetry",
+   "type": "Tool",
+   "path": "pages/tools/opentelemetry.md",
+   "tags": [
+    "tool",
+    "observability",
+    "telemetry",
+    "ai"
+   ],
+   "sources": [
+    "otel-docs",
+    "otel-genai",
+    "datadog-bits-sre"
+   ]
+  },
+  {
+   "slug": "prometheus-and-grafana",
+   "type": "Tool",
+   "path": "pages/tools/prometheus-and-grafana.md",
+   "tags": [
+    "tool",
+    "observability",
+    "open-source"
+   ],
+   "sources": [
+    "prometheus-docs",
+    "sre-book",
+    "datadog-bits-sre",
+    "finops-2026"
+   ]
+  },
+  {
+   "slug": "terraform",
+   "type": "Tool",
+   "path": "pages/tools/terraform.md",
+   "tags": [
+    "tool",
+    "infrastructure-as-code"
+   ],
+   "sources": [
+    "terraform-docs",
+    "aws-devops-agent-ga",
+    "cncf-meta-kargo"
+   ]
+  },
+  {
+   "slug": "aws",
+   "type": "Company",
+   "path": "pages/companies/aws.md",
+   "tags": [
+    "company",
+    "cloud",
+    "ai-sre"
+   ],
+   "sources": [
+    "aws-devops-agent-ga",
+    "kubesense-ai-sre",
+    "cncf-survey-2025",
+    "ai-sre-market-map"
+   ]
+  },
+  {
+   "slug": "dynatrace",
+   "type": "Company",
+   "path": "pages/companies/dynatrace.md",
+   "tags": [
+    "company",
+    "observability",
+    "ai-sre",
+    "vendor"
+   ],
+   "sources": [
+    "dynatrace-davis",
+    "ai-sre-market-map",
+    "datadog-bits-sre"
+   ]
+  },
+  {
+   "slug": "google-cloud",
+   "type": "Company",
+   "path": "pages/companies/google-cloud.md",
+   "tags": [
+    "company",
+    "cloud",
+    "ai-sre"
+   ],
+   "sources": [
+    "gcp-cloud-assist",
+    "sre-book",
+    "kubesense-ai-sre",
+    "otel-genai"
+   ]
+  },
+  {
+   "slug": "hashicorp",
+   "type": "Company",
+   "path": "pages/companies/hashicorp.md",
+   "tags": [
+    "company",
+    "infrastructure-as-code",
+    "security",
+    "vendor"
+   ],
+   "sources": [
+    "terraform-docs",
+    "vault-docs",
+    "finops-2026"
+   ]
+  },
+  {
+   "slug": "microsoft-azure",
+   "type": "Company",
+   "path": "pages/companies/microsoft-azure.md",
+   "tags": [
+    "company",
+    "cloud",
+    "ai-sre"
+   ],
+   "sources": [
+    "azure-sre-agent",
+    "kubesense-ai-sre",
+    "otel-genai"
+   ]
+  },
+  {
+   "slug": "pagerduty",
+   "type": "Company",
+   "path": "pages/companies/pagerduty.md",
+   "tags": [
+    "company",
+    "incident",
+    "aiops",
+    "vendor"
+   ],
+   "sources": [
+    "pagerduty-aiops",
+    "datadog-bits-sre",
+    "resolve-sre1"
+   ]
+  },
+  {
+   "slug": "port",
+   "type": "Company",
+   "path": "pages/companies/port.md",
+   "tags": [
+    "company",
+    "portal",
+    "vendor"
+   ],
+   "sources": [
+    "port-docs",
+    "backstage-docs",
+    "platformeng-maturity-2026"
+   ]
+  },
+  {
+   "slug": "red-hat",
+   "type": "Company",
+   "path": "pages/companies/red-hat.md",
+   "tags": [
+    "company",
+    "kubernetes",
+    "vendor",
+    "platform"
+   ],
+   "sources": [
+    "redhat-openshift",
+    "cncf-survey-2025",
+    "k8s-wg-device-management"
+   ]
+  },
+  {
+   "slug": "resolve-ai",
+   "type": "Company",
+   "path": "pages/companies/resolve-ai.md",
+   "tags": [
+    "company",
+    "ai-sre",
+    "funding"
+   ],
+   "sources": [
+    "resolve-sre1",
+    "splunk-downtime"
+   ]
+  },
+  {
+   "slug": "traversal",
+   "type": "Company",
+   "path": "pages/companies/traversal.md",
+   "tags": [
+    "company",
+    "ai-sre",
+    "funding"
+   ],
+   "sources": [
+    "traversal-series-b",
+    "splunk-downtime",
+    "resolve-sre1"
+   ]
+  },
+  {
+   "slug": "outlook-next-3-4-months",
+   "type": "Outlook",
+   "path": "pages/outlook/outlook-next-3-4-months.md",
+   "tags": [
+    "outlook",
+    "platform",
+    "ai"
+   ],
+   "sources": [
+    "cncf-survey-2025",
+    "platformeng-maturity-2026",
+    "cncf-meta-kargo",
+    "k8s-wg-device-management",
+    "otel-genai",
+    "backstage-mcp-actions",
+    "aws-devops-agent-ga",
+    "gcp-cloud-assist",
+    "azure-sre-agent",
+    "datadog-bits-sre",
+    "resolve-sre1",
+    "traversal-series-b",
+    "ai-sre-market-map",
+    "finops-2026",
+    "emergen-platform-market",
+    "cncf-heterogeneous"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "ai-workload-onboarding",
+   "type": "depends-on",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "ai-workload-onboarding",
+   "type": "uses",
+   "to": "kubernetes",
+   "resolved": true
+  },
+  {
+   "from": "ai-workload-onboarding",
+   "type": "follows",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "ai-workload-onboarding",
+   "type": "uses",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "ai-workload-onboarding",
+   "type": "uses",
+   "to": "capacity-planning",
+   "resolved": true
+  },
+  {
+   "from": "ai-workload-onboarding",
+   "type": "wikilink",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "ai-workload-onboarding",
+   "type": "wikilink",
+   "to": "kubernetes",
+   "resolved": true
+  },
+  {
+   "from": "ai-workload-onboarding",
+   "type": "wikilink",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "ai-workload-onboarding",
+   "type": "wikilink",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "ai-workload-onboarding",
+   "type": "wikilink",
+   "to": "capacity-planning",
+   "resolved": true
+  },
+  {
+   "from": "application-lifecycle",
+   "type": "depends-on",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "application-lifecycle",
+   "type": "uses",
+   "to": "backstage",
+   "resolved": true
+  },
+  {
+   "from": "application-lifecycle",
+   "type": "uses",
+   "to": "argocd",
+   "resolved": true
+  },
+  {
+   "from": "application-lifecycle",
+   "type": "follows",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "application-lifecycle",
+   "type": "follows",
+   "to": "deprecation-and-decommission",
+   "resolved": true
+  },
+  {
+   "from": "application-lifecycle",
+   "type": "wikilink",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "application-lifecycle",
+   "type": "wikilink",
+   "to": "backstage",
+   "resolved": true
+  },
+  {
+   "from": "application-lifecycle",
+   "type": "wikilink",
+   "to": "argocd",
+   "resolved": true
+  },
+  {
+   "from": "application-lifecycle",
+   "type": "wikilink",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "application-lifecycle",
+   "type": "wikilink",
+   "to": "deprecation-and-decommission",
+   "resolved": true
+  },
+  {
+   "from": "backup-and-recovery",
+   "type": "depends-on",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "backup-and-recovery",
+   "type": "uses",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "backup-and-recovery",
+   "type": "follows",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "backup-and-recovery",
+   "type": "wikilink",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "backup-and-recovery",
+   "type": "wikilink",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "backup-and-recovery",
+   "type": "wikilink",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "capacity-planning",
+   "type": "depends-on",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "capacity-planning",
+   "type": "uses",
+   "to": "cost-management",
+   "resolved": true
+  },
+  {
+   "from": "capacity-planning",
+   "type": "uses",
+   "to": "kubernetes",
+   "resolved": true
+  },
+  {
+   "from": "capacity-planning",
+   "type": "wikilink",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "capacity-planning",
+   "type": "wikilink",
+   "to": "cost-management",
+   "resolved": true
+  },
+  {
+   "from": "capacity-planning",
+   "type": "wikilink",
+   "to": "kubernetes",
+   "resolved": true
+  },
+  {
+   "from": "change-management",
+   "type": "depends-on",
+   "to": "gitops",
+   "resolved": true
+  },
+  {
+   "from": "change-management",
+   "type": "uses",
+   "to": "argocd",
+   "resolved": true
+  },
+  {
+   "from": "change-management",
+   "type": "uses",
+   "to": "kyverno",
+   "resolved": true
+  },
+  {
+   "from": "change-management",
+   "type": "follows",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "change-management",
+   "type": "wikilink",
+   "to": "gitops",
+   "resolved": true
+  },
+  {
+   "from": "change-management",
+   "type": "wikilink",
+   "to": "argocd",
+   "resolved": true
+  },
+  {
+   "from": "change-management",
+   "type": "wikilink",
+   "to": "kyverno",
+   "resolved": true
+  },
+  {
+   "from": "change-management",
+   "type": "wikilink",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "cluster-provisioning",
+   "type": "depends-on",
+   "to": "infrastructure-as-code",
+   "resolved": true
+  },
+  {
+   "from": "cluster-provisioning",
+   "type": "uses",
+   "to": "terraform",
+   "resolved": true
+  },
+  {
+   "from": "cluster-provisioning",
+   "type": "uses",
+   "to": "crossplane",
+   "resolved": true
+  },
+  {
+   "from": "cluster-provisioning",
+   "type": "uses",
+   "to": "kubernetes",
+   "resolved": true
+  },
+  {
+   "from": "cluster-provisioning",
+   "type": "follows",
+   "to": "platform-upgrade",
+   "resolved": true
+  },
+  {
+   "from": "cluster-provisioning",
+   "type": "wikilink",
+   "to": "infrastructure-as-code",
+   "resolved": true
+  },
+  {
+   "from": "cluster-provisioning",
+   "type": "wikilink",
+   "to": "terraform",
+   "resolved": true
+  },
+  {
+   "from": "cluster-provisioning",
+   "type": "wikilink",
+   "to": "crossplane",
+   "resolved": true
+  },
+  {
+   "from": "cluster-provisioning",
+   "type": "wikilink",
+   "to": "kubernetes",
+   "resolved": true
+  },
+  {
+   "from": "cluster-provisioning",
+   "type": "wikilink",
+   "to": "platform-upgrade",
+   "resolved": true
+  },
+  {
+   "from": "cost-management",
+   "type": "depends-on",
+   "to": "finops",
+   "resolved": true
+  },
+  {
+   "from": "cost-management",
+   "type": "uses",
+   "to": "capacity-planning",
+   "resolved": true
+  },
+  {
+   "from": "cost-management",
+   "type": "follows",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "cost-management",
+   "type": "wikilink",
+   "to": "finops",
+   "resolved": true
+  },
+  {
+   "from": "cost-management",
+   "type": "wikilink",
+   "to": "capacity-planning",
+   "resolved": true
+  },
+  {
+   "from": "cost-management",
+   "type": "wikilink",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "deprecation-and-decommission",
+   "type": "depends-on",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "deprecation-and-decommission",
+   "type": "uses",
+   "to": "backstage",
+   "resolved": true
+  },
+  {
+   "from": "deprecation-and-decommission",
+   "type": "follows",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "deprecation-and-decommission",
+   "type": "wikilink",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "deprecation-and-decommission",
+   "type": "wikilink",
+   "to": "backstage",
+   "resolved": true
+  },
+  {
+   "from": "deprecation-and-decommission",
+   "type": "wikilink",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "incident-response",
+   "type": "depends-on",
+   "to": "site-reliability-engineering",
+   "resolved": true
+  },
+  {
+   "from": "incident-response",
+   "type": "uses",
+   "to": "datadog",
+   "resolved": true
+  },
+  {
+   "from": "incident-response",
+   "type": "uses",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "incident-response",
+   "type": "uses",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "incident-response",
+   "type": "follows",
+   "to": "change-management",
+   "resolved": true
+  },
+  {
+   "from": "incident-response",
+   "type": "wikilink",
+   "to": "site-reliability-engineering",
+   "resolved": true
+  },
+  {
+   "from": "incident-response",
+   "type": "wikilink",
+   "to": "datadog",
+   "resolved": true
+  },
+  {
+   "from": "incident-response",
+   "type": "wikilink",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "incident-response",
+   "type": "wikilink",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "incident-response",
+   "type": "wikilink",
+   "to": "change-management",
+   "resolved": true
+  },
+  {
+   "from": "observability-onboarding",
+   "type": "depends-on",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "observability-onboarding",
+   "type": "uses",
+   "to": "opentelemetry",
+   "resolved": true
+  },
+  {
+   "from": "observability-onboarding",
+   "type": "uses",
+   "to": "prometheus-and-grafana",
+   "resolved": true
+  },
+  {
+   "from": "observability-onboarding",
+   "type": "follows",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "observability-onboarding",
+   "type": "wikilink",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "observability-onboarding",
+   "type": "wikilink",
+   "to": "opentelemetry",
+   "resolved": true
+  },
+  {
+   "from": "observability-onboarding",
+   "type": "wikilink",
+   "to": "prometheus-and-grafana",
+   "resolved": true
+  },
+  {
+   "from": "observability-onboarding",
+   "type": "wikilink",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "platform-upgrade",
+   "type": "depends-on",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "platform-upgrade",
+   "type": "uses",
+   "to": "kubernetes",
+   "resolved": true
+  },
+  {
+   "from": "platform-upgrade",
+   "type": "uses",
+   "to": "crossplane",
+   "resolved": true
+  },
+  {
+   "from": "platform-upgrade",
+   "type": "follows",
+   "to": "cluster-provisioning",
+   "resolved": true
+  },
+  {
+   "from": "platform-upgrade",
+   "type": "uses",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "platform-upgrade",
+   "type": "wikilink",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "platform-upgrade",
+   "type": "wikilink",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "platform-upgrade",
+   "type": "wikilink",
+   "to": "kubernetes",
+   "resolved": true
+  },
+  {
+   "from": "platform-upgrade",
+   "type": "wikilink",
+   "to": "crossplane",
+   "resolved": true
+  },
+  {
+   "from": "platform-upgrade",
+   "type": "wikilink",
+   "to": "cluster-provisioning",
+   "resolved": true
+  },
+  {
+   "from": "platform-upgrade",
+   "type": "wikilink",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "provision-a-new-service",
+   "type": "depends-on",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "provision-a-new-service",
+   "type": "depends-on",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "provision-a-new-service",
+   "type": "uses",
+   "to": "backstage",
+   "resolved": true
+  },
+  {
+   "from": "provision-a-new-service",
+   "type": "uses",
+   "to": "argocd",
+   "resolved": true
+  },
+  {
+   "from": "provision-a-new-service",
+   "type": "follows",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "provision-a-new-service",
+   "type": "wikilink",
+   "to": "backstage",
+   "resolved": true
+  },
+  {
+   "from": "provision-a-new-service",
+   "type": "wikilink",
+   "to": "port",
+   "resolved": true
+  },
+  {
+   "from": "provision-a-new-service",
+   "type": "wikilink",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "provision-a-new-service",
+   "type": "wikilink",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "provision-a-new-service",
+   "type": "wikilink",
+   "to": "backstage",
+   "resolved": true
+  },
+  {
+   "from": "provision-a-new-service",
+   "type": "wikilink",
+   "to": "argocd",
+   "resolved": true
+  },
+  {
+   "from": "provision-a-new-service",
+   "type": "wikilink",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "secrets-and-workload-identity",
+   "type": "depends-on",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "secrets-and-workload-identity",
+   "type": "uses",
+   "to": "hashicorp-vault",
+   "resolved": true
+  },
+  {
+   "from": "secrets-and-workload-identity",
+   "type": "uses",
+   "to": "kyverno",
+   "resolved": true
+  },
+  {
+   "from": "secrets-and-workload-identity",
+   "type": "follows",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "secrets-and-workload-identity",
+   "type": "wikilink",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "secrets-and-workload-identity",
+   "type": "wikilink",
+   "to": "hashicorp-vault",
+   "resolved": true
+  },
+  {
+   "from": "secrets-and-workload-identity",
+   "type": "wikilink",
+   "to": "kyverno",
+   "resolved": true
+  },
+  {
+   "from": "secrets-and-workload-identity",
+   "type": "wikilink",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "aiops",
+   "type": "uses",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "aiops",
+   "type": "uses",
+   "to": "datadog",
+   "resolved": true
+  },
+  {
+   "from": "aiops",
+   "type": "uses",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "aiops",
+   "type": "uses",
+   "to": "site-reliability-engineering",
+   "resolved": true
+  },
+  {
+   "from": "aiops",
+   "type": "wikilink",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "aiops",
+   "type": "wikilink",
+   "to": "datadog",
+   "resolved": true
+  },
+  {
+   "from": "aiops",
+   "type": "wikilink",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "aiops",
+   "type": "wikilink",
+   "to": "site-reliability-engineering",
+   "resolved": true
+  },
+  {
+   "from": "finops",
+   "type": "uses",
+   "to": "cost-management",
+   "resolved": true
+  },
+  {
+   "from": "finops",
+   "type": "uses",
+   "to": "capacity-planning",
+   "resolved": true
+  },
+  {
+   "from": "finops",
+   "type": "wikilink",
+   "to": "cost-management",
+   "resolved": true
+  },
+  {
+   "from": "finops",
+   "type": "wikilink",
+   "to": "capacity-planning",
+   "resolved": true
+  },
+  {
+   "from": "gitops",
+   "type": "uses",
+   "to": "argocd",
+   "resolved": true
+  },
+  {
+   "from": "gitops",
+   "type": "uses",
+   "to": "change-management",
+   "resolved": true
+  },
+  {
+   "from": "gitops",
+   "type": "uses",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "gitops",
+   "type": "uses",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "gitops",
+   "type": "wikilink",
+   "to": "argocd",
+   "resolved": true
+  },
+  {
+   "from": "gitops",
+   "type": "wikilink",
+   "to": "change-management",
+   "resolved": true
+  },
+  {
+   "from": "gitops",
+   "type": "wikilink",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "gitops",
+   "type": "wikilink",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "golden-path",
+   "type": "uses",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "golden-path",
+   "type": "uses",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "golden-path",
+   "type": "uses",
+   "to": "kyverno",
+   "resolved": true
+  },
+  {
+   "from": "golden-path",
+   "type": "uses",
+   "to": "argocd",
+   "resolved": true
+  },
+  {
+   "from": "golden-path",
+   "type": "wikilink",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "golden-path",
+   "type": "wikilink",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "golden-path",
+   "type": "wikilink",
+   "to": "kyverno",
+   "resolved": true
+  },
+  {
+   "from": "golden-path",
+   "type": "wikilink",
+   "to": "argocd",
+   "resolved": true
+  },
+  {
+   "from": "infrastructure-as-code",
+   "type": "uses",
+   "to": "terraform",
+   "resolved": true
+  },
+  {
+   "from": "infrastructure-as-code",
+   "type": "uses",
+   "to": "crossplane",
+   "resolved": true
+  },
+  {
+   "from": "infrastructure-as-code",
+   "type": "uses",
+   "to": "cluster-provisioning",
+   "resolved": true
+  },
+  {
+   "from": "infrastructure-as-code",
+   "type": "uses",
+   "to": "platform-upgrade",
+   "resolved": true
+  },
+  {
+   "from": "infrastructure-as-code",
+   "type": "wikilink",
+   "to": "terraform",
+   "resolved": true
+  },
+  {
+   "from": "infrastructure-as-code",
+   "type": "wikilink",
+   "to": "crossplane",
+   "resolved": true
+  },
+  {
+   "from": "infrastructure-as-code",
+   "type": "wikilink",
+   "to": "cluster-provisioning",
+   "resolved": true
+  },
+  {
+   "from": "infrastructure-as-code",
+   "type": "wikilink",
+   "to": "platform-upgrade",
+   "resolved": true
+  },
+  {
+   "from": "internal-developer-platform",
+   "type": "uses",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "internal-developer-platform",
+   "type": "uses",
+   "to": "backstage",
+   "resolved": true
+  },
+  {
+   "from": "internal-developer-platform",
+   "type": "uses",
+   "to": "port",
+   "resolved": true
+  },
+  {
+   "from": "internal-developer-platform",
+   "type": "uses",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "internal-developer-platform",
+   "type": "wikilink",
+   "to": "port",
+   "resolved": true
+  },
+  {
+   "from": "internal-developer-platform",
+   "type": "wikilink",
+   "to": "port",
+   "resolved": true
+  },
+  {
+   "from": "internal-developer-platform",
+   "type": "wikilink",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "internal-developer-platform",
+   "type": "wikilink",
+   "to": "backstage",
+   "resolved": true
+  },
+  {
+   "from": "internal-developer-platform",
+   "type": "wikilink",
+   "to": "port",
+   "resolved": true
+  },
+  {
+   "from": "internal-developer-platform",
+   "type": "wikilink",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "kubernetes-platform",
+   "type": "uses",
+   "to": "kubernetes",
+   "resolved": true
+  },
+  {
+   "from": "kubernetes-platform",
+   "type": "uses",
+   "to": "cluster-provisioning",
+   "resolved": true
+  },
+  {
+   "from": "kubernetes-platform",
+   "type": "uses",
+   "to": "platform-upgrade",
+   "resolved": true
+  },
+  {
+   "from": "kubernetes-platform",
+   "type": "uses",
+   "to": "ai-workload-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "kubernetes-platform",
+   "type": "wikilink",
+   "to": "kubernetes",
+   "resolved": true
+  },
+  {
+   "from": "kubernetes-platform",
+   "type": "wikilink",
+   "to": "cluster-provisioning",
+   "resolved": true
+  },
+  {
+   "from": "kubernetes-platform",
+   "type": "wikilink",
+   "to": "platform-upgrade",
+   "resolved": true
+  },
+  {
+   "from": "kubernetes-platform",
+   "type": "wikilink",
+   "to": "ai-workload-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "observability",
+   "type": "uses",
+   "to": "opentelemetry",
+   "resolved": true
+  },
+  {
+   "from": "observability",
+   "type": "uses",
+   "to": "prometheus-and-grafana",
+   "resolved": true
+  },
+  {
+   "from": "observability",
+   "type": "uses",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "observability",
+   "type": "uses",
+   "to": "datadog",
+   "resolved": true
+  },
+  {
+   "from": "observability",
+   "type": "wikilink",
+   "to": "opentelemetry",
+   "resolved": true
+  },
+  {
+   "from": "observability",
+   "type": "wikilink",
+   "to": "prometheus-and-grafana",
+   "resolved": true
+  },
+  {
+   "from": "observability",
+   "type": "wikilink",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "observability",
+   "type": "wikilink",
+   "to": "datadog",
+   "resolved": true
+  },
+  {
+   "from": "platform-engineering",
+   "type": "uses",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "platform-engineering",
+   "type": "uses",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "platform-engineering",
+   "type": "uses",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "platform-engineering",
+   "type": "uses",
+   "to": "port",
+   "resolved": true
+  },
+  {
+   "from": "platform-engineering",
+   "type": "wikilink",
+   "to": "port",
+   "resolved": true
+  },
+  {
+   "from": "platform-engineering",
+   "type": "wikilink",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "platform-engineering",
+   "type": "wikilink",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "platform-engineering",
+   "type": "wikilink",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "platform-engineering",
+   "type": "wikilink",
+   "to": "port",
+   "resolved": true
+  },
+  {
+   "from": "service-mesh",
+   "type": "uses",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "service-mesh",
+   "type": "uses",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "service-mesh",
+   "type": "wikilink",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "service-mesh",
+   "type": "wikilink",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "site-reliability-engineering",
+   "type": "uses",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "site-reliability-engineering",
+   "type": "uses",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "site-reliability-engineering",
+   "type": "uses",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "site-reliability-engineering",
+   "type": "wikilink",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "site-reliability-engineering",
+   "type": "wikilink",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "site-reliability-engineering",
+   "type": "wikilink",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "argocd",
+   "type": "used-by",
+   "to": "gitops",
+   "resolved": true
+  },
+  {
+   "from": "argocd",
+   "type": "used-by",
+   "to": "change-management",
+   "resolved": true
+  },
+  {
+   "from": "argocd",
+   "type": "used-by",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "argocd",
+   "type": "wikilink",
+   "to": "gitops",
+   "resolved": true
+  },
+  {
+   "from": "argocd",
+   "type": "wikilink",
+   "to": "change-management",
+   "resolved": true
+  },
+  {
+   "from": "argocd",
+   "type": "wikilink",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "backstage",
+   "type": "used-by",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "backstage",
+   "type": "used-by",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "backstage",
+   "type": "used-by",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "backstage",
+   "type": "wikilink",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "backstage",
+   "type": "wikilink",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "backstage",
+   "type": "wikilink",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "crossplane",
+   "type": "used-by",
+   "to": "infrastructure-as-code",
+   "resolved": true
+  },
+  {
+   "from": "crossplane",
+   "type": "used-by",
+   "to": "cluster-provisioning",
+   "resolved": true
+  },
+  {
+   "from": "crossplane",
+   "type": "competes-with",
+   "to": "terraform",
+   "resolved": true
+  },
+  {
+   "from": "crossplane",
+   "type": "wikilink",
+   "to": "infrastructure-as-code",
+   "resolved": true
+  },
+  {
+   "from": "crossplane",
+   "type": "wikilink",
+   "to": "cluster-provisioning",
+   "resolved": true
+  },
+  {
+   "from": "crossplane",
+   "type": "wikilink",
+   "to": "terraform",
+   "resolved": true
+  },
+  {
+   "from": "datadog",
+   "type": "used-by",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "datadog",
+   "type": "used-by",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "datadog",
+   "type": "used-by",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "datadog",
+   "type": "wikilink",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "datadog",
+   "type": "wikilink",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "datadog",
+   "type": "wikilink",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "hashicorp-vault",
+   "type": "used-by",
+   "to": "secrets-and-workload-identity",
+   "resolved": true
+  },
+  {
+   "from": "hashicorp-vault",
+   "type": "competes-with",
+   "to": "kyverno",
+   "resolved": true
+  },
+  {
+   "from": "hashicorp-vault",
+   "type": "wikilink",
+   "to": "secrets-and-workload-identity",
+   "resolved": true
+  },
+  {
+   "from": "hashicorp-vault",
+   "type": "wikilink",
+   "to": "kyverno",
+   "resolved": true
+  },
+  {
+   "from": "kubernetes",
+   "type": "used-by",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "kubernetes",
+   "type": "used-by",
+   "to": "cluster-provisioning",
+   "resolved": true
+  },
+  {
+   "from": "kubernetes",
+   "type": "competes-with",
+   "to": "crossplane",
+   "resolved": true
+  },
+  {
+   "from": "kubernetes",
+   "type": "wikilink",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "kubernetes",
+   "type": "wikilink",
+   "to": "cluster-provisioning",
+   "resolved": true
+  },
+  {
+   "from": "kubernetes",
+   "type": "wikilink",
+   "to": "crossplane",
+   "resolved": true
+  },
+  {
+   "from": "kyverno",
+   "type": "used-by",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "kyverno",
+   "type": "used-by",
+   "to": "secrets-and-workload-identity",
+   "resolved": true
+  },
+  {
+   "from": "kyverno",
+   "type": "used-by",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "kyverno",
+   "type": "wikilink",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "kyverno",
+   "type": "wikilink",
+   "to": "secrets-and-workload-identity",
+   "resolved": true
+  },
+  {
+   "from": "kyverno",
+   "type": "wikilink",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "opentelemetry",
+   "type": "used-by",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "opentelemetry",
+   "type": "used-by",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "opentelemetry",
+   "type": "used-by",
+   "to": "ai-workload-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "opentelemetry",
+   "type": "wikilink",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "opentelemetry",
+   "type": "wikilink",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "opentelemetry",
+   "type": "wikilink",
+   "to": "ai-workload-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "prometheus-and-grafana",
+   "type": "used-by",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "prometheus-and-grafana",
+   "type": "used-by",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "prometheus-and-grafana",
+   "type": "wikilink",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "prometheus-and-grafana",
+   "type": "wikilink",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "terraform",
+   "type": "used-by",
+   "to": "infrastructure-as-code",
+   "resolved": true
+  },
+  {
+   "from": "terraform",
+   "type": "used-by",
+   "to": "cluster-provisioning",
+   "resolved": true
+  },
+  {
+   "from": "terraform",
+   "type": "competes-with",
+   "to": "crossplane",
+   "resolved": true
+  },
+  {
+   "from": "terraform",
+   "type": "wikilink",
+   "to": "infrastructure-as-code",
+   "resolved": true
+  },
+  {
+   "from": "terraform",
+   "type": "wikilink",
+   "to": "cluster-provisioning",
+   "resolved": true
+  },
+  {
+   "from": "terraform",
+   "type": "wikilink",
+   "to": "crossplane",
+   "resolved": true
+  },
+  {
+   "from": "aws",
+   "type": "uses",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "aws",
+   "type": "competes-with",
+   "to": "google-cloud",
+   "resolved": true
+  },
+  {
+   "from": "aws",
+   "type": "competes-with",
+   "to": "microsoft-azure",
+   "resolved": true
+  },
+  {
+   "from": "aws",
+   "type": "uses",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "aws",
+   "type": "wikilink",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "aws",
+   "type": "wikilink",
+   "to": "google-cloud",
+   "resolved": true
+  },
+  {
+   "from": "aws",
+   "type": "wikilink",
+   "to": "microsoft-azure",
+   "resolved": true
+  },
+  {
+   "from": "aws",
+   "type": "wikilink",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "dynatrace",
+   "type": "competes-with",
+   "to": "datadog",
+   "resolved": true
+  },
+  {
+   "from": "dynatrace",
+   "type": "uses",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "dynatrace",
+   "type": "uses",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "dynatrace",
+   "type": "wikilink",
+   "to": "datadog",
+   "resolved": true
+  },
+  {
+   "from": "dynatrace",
+   "type": "wikilink",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "dynatrace",
+   "type": "wikilink",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "google-cloud",
+   "type": "uses",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "google-cloud",
+   "type": "competes-with",
+   "to": "aws",
+   "resolved": true
+  },
+  {
+   "from": "google-cloud",
+   "type": "competes-with",
+   "to": "microsoft-azure",
+   "resolved": true
+  },
+  {
+   "from": "google-cloud",
+   "type": "uses",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "google-cloud",
+   "type": "wikilink",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "google-cloud",
+   "type": "wikilink",
+   "to": "aws",
+   "resolved": true
+  },
+  {
+   "from": "google-cloud",
+   "type": "wikilink",
+   "to": "microsoft-azure",
+   "resolved": true
+  },
+  {
+   "from": "google-cloud",
+   "type": "wikilink",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "hashicorp",
+   "type": "competes-with",
+   "to": "crossplane",
+   "resolved": true
+  },
+  {
+   "from": "hashicorp",
+   "type": "uses",
+   "to": "infrastructure-as-code",
+   "resolved": true
+  },
+  {
+   "from": "hashicorp",
+   "type": "uses",
+   "to": "secrets-and-workload-identity",
+   "resolved": true
+  },
+  {
+   "from": "hashicorp",
+   "type": "wikilink",
+   "to": "crossplane",
+   "resolved": true
+  },
+  {
+   "from": "hashicorp",
+   "type": "wikilink",
+   "to": "infrastructure-as-code",
+   "resolved": true
+  },
+  {
+   "from": "hashicorp",
+   "type": "wikilink",
+   "to": "secrets-and-workload-identity",
+   "resolved": true
+  },
+  {
+   "from": "microsoft-azure",
+   "type": "uses",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "microsoft-azure",
+   "type": "competes-with",
+   "to": "google-cloud",
+   "resolved": true
+  },
+  {
+   "from": "microsoft-azure",
+   "type": "competes-with",
+   "to": "aws",
+   "resolved": true
+  },
+  {
+   "from": "microsoft-azure",
+   "type": "uses",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "microsoft-azure",
+   "type": "wikilink",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "microsoft-azure",
+   "type": "wikilink",
+   "to": "google-cloud",
+   "resolved": true
+  },
+  {
+   "from": "microsoft-azure",
+   "type": "wikilink",
+   "to": "aws",
+   "resolved": true
+  },
+  {
+   "from": "microsoft-azure",
+   "type": "wikilink",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "pagerduty",
+   "type": "competes-with",
+   "to": "resolve-ai",
+   "resolved": true
+  },
+  {
+   "from": "pagerduty",
+   "type": "uses",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "pagerduty",
+   "type": "uses",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "pagerduty",
+   "type": "wikilink",
+   "to": "resolve-ai",
+   "resolved": true
+  },
+  {
+   "from": "pagerduty",
+   "type": "wikilink",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "pagerduty",
+   "type": "wikilink",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "port",
+   "type": "competes-with",
+   "to": "backstage",
+   "resolved": true
+  },
+  {
+   "from": "port",
+   "type": "uses",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "port",
+   "type": "uses",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "port",
+   "type": "wikilink",
+   "to": "backstage",
+   "resolved": true
+  },
+  {
+   "from": "port",
+   "type": "wikilink",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "port",
+   "type": "wikilink",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "red-hat",
+   "type": "uses",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "red-hat",
+   "type": "uses",
+   "to": "kubernetes",
+   "resolved": true
+  },
+  {
+   "from": "red-hat",
+   "type": "wikilink",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "red-hat",
+   "type": "wikilink",
+   "to": "kubernetes",
+   "resolved": true
+  },
+  {
+   "from": "resolve-ai",
+   "type": "competes-with",
+   "to": "traversal",
+   "resolved": true
+  },
+  {
+   "from": "resolve-ai",
+   "type": "competes-with",
+   "to": "datadog",
+   "resolved": true
+  },
+  {
+   "from": "resolve-ai",
+   "type": "uses",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "resolve-ai",
+   "type": "wikilink",
+   "to": "traversal",
+   "resolved": true
+  },
+  {
+   "from": "resolve-ai",
+   "type": "wikilink",
+   "to": "datadog",
+   "resolved": true
+  },
+  {
+   "from": "resolve-ai",
+   "type": "wikilink",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "traversal",
+   "type": "competes-with",
+   "to": "resolve-ai",
+   "resolved": true
+  },
+  {
+   "from": "traversal",
+   "type": "competes-with",
+   "to": "datadog",
+   "resolved": true
+  },
+  {
+   "from": "traversal",
+   "type": "uses",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "traversal",
+   "type": "wikilink",
+   "to": "resolve-ai",
+   "resolved": true
+  },
+  {
+   "from": "traversal",
+   "type": "wikilink",
+   "to": "datadog",
+   "resolved": true
+  },
+  {
+   "from": "traversal",
+   "type": "wikilink",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "outlook-next-3-4-months",
+   "type": "synthesises",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "outlook-next-3-4-months",
+   "type": "synthesises",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "outlook-next-3-4-months",
+   "type": "synthesises",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "outlook-next-3-4-months",
+   "type": "synthesises",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "outlook-next-3-4-months",
+   "type": "synthesises",
+   "to": "platform-upgrade",
+   "resolved": true
+  },
+  {
+   "from": "outlook-next-3-4-months",
+   "type": "wikilink",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "outlook-next-3-4-months",
+   "type": "wikilink",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "outlook-next-3-4-months",
+   "type": "wikilink",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "outlook-next-3-4-months",
+   "type": "wikilink",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "outlook-next-3-4-months",
+   "type": "wikilink",
+   "to": "platform-upgrade",
+   "resolved": true
+  }
+ ]
+}

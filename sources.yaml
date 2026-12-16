@@ -1,0 +1,325 @@
+# Canonical source registry for this wiki.
+# Every id used in a page's `sources:` frontmatter or inline [^id] resolves here.
+# kind: primary (vendor/standards/first-party data) | research (survey/paper) | secondary (press/analyst/vendor blog)
+# retrieved: date an agent read the page. `published` is null when the page did not state one.
+sources:
+
+  cncf-survey-2025:
+    title: "Kubernetes Established as the De Facto 'Operating System' for AI as Production Use Hits 82% in 2025 (CNCF Annual Cloud Native Survey)"
+    org: CNCF
+    url: https://www.cncf.io/announcements/2026/01/20/kubernetes-established-as-the-de-facto-operating-system-for-ai-as-production-use-hits-82-in-2025-cncf-annual-cloud-native-survey/
+    kind: research
+    published: 2026-01-20
+    retrieved: 2026-12-16
+
+  platformeng-maturity-2026:
+    title: "Platform engineering maturity in 2026: What the data tells us"
+    org: platformengineering.org (State of Platform Engineering Vol. 4)
+    url: https://platformengineering.org/blog/platform-engineering-maturity-in-2026
+    kind: research
+    published: 2026-01-13
+    retrieved: 2026-12-16
+
+  cncf-platform-maturity:
+    title: "Platform Engineering Maturity Model"
+    org: CNCF TAG App Delivery
+    url: https://tag-app-delivery.cncf.io/whitepapers/platform-eng-maturity-model/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  traversal-series-b:
+    title: "We've Raised $120M to Close the Outer Loop of the SDLC with a Superintelligent AI SRE"
+    org: Traversal
+    url: https://www.traversal.com/blog/traversal-series-b-120-million-ai-sre
+    kind: primary
+    published: 2026-12-06
+    retrieved: 2026-12-16
+
+  resolve-sre1:
+    title: "Resolve AI's SRE-1 model finds root causes of production alerts as AI agents go on call"
+    org: SiliconANGLE
+    url: https://siliconangle.com/2026/11/19/resolve-ais-sre-1-model-finds-root-causes-of-production-alerts-as-ai-agents-go-on-call/
+    kind: secondary
+    published: 2026-11-19
+    retrieved: 2026-12-16
+
+  datadog-bits-sre:
+    title: "Datadog Launches Bits AI SRE Agent to Resolve Incidents Faster"
+    org: Datadog
+    url: https://www.datadoghq.com/newsroom/press-releases/datadog-launches-bits-ai-sre-agent-to-resolve-incidents-faster/
+    kind: primary
+    published: 2025-12-02
+    retrieved: 2026-12-16
+
+  datadog-sre-page:
+    title: "Bits AI SRE product page"
+    org: Datadog
+    url: https://www.datadoghq.com/product/ai/bits-investigation/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  cncf-heterogeneous:
+    title: "CPU + GPU: Why AI platform engineering is a heterogeneous infrastructure problem"
+    org: CNCF (Vultr)
+    url: https://www.cncf.io/blog/2026/09/04/cpu-gpu-why-ai-platform-engineering-is-a-heterogeneous-infrastructure-problem/
+    kind: secondary
+    published: 2026-09-04
+    retrieved: 2026-12-16
+
+  cncf-k8s-ready-for-ai:
+    title: "Your Kubernetes platform is ready for containers. Is it ready for AI?"
+    org: CNCF (Vultr)
+    url: https://www.cncf.io/blog/2026/08/28/your-kubernetes-platform-is-ready-for-containers-is-it-ready-for-ai/
+    kind: secondary
+    published: 2026-08-28
+    retrieved: 2026-12-16
+
+  otel-genai:
+    title: "Inside the LLM Call: GenAI Observability with OpenTelemetry"
+    org: OpenTelemetry
+    url: https://opentelemetry.io/blog/2026/genai-observability/
+    kind: primary
+    published: 2026-05-14
+    retrieved: 2026-12-16
+
+  ai-sre-market-map:
+    title: "The 2026 AI SRE Market Map: Agents, Harnesses, and the Data Layer"
+    org: Mezmo
+    url: https://www.mezmo.com/learn/the-2026-ai-sre-market-map-agents-harnesses-and-the-data-layer
+    kind: secondary
+    published: 2026
+    retrieved: 2026-12-16
+
+  kubesense-ai-sre:
+    title: "Best AI SRE Tool for Kubernetes: EKS, GKE and AKS Compared"
+    org: Kubesense
+    url: https://www.kubesense.ai/blog/best-ai-sre-tool-for-kubernetes/
+    kind: secondary
+    published: 2026-11-30
+    retrieved: 2026-12-16
+
+  finops-2026:
+    title: "State of FinOps Survey: AI Value and Skills Top Priorities as FinOps Matures Across Technology Value"
+    org: FinOps Foundation / Linux Foundation
+    url: https://www.linuxfoundation.org/press/state-of-finops-survey-ai-value-and-skills-top-priorities-as-finops-matures-across-technology-value-98-manage-ai-90-saas-64-licensing-48-data-center-1
+    kind: research
+    published: 2026-02-19
+    retrieved: 2026-12-16
+
+  aws-devops-agent-ga:
+    title: "AWS DevOps Agent is now generally available"
+    org: AWS
+    url: https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/
+    kind: primary
+    published: 2026-03-31
+    retrieved: 2026-12-16
+
+  backstage-mcp-actions:
+    title: "MCP Actions Backend"
+    org: Backstage (CNCF)
+    url: https://backstage.io/docs/ai/mcp-actions/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  backstage-docs:
+    title: "What is Backstage?"
+    org: Backstage (CNCF)
+    url: https://backstage.io/docs/overview/what-is-backstage/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  k8s-wg-device-management:
+    title: "Spotlight on WG Device Management"
+    org: Kubernetes
+    url: https://kubernetes.io/blog/2026/06/24/wg-device-management-spotlight-2026/
+    kind: primary
+    published: 2026-06-24
+    retrieved: 2026-12-16
+
+  cncf-meta-kargo:
+    title: "Meta Wins CNCF End User Case Study Contest for Accelerating AI Infrastructure Deployments From Hours to Minutes"
+    org: CNCF
+    url: https://www.cncf.io/announcements/2026/11/11/meta-wins-cncf-end-user-case-study-contest-for-accelerating-ai-infrastructure-deployments-from-hours-to-minutes/
+    kind: primary
+    published: 2026-11-11
+    retrieved: 2026-12-16
+
+  emergen-platform-market:
+    title: "Platform Engineering Market Size, Share & Trends (2025-2035)"
+    org: Emergen Research
+    url: https://www.emergenresearch.com/industry-report/platform-engineering-market
+    kind: secondary
+    published: null
+    retrieved: 2026-12-16
+
+  splunk-downtime:
+    title: "The Hidden Costs of Downtime (2026)"
+    org: Splunk (via Traversal citation; gated PDF not read)
+    url: https://www.splunk.com/en_us/pdfs/gated/ebooks/the-hidden-costs-of-downtime-2026.pdf
+    kind: secondary
+    published: 2026
+    retrieved: 2026-12-16
+
+  k8s-docs:
+    title: "Kubernetes documentation"
+    org: Kubernetes
+    url: https://kubernetes.io/docs/concepts/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  argocd-docs:
+    title: "Argo CD documentation"
+    org: Argo Project (CNCF)
+    url: https://argo-cd.readthedocs.io/en/stable/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  kargo-docs:
+    title: "Kargo documentation"
+    org: Argo Project (CNCF)
+    url: https://docs.kargo.io/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  terraform-docs:
+    title: "Terraform documentation"
+    org: HashiCorp
+    url: https://developer.hashicorp.com/terraform/docs
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  otel-docs:
+    title: "OpenTelemetry documentation"
+    org: OpenTelemetry
+    url: https://opentelemetry.io/docs/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  prometheus-docs:
+    title: "Prometheus overview"
+    org: Prometheus (CNCF)
+    url: https://prometheus.io/docs/introduction/overview/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  kyverno-docs:
+    title: "Kyverno documentation"
+    org: Kyverno (CNCF)
+    url: https://kyverno.io/docs/introduction/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  vault-docs:
+    title: "Vault documentation"
+    org: HashiCorp
+    url: https://developer.hashicorp.com/vault/docs
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  finops-framework:
+    title: "FinOps Framework"
+    org: FinOps Foundation
+    url: https://www.finops.org/framework/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  sre-book:
+    title: "Site Reliability Engineering (book, table of contents)"
+    org: Google
+    url: https://sre.google/sre-book/table-of-contents/
+    kind: primary
+    published: 2016
+    retrieved: 2026-12-16
+
+  gcp-cloud-assist:
+    title: "Gemini Cloud Assist product page"
+    org: Google Cloud
+    url: https://cloud.google.com/products/gemini/cloud-assist
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  azure-sre-agent:
+    title: "Azure SRE Agent documentation"
+    org: Microsoft
+    url: https://learn.microsoft.com/en-us/azure/sre-agent/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  dynatrace-davis:
+    title: "Dynatrace Davis AI product page"
+    org: Dynatrace
+    url: https://www.dynatrace.com/platform/artificial-intelligence/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  pagerduty-aiops:
+    title: "PagerDuty AIOps / Signal Intelligence product page"
+    org: PagerDuty
+    url: https://www.pagerduty.com/platform/signal-intelligence/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  port-docs:
+    title: "Port documentation"
+    org: Port
+    url: https://docs.port.io/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  redhat-openshift:
+    title: "Red Hat OpenShift"
+    org: Red Hat
+    url: https://www.redhat.com/en/technologies/cloud-computing/openshift
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  crossplane-docs:
+    title: "Crossplane documentation"
+    org: Crossplane (CNCF)
+    url: https://docs.crossplane.io/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  velero-docs:
+    title: "Velero documentation"
+    org: Velero (CNCF)
+    url: https://velero.io/docs/v1.19/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  istio-docs:
+    title: "Istio documentation"
+    org: Istio
+    url: https://istio.io/latest/docs/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  linkerd-docs:
+    title: "Linkerd documentation"
+    org: Linkerd
+    url: https://linkerd.io/2.17/overview/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16

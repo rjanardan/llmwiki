@@ -1,0 +1,28 @@
+# Wiki log
+
+> Append-only record of wiki actions. Format: `## [YYYY-MM-DD] action | subject`
+> Actions: create, ingest, update, query, lint, outlook. Newest at the bottom.
+
+## [2026-12-16] create | Wiki initialised for platform engineering
+- Domain: platform engineering (infrastructure, SRE, DevOps, cloud management, Kubernetes, observability)
+- Structure: `SCHEMA.md`, `sources.yaml`, `raw/articles/`, `pages/{workflows,capabilities,tools,companies,outlook}/`, `scripts/`
+- Borrowed from Karpathy's LLM Wiki (three layers, index, log) and OKF v0.3 (typed pages, typed relations, source registry, reserved index/log names)
+- Decisions defaulted without user confirmation: public repo, 13 workflows / 45 pages, per-page sources with inline footnotes on numbers, OKF-flavoured frontmatter (not full conformance), repo tooling included. Recorded in README so each can be reversed.
+
+## [2026-12-16] ingest | First source batch (15 captures, 40 registered)
+- Sources registered in `sources.yaml`: CNCF Annual Cloud Native Survey 2025-26; platformengineering.org maturity 2026; CNCF platform maturity model; FinOps State of FinOps 2026; Datadog Bits AI SRE GA; AWS DevOps Agent GA; Azure SRE Agent docs; Gemini Cloud Assist; Resolve AI SRE-1 (SiliconANGLE); Traversal Series B; Mezmo AI SRE market map; Kubesense AI SRE comparison; OpenTelemetry GenAI observability; Kubernetes WG Device Management; CNCF CPU+GPU platform post; CNCF Kubernetes-for-AI post; CNCF Meta Argo CD + Kargo; Backstage MCP Actions docs; product docs for Kubernetes, Terraform, Argo CD, Kargo, Backstage, OpenTelemetry, Prometheus, Kyverno, Vault, Crossplane, Velero, Istio, Linkerd, FinOps Framework, SRE book, Port, Red Hat OpenShift, Dynatrace, PagerDuty.
+- Captured to `raw/articles/` with SHA-256: the 15 news/research/vendor-blog sources actually read in full text. Product documentation pages are registered but not captured (stable reference pages, not claim sources).
+
+## [2026-12-16] update | First edition written
+- 13 workflow pages, 11 capability pages, 10 tool pages, 10 company pages, 1 outlook page (45 total)
+- Edge vocabulary frozen in `SCHEMA.md`: uses, depends-on, used-by, follows, competes-with, synthesises
+- Tag taxonomy reduced to 34 canonical tags; page tags remapped to it
+
+## [2026-12-16] lint | Clean
+- `scripts/build_index.py`: 45 nodes, 322 edges
+- `scripts/lint.py`: 45 pages, 40 sources, 0 errors, 0 warnings
+
+## [2026-12-16] update | README, skill and CI added
+- README with usage, ingest procedure, honesty rules, defaulted decisions, OKF export path
+- `skills/llm-wiki-generator/SKILL.md` for building another domain the same way
+- `ci/github-workflow-lint.yml` is the CI definition (rebuild index, fail on stale index, lint). It lives outside `.github/` because the gh token used for the first push lacked the `workflow` scope; copy it to `.github/workflows/lint.yml` to enable on GitHub.
