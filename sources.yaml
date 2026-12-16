@@ -323,3 +323,59 @@ sources:
     kind: primary
     published: null
     retrieved: 2026-12-16
+
+  dora-2025:
+    title: "Announcing the 2025 DORA Report: State of AI-Assisted Software Development"
+    org: Google Cloud (DORA)
+    url: https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report
+    kind: research
+    published: 2025-09-23
+    retrieved: 2026-12-16
+
+  gartner-it-spending-2027:
+    title: "Gartner Forecasts Worldwide IT Spending to Grow 15% in 2027, Totaling $7.35 Trillion"
+    org: Gartner
+    url: https://www.gartner.com/en/newsroom/press-releases/2026-10-21-gartner-forecasts-worldwide-it-spending-to-grow-15-percent-in-2027-totaling-7-point-35-trillion
+    kind: secondary
+    published: 2026-10-21
+    retrieved: 2026-12-16
+
+  cncf-platforms-whitepaper:
+    title: "CNCF Platforms White Paper"
+    org: CNCF TAG App Delivery
+    url: https://tag-app-delivery.cncf.io/whitepapers/platforms/
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  team-topologies:
+    title: "Team Topologies: key concepts"
+    org: Team Topologies (Skelton and Pais)
+    url: https://teamtopologies.com/key-concepts
+    kind: primary
+    published: null
+    retrieved: 2026-12-16
+
+  nist-genai-profile:
+    title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)"
+    org: NIST
+    url: https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
+    kind: primary
+    published: 2024-07-26
+    retrieved: 2026-12-16
+
+  flexera-blog-2026:
+    title: "Cloud cost management isn't just about cutting waste: What 5 years of Flexera's State of the Cloud data reveals"
+    org: Flexera
+    url: https://www.flexera.com/blog/finops/cloud-cost-management-trends/
+    kind: secondary
+    published: null
+    retrieved: 2026-12-16
+
+  prosperops-flexera-2026:
+    title: "Flexera's 2026 State of the Cloud Report: 5 Essential FinOps Takeaways"
+    org: ProsperOps
+    url: https://www.prosperops.com/blog/flexeras-2026-state-of-the-cloud-report-takeaways/
+    kind: secondary
+    published: 2026
+    retrieved: 2026-12-16

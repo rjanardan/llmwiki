@@ -25,7 +25,8 @@ TODAY = datetime.date(2026, 12, 16)
 REQUIRED = ["title", "type", "slug", "summary", "created", "updated", "status", "tags", "sources"]
 TAGS = set("""workflow capability tool company outlook kubernetes gitops infrastructure-as-code observability telemetry
 aiops ai-sre sre incident finops cost security identity secrets policy networking portal catalog ai gpu funding vendor
-cloud open-source lifecycle upgrade reliability developer-experience platform""".split())
+cloud open-source lifecycle upgrade reliability developer-experience platform
+leadership strategy governance budget org-design sourcing risk transformation sovereignty roi briefing""".split())
 
 
 def load_source_ids():

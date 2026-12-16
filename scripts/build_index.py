@@ -8,6 +8,7 @@ import os, re, json, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = os.path.join(ROOT, "pages")
 SECTIONS = [("Workflow", "workflows", "Workflows"), ("Capability", "capabilities", "Capabilities"),
+            ("Leadership", "leadership", "Leadership (director level)"),
             ("Tool", "tools", "Tools"), ("Company", "companies", "Companies"), ("Outlook", "outlook", "Outlook")]
 
 

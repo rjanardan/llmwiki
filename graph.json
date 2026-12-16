@@ -481,6 +481,305 @@
    ]
   },
   {
+   "slug": "leadership-adoption-and-roi",
+   "type": "Leadership",
+   "path": "pages/leadership/leadership-adoption-and-roi.md",
+   "tags": [
+    "leadership",
+    "strategy",
+    "roi",
+    "budget",
+    "observability"
+   ],
+   "sources": [
+    "platformeng-maturity-2026",
+    "cncf-platforms-whitepaper",
+    "dora-2025",
+    "finops-2026",
+    "cncf-survey-2025",
+    "cncf-platform-maturity",
+    "flexera-blog-2026",
+    "backstage-mcp-actions",
+    "resolve-sre1",
+    "cncf-meta-kargo",
+    "gartner-it-spending-2027"
+   ]
+  },
+  {
+   "slug": "leadership-ai-strategy",
+   "type": "Leadership",
+   "path": "pages/leadership/leadership-ai-strategy.md",
+   "tags": [
+    "leadership",
+    "strategy",
+    "ai",
+    "governance",
+    "budget"
+   ],
+   "sources": [
+    "dora-2025",
+    "platformeng-maturity-2026",
+    "ai-sre-market-map",
+    "nist-genai-profile",
+    "aws-devops-agent-ga",
+    "gcp-cloud-assist",
+    "azure-sre-agent",
+    "datadog-bits-sre",
+    "resolve-sre1",
+    "traversal-series-b",
+    "otel-genai",
+    "finops-2026",
+    "cncf-survey-2025",
+    "backstage-mcp-actions"
+   ]
+  },
+  {
+   "slug": "leadership-briefing",
+   "type": "Leadership",
+   "path": "pages/leadership/leadership-briefing.md",
+   "tags": [
+    "leadership",
+    "briefing",
+    "strategy",
+    "governance"
+   ],
+   "sources": [
+    "cncf-platforms-whitepaper",
+    "platformeng-maturity-2026",
+    "dora-2025",
+    "finops-2026",
+    "gartner-it-spending-2027",
+    "flexera-blog-2026",
+    "cncf-survey-2025",
+    "cncf-platform-maturity",
+    "prosperops-flexera-2026"
+   ]
+  },
+  {
+   "slug": "leadership-budgeting-and-unit-economics",
+   "type": "Leadership",
+   "path": "pages/leadership/leadership-budgeting-and-unit-economics.md",
+   "tags": [
+    "leadership",
+    "budget",
+    "cost",
+    "finops",
+    "strategy"
+   ],
+   "sources": [
+    "finops-2026",
+    "flexera-blog-2026",
+    "prosperops-flexera-2026",
+    "gartner-it-spending-2027",
+    "splunk-downtime",
+    "dora-2025",
+    "emergen-platform-market"
+   ]
+  },
+  {
+   "slug": "leadership-executive-reporting",
+   "type": "Leadership",
+   "path": "pages/leadership/leadership-executive-reporting.md",
+   "tags": [
+    "leadership",
+    "strategy",
+    "governance",
+    "observability"
+   ],
+   "sources": [
+    "cncf-platforms-whitepaper",
+    "platformeng-maturity-2026",
+    "dora-2025",
+    "finops-2026",
+    "flexera-blog-2026",
+    "gartner-it-spending-2027",
+    "cncf-survey-2025",
+    "prosperops-flexera-2026"
+   ]
+  },
+  {
+   "slug": "leadership-governance-and-risk",
+   "type": "Leadership",
+   "path": "pages/leadership/leadership-governance-and-risk.md",
+   "tags": [
+    "leadership",
+    "governance",
+    "risk",
+    "security",
+    "policy"
+   ],
+   "sources": [
+    "nist-genai-profile",
+    "kyverno-docs",
+    "vault-docs",
+    "cncf-survey-2025",
+    "dora-2025",
+    "platformeng-maturity-2026",
+    "aws-devops-agent-ga",
+    "argocd-docs",
+    "gcp-cloud-assist",
+    "azure-sre-agent",
+    "azure-sre-agent"
+   ]
+  },
+  {
+   "slug": "leadership-multi-cloud",
+   "type": "Leadership",
+   "path": "pages/leadership/leadership-multi-cloud.md",
+   "tags": [
+    "leadership",
+    "strategy",
+    "cloud",
+    "sovereignty",
+    "risk"
+   ],
+   "sources": [
+    "flexera-blog-2026",
+    "prosperops-flexera-2026",
+    "cncf-survey-2025",
+    "gartner-it-spending-2027",
+    "cncf-platforms-whitepaper",
+    "platformeng-maturity-2026",
+    "cncf-heterogeneous",
+    "k8s-wg-device-management",
+    "kubesense-ai-sre",
+    "k8s-wg-device-management"
+   ]
+  },
+  {
+   "slug": "leadership-operating-model",
+   "type": "Leadership",
+   "path": "pages/leadership/leadership-operating-model.md",
+   "tags": [
+    "leadership",
+    "strategy",
+    "governance",
+    "platform"
+   ],
+   "sources": [
+    "cncf-platforms-whitepaper",
+    "platformeng-maturity-2026",
+    "cncf-platform-maturity",
+    "team-topologies",
+    "finops-2026",
+    "dora-2025",
+    "backstage-mcp-actions",
+    "cncf-meta-kargo"
+   ]
+  },
+  {
+   "slug": "leadership-org-design-and-skills",
+   "type": "Leadership",
+   "path": "pages/leadership/leadership-org-design-and-skills.md",
+   "tags": [
+    "leadership",
+    "org-design",
+    "strategy",
+    "governance"
+   ],
+   "sources": [
+    "team-topologies",
+    "platformeng-maturity-2026",
+    "dora-2025",
+    "ai-sre-market-map",
+    "aws-devops-agent-ga",
+    "cncf-platforms-whitepaper",
+    "cncf-k8s-ready-for-ai",
+    "cncf-platform-maturity",
+    "datadog-bits-sre",
+    "cncf-survey-2025"
+   ]
+  },
+  {
+   "slug": "leadership-roadmap-and-prioritisation",
+   "type": "Leadership",
+   "path": "pages/leadership/leadership-roadmap-and-prioritisation.md",
+   "tags": [
+    "leadership",
+    "strategy",
+    "governance",
+    "platform"
+   ],
+   "sources": [
+    "cncf-platforms-whitepaper",
+    "platformeng-maturity-2026",
+    "cncf-platform-maturity",
+    "dora-2025",
+    "finops-2026",
+    "cncf-meta-kargo"
+   ]
+  },
+  {
+   "slug": "leadership-sourcing-and-managed-services",
+   "type": "Leadership",
+   "path": "pages/leadership/leadership-sourcing-and-managed-services.md",
+   "tags": [
+    "leadership",
+    "sourcing",
+    "strategy",
+    "vendor",
+    "risk"
+   ],
+   "sources": [
+    "cncf-platforms-whitepaper",
+    "platformeng-maturity-2026",
+    "finops-2026",
+    "aws-devops-agent-ga",
+    "azure-sre-agent",
+    "gcp-cloud-assist",
+    "cncf-platform-maturity"
+   ]
+  },
+  {
+   "slug": "leadership-transformation-programme",
+   "type": "Leadership",
+   "path": "pages/leadership/leadership-transformation-programme.md",
+   "tags": [
+    "leadership",
+    "transformation",
+    "strategy",
+    "governance",
+    "platform"
+   ],
+   "sources": [
+    "platformeng-maturity-2026",
+    "cncf-platforms-whitepaper",
+    "cncf-platform-maturity",
+    "team-topologies",
+    "dora-2025",
+    "cncf-meta-kargo",
+    "finops-2026",
+    "gartner-it-spending-2027"
+   ]
+  },
+  {
+   "slug": "leadership-vendor-and-build-vs-buy",
+   "type": "Leadership",
+   "path": "pages/leadership/leadership-vendor-and-build-vs-buy.md",
+   "tags": [
+    "leadership",
+    "strategy",
+    "sourcing",
+    "vendor",
+    "risk"
+   ],
+   "sources": [
+    "cncf-platforms-whitepaper",
+    "platformeng-maturity-2026",
+    "flexera-blog-2026",
+    "gartner-it-spending-2027",
+    "datadog-bits-sre",
+    "resolve-sre1",
+    "traversal-series-b",
+    "aws-devops-agent-ga",
+    "azure-sre-agent",
+    "gcp-cloud-assist",
+    "ai-sre-market-map",
+    "kubesense-ai-sre",
+    "finops-2026"
+   ]
+  },
+  {
    "slug": "argocd",
    "type": "Tool",
    "path": "pages/tools/argocd.md",
@@ -1977,6 +2276,750 @@
    "from": "site-reliability-engineering",
    "type": "wikilink",
    "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "leadership-adoption-and-roi",
+   "type": "depends-on",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "leadership-adoption-and-roi",
+   "type": "uses",
+   "to": "leadership-executive-reporting",
+   "resolved": true
+  },
+  {
+   "from": "leadership-adoption-and-roi",
+   "type": "uses",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "leadership-adoption-and-roi",
+   "type": "uses",
+   "to": "leadership-roadmap-and-prioritisation",
+   "resolved": true
+  },
+  {
+   "from": "leadership-adoption-and-roi",
+   "type": "wikilink",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "leadership-adoption-and-roi",
+   "type": "wikilink",
+   "to": "leadership-executive-reporting",
+   "resolved": true
+  },
+  {
+   "from": "leadership-adoption-and-roi",
+   "type": "wikilink",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "leadership-adoption-and-roi",
+   "type": "wikilink",
+   "to": "leadership-roadmap-and-prioritisation",
+   "resolved": true
+  },
+  {
+   "from": "leadership-ai-strategy",
+   "type": "depends-on",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "leadership-ai-strategy",
+   "type": "uses",
+   "to": "ai-workload-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "leadership-ai-strategy",
+   "type": "uses",
+   "to": "leadership-governance-and-risk",
+   "resolved": true
+  },
+  {
+   "from": "leadership-ai-strategy",
+   "type": "uses",
+   "to": "leadership-org-design-and-skills",
+   "resolved": true
+  },
+  {
+   "from": "leadership-ai-strategy",
+   "type": "wikilink",
+   "to": "aiops",
+   "resolved": true
+  },
+  {
+   "from": "leadership-ai-strategy",
+   "type": "wikilink",
+   "to": "ai-workload-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "leadership-ai-strategy",
+   "type": "wikilink",
+   "to": "leadership-governance-and-risk",
+   "resolved": true
+  },
+  {
+   "from": "leadership-ai-strategy",
+   "type": "wikilink",
+   "to": "leadership-org-design-and-skills",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "synthesises",
+   "to": "leadership-operating-model",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "synthesises",
+   "to": "leadership-budgeting-and-unit-economics",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "synthesises",
+   "to": "leadership-ai-strategy",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "synthesises",
+   "to": "leadership-governance-and-risk",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "synthesises",
+   "to": "leadership-executive-reporting",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "platform-engineering",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-org-design-and-skills",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-budgeting-and-unit-economics",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-governance-and-risk",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-ai-strategy",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-governance-and-risk",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-executive-reporting",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-adoption-and-roi",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-roadmap-and-prioritisation",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-ai-strategy",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "observability",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "opentelemetry",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "cost-management",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-ai-strategy",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "ai-workload-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-vendor-and-build-vs-buy",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-sourcing-and-managed-services",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-transformation-programme",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "outlook-next-3-4-months",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-operating-model",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-budgeting-and-unit-economics",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-ai-strategy",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-governance-and-risk",
+   "resolved": true
+  },
+  {
+   "from": "leadership-briefing",
+   "type": "wikilink",
+   "to": "leadership-executive-reporting",
+   "resolved": true
+  },
+  {
+   "from": "leadership-budgeting-and-unit-economics",
+   "type": "depends-on",
+   "to": "finops",
+   "resolved": true
+  },
+  {
+   "from": "leadership-budgeting-and-unit-economics",
+   "type": "uses",
+   "to": "cost-management",
+   "resolved": true
+  },
+  {
+   "from": "leadership-budgeting-and-unit-economics",
+   "type": "uses",
+   "to": "capacity-planning",
+   "resolved": true
+  },
+  {
+   "from": "leadership-budgeting-and-unit-economics",
+   "type": "uses",
+   "to": "leadership-operating-model",
+   "resolved": true
+  },
+  {
+   "from": "leadership-budgeting-and-unit-economics",
+   "type": "wikilink",
+   "to": "finops",
+   "resolved": true
+  },
+  {
+   "from": "leadership-budgeting-and-unit-economics",
+   "type": "wikilink",
+   "to": "cost-management",
+   "resolved": true
+  },
+  {
+   "from": "leadership-budgeting-and-unit-economics",
+   "type": "wikilink",
+   "to": "capacity-planning",
+   "resolved": true
+  },
+  {
+   "from": "leadership-budgeting-and-unit-economics",
+   "type": "wikilink",
+   "to": "leadership-operating-model",
+   "resolved": true
+  },
+  {
+   "from": "leadership-executive-reporting",
+   "type": "depends-on",
+   "to": "platform-engineering",
+   "resolved": true
+  },
+  {
+   "from": "leadership-executive-reporting",
+   "type": "uses",
+   "to": "leadership-adoption-and-roi",
+   "resolved": true
+  },
+  {
+   "from": "leadership-executive-reporting",
+   "type": "uses",
+   "to": "leadership-budgeting-and-unit-economics",
+   "resolved": true
+  },
+  {
+   "from": "leadership-executive-reporting",
+   "type": "uses",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "leadership-executive-reporting",
+   "type": "wikilink",
+   "to": "platform-engineering",
+   "resolved": true
+  },
+  {
+   "from": "leadership-executive-reporting",
+   "type": "wikilink",
+   "to": "leadership-adoption-and-roi",
+   "resolved": true
+  },
+  {
+   "from": "leadership-executive-reporting",
+   "type": "wikilink",
+   "to": "leadership-budgeting-and-unit-economics",
+   "resolved": true
+  },
+  {
+   "from": "leadership-executive-reporting",
+   "type": "wikilink",
+   "to": "observability-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "leadership-governance-and-risk",
+   "type": "depends-on",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "leadership-governance-and-risk",
+   "type": "uses",
+   "to": "secrets-and-workload-identity",
+   "resolved": true
+  },
+  {
+   "from": "leadership-governance-and-risk",
+   "type": "uses",
+   "to": "change-management",
+   "resolved": true
+  },
+  {
+   "from": "leadership-governance-and-risk",
+   "type": "uses",
+   "to": "leadership-ai-strategy",
+   "resolved": true
+  },
+  {
+   "from": "leadership-governance-and-risk",
+   "type": "wikilink",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "leadership-governance-and-risk",
+   "type": "wikilink",
+   "to": "secrets-and-workload-identity",
+   "resolved": true
+  },
+  {
+   "from": "leadership-governance-and-risk",
+   "type": "wikilink",
+   "to": "change-management",
+   "resolved": true
+  },
+  {
+   "from": "leadership-governance-and-risk",
+   "type": "wikilink",
+   "to": "leadership-ai-strategy",
+   "resolved": true
+  },
+  {
+   "from": "leadership-multi-cloud",
+   "type": "depends-on",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "leadership-multi-cloud",
+   "type": "uses",
+   "to": "leadership-vendor-and-build-vs-buy",
+   "resolved": true
+  },
+  {
+   "from": "leadership-multi-cloud",
+   "type": "uses",
+   "to": "cluster-provisioning",
+   "resolved": true
+  },
+  {
+   "from": "leadership-multi-cloud",
+   "type": "uses",
+   "to": "leadership-budgeting-and-unit-economics",
+   "resolved": true
+  },
+  {
+   "from": "leadership-multi-cloud",
+   "type": "wikilink",
+   "to": "kubernetes-platform",
+   "resolved": true
+  },
+  {
+   "from": "leadership-multi-cloud",
+   "type": "wikilink",
+   "to": "leadership-vendor-and-build-vs-buy",
+   "resolved": true
+  },
+  {
+   "from": "leadership-multi-cloud",
+   "type": "wikilink",
+   "to": "cluster-provisioning",
+   "resolved": true
+  },
+  {
+   "from": "leadership-multi-cloud",
+   "type": "wikilink",
+   "to": "leadership-budgeting-and-unit-economics",
+   "resolved": true
+  },
+  {
+   "from": "leadership-operating-model",
+   "type": "depends-on",
+   "to": "platform-engineering",
+   "resolved": true
+  },
+  {
+   "from": "leadership-operating-model",
+   "type": "uses",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "leadership-operating-model",
+   "type": "uses",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "leadership-operating-model",
+   "type": "uses",
+   "to": "leadership-budgeting-and-unit-economics",
+   "resolved": true
+  },
+  {
+   "from": "leadership-operating-model",
+   "type": "wikilink",
+   "to": "platform-engineering",
+   "resolved": true
+  },
+  {
+   "from": "leadership-operating-model",
+   "type": "wikilink",
+   "to": "internal-developer-platform",
+   "resolved": true
+  },
+  {
+   "from": "leadership-operating-model",
+   "type": "wikilink",
+   "to": "provision-a-new-service",
+   "resolved": true
+  },
+  {
+   "from": "leadership-operating-model",
+   "type": "wikilink",
+   "to": "leadership-budgeting-and-unit-economics",
+   "resolved": true
+  },
+  {
+   "from": "leadership-org-design-and-skills",
+   "type": "depends-on",
+   "to": "platform-engineering",
+   "resolved": true
+  },
+  {
+   "from": "leadership-org-design-and-skills",
+   "type": "uses",
+   "to": "leadership-operating-model",
+   "resolved": true
+  },
+  {
+   "from": "leadership-org-design-and-skills",
+   "type": "uses",
+   "to": "leadership-ai-strategy",
+   "resolved": true
+  },
+  {
+   "from": "leadership-org-design-and-skills",
+   "type": "wikilink",
+   "to": "platform-engineering",
+   "resolved": true
+  },
+  {
+   "from": "leadership-org-design-and-skills",
+   "type": "wikilink",
+   "to": "leadership-operating-model",
+   "resolved": true
+  },
+  {
+   "from": "leadership-org-design-and-skills",
+   "type": "wikilink",
+   "to": "leadership-ai-strategy",
+   "resolved": true
+  },
+  {
+   "from": "leadership-roadmap-and-prioritisation",
+   "type": "depends-on",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "leadership-roadmap-and-prioritisation",
+   "type": "uses",
+   "to": "leadership-operating-model",
+   "resolved": true
+  },
+  {
+   "from": "leadership-roadmap-and-prioritisation",
+   "type": "uses",
+   "to": "leadership-adoption-and-roi",
+   "resolved": true
+  },
+  {
+   "from": "leadership-roadmap-and-prioritisation",
+   "type": "uses",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "leadership-roadmap-and-prioritisation",
+   "type": "wikilink",
+   "to": "golden-path",
+   "resolved": true
+  },
+  {
+   "from": "leadership-roadmap-and-prioritisation",
+   "type": "wikilink",
+   "to": "leadership-operating-model",
+   "resolved": true
+  },
+  {
+   "from": "leadership-roadmap-and-prioritisation",
+   "type": "wikilink",
+   "to": "leadership-adoption-and-roi",
+   "resolved": true
+  },
+  {
+   "from": "leadership-roadmap-and-prioritisation",
+   "type": "wikilink",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "leadership-sourcing-and-managed-services",
+   "type": "depends-on",
+   "to": "platform-engineering",
+   "resolved": true
+  },
+  {
+   "from": "leadership-sourcing-and-managed-services",
+   "type": "uses",
+   "to": "leadership-vendor-and-build-vs-buy",
+   "resolved": true
+  },
+  {
+   "from": "leadership-sourcing-and-managed-services",
+   "type": "uses",
+   "to": "leadership-org-design-and-skills",
+   "resolved": true
+  },
+  {
+   "from": "leadership-sourcing-and-managed-services",
+   "type": "uses",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "leadership-sourcing-and-managed-services",
+   "type": "wikilink",
+   "to": "platform-engineering",
+   "resolved": true
+  },
+  {
+   "from": "leadership-sourcing-and-managed-services",
+   "type": "wikilink",
+   "to": "leadership-vendor-and-build-vs-buy",
+   "resolved": true
+  },
+  {
+   "from": "leadership-sourcing-and-managed-services",
+   "type": "wikilink",
+   "to": "leadership-org-design-and-skills",
+   "resolved": true
+  },
+  {
+   "from": "leadership-sourcing-and-managed-services",
+   "type": "wikilink",
+   "to": "incident-response",
+   "resolved": true
+  },
+  {
+   "from": "leadership-transformation-programme",
+   "type": "depends-on",
+   "to": "platform-engineering",
+   "resolved": true
+  },
+  {
+   "from": "leadership-transformation-programme",
+   "type": "uses",
+   "to": "leadership-operating-model",
+   "resolved": true
+  },
+  {
+   "from": "leadership-transformation-programme",
+   "type": "uses",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "leadership-transformation-programme",
+   "type": "uses",
+   "to": "platform-upgrade",
+   "resolved": true
+  },
+  {
+   "from": "leadership-transformation-programme",
+   "type": "wikilink",
+   "to": "platform-engineering",
+   "resolved": true
+  },
+  {
+   "from": "leadership-transformation-programme",
+   "type": "wikilink",
+   "to": "leadership-operating-model",
+   "resolved": true
+  },
+  {
+   "from": "leadership-transformation-programme",
+   "type": "wikilink",
+   "to": "application-lifecycle",
+   "resolved": true
+  },
+  {
+   "from": "leadership-transformation-programme",
+   "type": "wikilink",
+   "to": "platform-upgrade",
+   "resolved": true
+  },
+  {
+   "from": "leadership-vendor-and-build-vs-buy",
+   "type": "depends-on",
+   "to": "platform-engineering",
+   "resolved": true
+  },
+  {
+   "from": "leadership-vendor-and-build-vs-buy",
+   "type": "uses",
+   "to": "finops",
+   "resolved": true
+  },
+  {
+   "from": "leadership-vendor-and-build-vs-buy",
+   "type": "uses",
+   "to": "leadership-budgeting-and-unit-economics",
+   "resolved": true
+  },
+  {
+   "from": "leadership-vendor-and-build-vs-buy",
+   "type": "uses",
+   "to": "leadership-multi-cloud",
+   "resolved": true
+  },
+  {
+   "from": "leadership-vendor-and-build-vs-buy",
+   "type": "wikilink",
+   "to": "platform-engineering",
+   "resolved": true
+  },
+  {
+   "from": "leadership-vendor-and-build-vs-buy",
+   "type": "wikilink",
+   "to": "finops",
+   "resolved": true
+  },
+  {
+   "from": "leadership-vendor-and-build-vs-buy",
+   "type": "wikilink",
+   "to": "leadership-budgeting-and-unit-economics",
+   "resolved": true
+  },
+  {
+   "from": "leadership-vendor-and-build-vs-buy",
+   "type": "wikilink",
+   "to": "leadership-multi-cloud",
    "resolved": true
   },
   {

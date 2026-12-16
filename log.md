@@ -34,3 +34,10 @@
 - Privacy scrub of `raw/articles/`: 11 captures carried extractor footers with local cache paths; footers removed, a neutral capture note left in place, sha256 recomputed for each
 - Genericized repository-local identifiers: LICENSE holder is `llmwiki contributors`; vendored skill uses `~/github/llmwiki` and `<owner>/<repo>`
 - Verified the scanners on a scratch copy (a planted name and a planted local path each raised errors); corpus lint clean with 16 private terms checked
+
+## [2026-12-16] create | Leadership layer added for a director-level audience
+- New type `Leadership`, directory `pages/leadership/`, 13 pages: operating model; budgeting and unit economics; organisation design and skills; vendor and build-versus-buy; roadmap and prioritisation; governance and risk; executive reporting; adoption and ROI; AI strategy; sourcing and managed services; multi-cloud and sovereignty; transformation programme; `leadership-briefing` (22 director-level questions with sourced answers and links)
+- Frameworks added as sources: CNCF Platforms White Paper, CNCF platform engineering maturity model, Team Topologies, NIST AI 600-1, DORA 2025 report, Gartner IT spending forecast (Oct 2026), Flexera 2026 cloud data
+- Schema: type `Leadership` added to `directories` and section contract; tag taxonomy extended with strategy, governance, budget, org-design, sourcing, risk, transformation, sovereignty, roi, briefing
+- Public boundary check: leadership pages cite only frameworks, surveys and named public vendors; the briefing page is industry-level with no CV, interview or personal framing (recorded in `AGENTS.md` and `SCHEMA.md`)
+- Rebuilt index: 58 pages, 47 sources, 446 edges; lint clean with 16 private terms checked

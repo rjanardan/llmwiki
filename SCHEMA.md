@@ -24,10 +24,13 @@ Spec sources this schema borrows from:
 ```
 pages/workflows/     13  one page per workflow (how work gets done)
 pages/capabilities/  11  platform capabilities and disciplines
+pages/leadership/    13  director-level operating model, money, risk, people, strategy (12 pages + 1 briefing)
 pages/tools/         10  products and open-source projects
 pages/companies/     10  organisations building or buying the above
 pages/outlook/        1  cross-workflow forecast for the quarter
 ```
+
+`pages/leadership/` is the management layer for the same domain: it answers the questions a director of platform engineering is accountable for (operating model, budget and unit economics, organisation and skills, vendor and build-versus-buy, roadmap and prioritisation, governance and risk, executive reporting, adoption and ROI, AI strategy, sourcing and managed services, multi-cloud and sovereignty, transformation programme) and adds one neutral `leadership-briefing` page: twenty-two director-level questions with short sourced answers and links. The briefing is industry-level and public-facing by design — no curriculum vitae material, no interview framing, no personal references.
 
 A page lives in exactly one directory; the directory is determined by `type`.
 
@@ -36,7 +39,7 @@ A page lives in exactly one directory; the directory is determined by `type`.
 ```yaml
 ---
 title: "Platform upgrade: versions, nodes and hardware refresh"   # quote if it contains ": "
-type: Workflow                 # Workflow | Capability | Tool | Company | Outlook
+type: Workflow                 # Workflow | Capability | Leadership | Tool | Company | Outlook
 slug: platform-upgrade         # must equal the filename without .md, unique across the wiki
 summary: "One sentence, used as the index line and the page's lead quote."
 created: 2026-12-16
@@ -77,7 +80,7 @@ Mirror rule: `uses`/`used-by` and `depends-on`/`used-by` pairs are one relations
 
 Frozen list (34). Add here before use; the linter rejects anything else.
 
-`workflow` `capability` `tool` `company` `outlook` · `kubernetes` `gitops` `infrastructure-as-code` `observability` `telemetry` `aiops` `ai-sre` `sre` `incident` `finops` `cost` `security` `identity` `secrets` `policy` `networking` `portal` `catalog` `ai` `gpu` `funding` `vendor` `cloud` `open-source` `lifecycle` `upgrade` `reliability` `developer-experience` `platform`
+`workflow` `capability` `leadership` `tool` `company` `outlook` · `kubernetes` `gitops` `infrastructure-as-code` `observability` `telemetry` `aiops` `ai-sre` `sre` `incident` `finops` `cost` `security` `identity` `secrets` `policy` `networking` `portal` `catalog` `ai` `gpu` `funding` `vendor` `cloud` `open-source` `lifecycle` `upgrade` `reliability` `developer-experience` `platform` · `strategy` `governance` `budget` `org-design` `sourcing` `risk` `transformation` `sovereignty` `roi` `briefing`
 
 ## Section contract
 
@@ -95,6 +98,10 @@ Workflow, Capability (headings as actually used by the 45 pages):
 
 Tool: `## What it is` · `## How AI changes it` · `## Research in progress` · `## Companies piloting` · `## Funding and market` · `## Next 3-4 months (to April 2027)` · `## Open questions`.
 Company: `## What it is` · `## Where AI sits in the product` · `## Pilots and named customers` · `## Funding and market` · `## Next 3-4 months (to April 2027)` · `## Open questions`.
+
+Leadership pages use the same seven headings as Workflow/Capability, with the leadership lens: what a director owns today (operating model, money, controls, people), where AI changes that, research and frameworks, named pilots, budget and market context, the next 3-4 months, open questions. They cite frameworks (CNCF Platforms White Paper, maturity model, Team Topologies, NIST AI 600-1, DORA, FinOps, Flexera, Gartner) and stay at industry level — no organisation-specific or personal material.
+
+The `leadership-briefing` page is the exception to the section contract: it is a question-and-answer page (grouped by theme, questions numbered, answers short with a source and a link), plus "What a strong answer includes" and "Where these answers come from".
 
 Outlook pages replace 1-6 with: corpus summary, forecast table with confidence, what would change the picture, money, what the outlook refuses to claim, questions to carry forward.
 

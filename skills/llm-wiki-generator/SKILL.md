@@ -106,7 +106,7 @@ scripts/          build_index.py, lint.py, search.py - stdlib only
 skills/           this skill, vendored into the repo
 ```
 
-## The spine: workflows first
+## Spine first, then a second layer for a leadership audience
 
 A domain wiki organised by concepts reads as a glossary; organised by workflow it reads
 as an operating manual. Build the spine from the work people do (for platform
@@ -114,6 +114,35 @@ engineering: provision a service, lifecycle, cluster provisioning, upgrade, chan
 management, incident, observability onboarding, capacity, cost, secrets, backup, AI
 workload onboarding, decommission), then hang capabilities, tools and companies off it
 with typed edges. Every workflow page's forward section is where the research happens.
+
+When the user's purpose is preparation for a **director / leadership role** in the domain,
+add a second layer rather than rewriting the technical one:
+
+- New type `Leadership`, directory `pages/leadership/`, same seven-heading contract with
+a leadership lens (what the director owns today / where AI changes that / research and
+frameworks / named pilots / budget and market context / next 3-4 months / open
+questions). Twelve pages that work for platform engineering: operating model, budgeting
+and unit economics, org design and skills, vendor and build-versus-buy, roadmap and
+prioritisation, governance and risk, executive reporting, adoption and ROI, AI strategy,
+sourcing and managed services, multi-cloud and sovereignty, transformation programme.
+- One `leadership-briefing` page: a numbered question-and-answer set (about 20-25
+questions grouped by theme), each answer 2-4 sentences with a figure, a source and a
+link to the deeper page; close with "what a strong answer includes" and "where these
+answers come from". It is the one page that breaks the section contract, so say so in
+SCHEMA.
+- Leadership pages lean on framework and survey sources, not vendor blogs: CNCF
+Platforms White Paper and maturity model, Team Topologies, DORA, State of FinOps,
+Flexera cloud data, Gartner spending forecasts, NIST AI 600-1 for AI governance. Funding
+and vendor-capital facts still come from announcements.
+- These pages are where the public-boundary risk is highest: a leadership wiki invites
+CV material, interview framing and anecdotes. Keep the layer industry-level (see the
+public boundary below) — the briefing is glossary-grade knowledge, never preparation
+notes about a person.
+- Reuse the same tag discipline: add `leadership`, `strategy`, `governance`, `budget`,
+`org-design`, `sourcing`, `risk`, `transformation`, `sovereignty`, `roi`, `briefing` to
+the taxonomy and to the linter's TAGS set, and add `Leadership` to SECTIONS in
+`build_index.py` and to `DIR_BY_TYPE` in the page builder. Relation targets need the
+`leadership/` directory prefix — forgetting it is the first lint failure of this layer.
 
 ## Page contract (frozen section order)
 

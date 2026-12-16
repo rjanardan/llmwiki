@@ -2,6 +2,8 @@
 
 This repository is **public** and is published as a website through GitHub Pages. Everything in it — pages, sources, raw captures, logs, commit messages, git history — is readable by anyone, forever. Read `SCHEMA.md` before changing anything: it holds the page contract, the tag taxonomy, the edge vocabulary, the ingest procedure and the honesty rules. This file adds the boundary rules that apply on top of it.
 
+The `pages/leadership/` layer and the `leadership-briefing` page are industry-level and public-facing by design: they carry frameworks, survey data and sourced answers about the discipline. They must never contain curriculum vitae material, interview framing, a personal career narrative, or a reference to the maintainer's own experience — a question-and-answer page is glossary-grade material, not preparation notes.
+
 If you are here to improve the wiki, follow `SCHEMA.md`. If you are here to answer a question from it, cite page slugs and return to the reader; do not write anything to the repository unless asked.
 
 ## Hard boundary: what is never published here

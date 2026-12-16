@@ -4,7 +4,7 @@ A Karpathy-style **LLM Wiki**: a git repository of interlinked markdown pages th
 
 The pattern comes from Andrej Karpathy's [LLM Wiki gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). The format borrows the load-bearing conventions of Google's [Open Knowledge Format v0.3](https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md) so the same files can later be exported as a knowledge bundle without rewriting them.
 
-**First edition: platform engineering** — infrastructure, site reliability, DevOps, cloud management, Kubernetes, observability. Later domains (AI, LLMs, AGI, knowledge formats) are added as new `pages/<domain>/` trees, not as edits to this one.
+**First edition: platform engineering** — two layers over one domain. The technical layer covers infrastructure, site reliability, DevOps, cloud management, Kubernetes and observability through 13 workflows. The leadership layer covers what a director of platform engineering is accountable for: operating model, budget and unit economics, organisation and skills, vendor strategy, roadmap, governance and risk, executive reporting, adoption and ROI, AI strategy, sourcing, multi-cloud, transformation — plus a neutral question-and-answer briefing for director-level discussions. Later domains (AI, LLMs, AGI, knowledge formats) are added as new `pages/<domain>/` trees, not as edits to this one.
 
 ## Public repository: what is never in it
 
@@ -28,12 +28,13 @@ The test applied to every sentence: *could a stranger with only the cited URLs h
 |---|---|---|
 | Workflows | 13 | `pages/workflows/` — provision a new service, application lifecycle, cluster provisioning, platform upgrade, change management, incident response, observability onboarding, capacity planning, cost management, secrets and identity, backup and recovery, AI workload onboarding, deprecation and decommission |
 | Capabilities | 11 | `pages/capabilities/` — platform engineering, internal developer platform, golden path, Kubernetes platform, GitOps, infrastructure as code, observability, SRE, service mesh, FinOps, AIOps |
+| Leadership | 13 | `pages/leadership/` — operating model, budgeting and unit economics, org design and skills, vendor and build-versus-buy, roadmap and prioritisation, governance and risk, executive reporting, adoption and ROI, AI strategy, sourcing and managed services, multi-cloud and sovereignty, transformation programme, plus `leadership-briefing` (22 director-level questions with sourced answers) |
 | Tools | 10 | `pages/tools/` — Kubernetes, Terraform, Argo CD, Backstage, Prometheus and Grafana, OpenTelemetry, Crossplane, Kyverno, Vault, Datadog |
 | Companies | 10 | `pages/companies/` — Google Cloud, AWS, Azure, Red Hat, HashiCorp, Dynatrace, PagerDuty, Resolve AI, Traversal, Port |
 | Outlook | 1 | `pages/outlook/outlook-next-3-4-months.md` — the quarter's cross-workflow forecast, with confidence and falsifiers |
-| Sources | 40 | `sources.yaml` registry; 15 captured in `raw/articles/` with SHA-256 |
+| Sources | 47 | `sources.yaml` registry; 22 captured in `raw/articles/` with SHA-256 |
 
-Every content page has the same shape: **what exists today**, then how AI changes it, research in progress, companies piloting, funding and market, what to expect in the next 3–4 months (to April 2027), and open questions.
+Every content page has the same shape: **what exists today**, then how AI changes it, research in progress, companies piloting, funding and market, what to expect in the next 3–4 months (to April 2027), and open questions. The `leadership-briefing` page is the exception: a numbered question-and-answer set grouped by theme, each answer short with evidence and a link.
 
 ## Repository layout
 
