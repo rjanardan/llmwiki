@@ -4,7 +4,7 @@ permalink: /about/
 ---
 
 
-**Read the wiki as a website: https://rjanardan.github.io/llmwiki/**
+**Read the wiki as a website: https://rjanardan.github.io/llmwiki/** — GitHub Pages; the site is unpublished while this repository is private and returns when it is made public again.
 
 A Karpathy-style **LLM Wiki**: a git repository of interlinked markdown pages that an LLM agent builds and maintains, sitting between you and the raw sources. Read it in Obsidian, GitHub, or any editor. Cross-references are already there; contradictions are flagged; the synthesis reflects every source ingested.
 

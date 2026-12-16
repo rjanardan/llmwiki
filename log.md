@@ -48,3 +48,8 @@
 - `raw/`, `scripts/`, `skills/` and `sources.yaml` are not published on the site (still in the public repo)
 - Verified: index 200 with 116 page links; incident-response, leadership-briefing and leadership-executive-reporting pages 200; wikilinks fully converted (no literal `[[`); footnotes rendered
 - README and AGENTS.md updated with the site URL and the rebuild step
+
+## [2026-12-16] update | Repository set private for review
+- Visibility changed to private; GitHub Pages unpublished the site for a private repository on this plan (public URL returned 404 immediately after the change)
+- Pages source configuration (branch main, /docs) retained; flipping the repository back to public re-exposes the site from the same source
+- README updated to say the site link is inactive while private
