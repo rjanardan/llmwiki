@@ -60,16 +60,16 @@ Compensation and headcount benchmarks for platform roles are not collected in th
 
 ## Sources
 
-[^team-topologies]: Team Topologies (Skelton and Pais), "Team Topologies: key concepts", https://teamtopologies.com/key-concepts. Retrieved 2026-12-16 (primary).
-[^platformeng-maturity-2026]: platformengineering.org (State of Platform Engineering Vol. 4), "Platform engineering maturity in 2026: What the data tells us", https://platformengineering.org/blog/platform-engineering-maturity-in-2026. Published 2026-01-13. Retrieved 2026-12-16 (research).
-[^dora-2025]: Google Cloud (DORA), "Announcing the 2025 DORA Report: State of AI-Assisted Software Development", https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report. Published 2025-09-23. Retrieved 2026-12-16 (research).
-[^ai-sre-market-map]: Mezmo, "The 2026 AI SRE Market Map: Agents, Harnesses, and the Data Layer", https://www.mezmo.com/learn/the-2026-ai-sre-market-map-agents-harnesses-and-the-data-layer. Published 2026. Retrieved 2026-12-16 (secondary).
-[^aws-devops-agent-ga]: AWS, "AWS DevOps Agent is now generally available", https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/. Published 2026-03-31. Retrieved 2026-12-16 (primary).
-[^cncf-platforms-whitepaper]: CNCF TAG App Delivery, "CNCF Platforms White Paper", https://tag-app-delivery.cncf.io/whitepapers/platforms/. Retrieved 2026-12-16 (primary).
-[^cncf-k8s-ready-for-ai]: CNCF (Vultr), "Your Kubernetes platform is ready for containers. Is it ready for AI?", https://www.cncf.io/blog/2026/08/28/your-kubernetes-platform-is-ready-for-containers-is-it-ready-for-ai/. Published 2026-08-28. Retrieved 2026-12-16 (secondary).
-[^cncf-platform-maturity]: CNCF TAG App Delivery, "Platform Engineering Maturity Model", https://tag-app-delivery.cncf.io/whitepapers/platform-eng-maturity-model/. Retrieved 2026-12-16 (primary).
-[^datadog-bits-sre]: Datadog, "Datadog Launches Bits AI SRE Agent to Resolve Incidents Faster", https://www.datadoghq.com/newsroom/press-releases/datadog-launches-bits-ai-sre-agent-to-resolve-incidents-faster/. Published 2025-12-02. Retrieved 2026-12-16 (primary).
-[^cncf-survey-2025]: CNCF, "Kubernetes Established as the De Facto 'Operating System' for AI as Production Use Hits 82% in 2025 (CNCF Annual Cloud Native Survey)", https://www.cncf.io/announcements/2026/01/20/kubernetes-established-as-the-de-facto-operating-system-for-ai-as-production-use-hits-82-in-2025-cncf-annual-cloud-native-survey/. Published 2026-01-20. Retrieved 2026-12-16 (research).
+[^team-topologies]: Team Topologies (Skelton and Pais), "Team Topologies: key concepts", <https://teamtopologies.com/key-concepts>. Retrieved 2026-12-16 (primary).
+[^platformeng-maturity-2026]: platformengineering.org (State of Platform Engineering Vol. 4), "Platform engineering maturity in 2026: What the data tells us", <https://platformengineering.org/blog/platform-engineering-maturity-in-2026>. Published 2026-01-13. Retrieved 2026-12-16 (research).
+[^dora-2025]: Google Cloud (DORA), "Announcing the 2025 DORA Report: State of AI-Assisted Software Development", <https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report>. Published 2025-09-23. Retrieved 2026-12-16 (research).
+[^ai-sre-market-map]: Mezmo, "The 2026 AI SRE Market Map: Agents, Harnesses, and the Data Layer", <https://www.mezmo.com/learn/the-2026-ai-sre-market-map-agents-harnesses-and-the-data-layer>. Published 2026. Retrieved 2026-12-16 (secondary).
+[^aws-devops-agent-ga]: AWS, "AWS DevOps Agent is now generally available", <https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/>. Published 2026-03-31. Retrieved 2026-12-16 (primary).
+[^cncf-platforms-whitepaper]: CNCF TAG App Delivery, "CNCF Platforms White Paper", <https://tag-app-delivery.cncf.io/whitepapers/platforms/>. Retrieved 2026-12-16 (primary).
+[^cncf-k8s-ready-for-ai]: CNCF (Vultr), "Your Kubernetes platform is ready for containers. Is it ready for AI?", <https://www.cncf.io/blog/2026/08/28/your-kubernetes-platform-is-ready-for-containers-is-it-ready-for-ai/>. Published 2026-08-28. Retrieved 2026-12-16 (secondary).
+[^cncf-platform-maturity]: CNCF TAG App Delivery, "Platform Engineering Maturity Model", <https://tag-app-delivery.cncf.io/whitepapers/platform-eng-maturity-model/>. Retrieved 2026-12-16 (primary).
+[^datadog-bits-sre]: Datadog, "Datadog Launches Bits AI SRE Agent to Resolve Incidents Faster", <https://www.datadoghq.com/newsroom/press-releases/datadog-launches-bits-ai-sre-agent-to-resolve-incidents-faster/>. Published 2025-12-02. Retrieved 2026-12-16 (primary).
+[^cncf-survey-2025]: CNCF, "Kubernetes Established as the De Facto 'Operating System' for AI as Production Use Hits 82% in 2025 (CNCF Annual Cloud Native Survey)", <https://www.cncf.io/announcements/2026/01/20/kubernetes-established-as-the-de-facto-operating-system-for-ai-as-production-use-hits-82-in-2025-cncf-annual-cloud-native-survey/>. Published 2026-01-20. Retrieved 2026-12-16 (research).
 
 ## Related pages
 

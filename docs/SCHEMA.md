@@ -8,8 +8,8 @@ This file is the contract an agent follows when maintaining this wiki. It is the
 Domain: **platform engineering** (infrastructure, site reliability, DevOps, cloud management, Kubernetes, observability). The wiki is expected to grow by domain: add a new domain under `pages/` and a new SCHEMA section, do not rewrite this one.
 
 Spec sources this schema borrows from:
-- Karpathy's LLM Wiki gist: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
-- Open Knowledge Format v0.3: https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md
+- Karpathy's LLM Wiki gist: <https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f>
+- Open Knowledge Format v0.3: <https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md>
 
 ## Layers
 

@@ -63,11 +63,11 @@ Cost recovery is the funding case: retiring services is the cheapest capacity. A
 
 ## Sources
 
-[^backstage-docs]: Backstage (CNCF), "What is Backstage?", https://backstage.io/docs/overview/what-is-backstage/. Retrieved 2026-12-16 (primary).
-[^platformeng-maturity-2026]: platformengineering.org (State of Platform Engineering Vol. 4), "Platform engineering maturity in 2026: What the data tells us", https://platformengineering.org/blog/platform-engineering-maturity-in-2026. Published 2026-01-13. Retrieved 2026-12-16 (research).
-[^finops-2026]: FinOps Foundation / Linux Foundation, "State of FinOps Survey: AI Value and Skills Top Priorities as FinOps Matures Across Technology Value", https://www.linuxfoundation.org/press/state-of-finops-survey-ai-value-and-skills-top-priorities-as-finops-matures-across-technology-value-98-manage-ai-90-saas-64-licensing-48-data-center-1. Published 2026-02-19. Retrieved 2026-12-16 (research).
-[^argocd-docs]: Argo Project (CNCF), "Argo CD documentation", https://argo-cd.readthedocs.io/en/stable/. Retrieved 2026-12-16 (primary).
-[^k8s-docs]: Kubernetes, "Kubernetes documentation", https://kubernetes.io/docs/concepts/. Retrieved 2026-12-16 (primary).
+[^backstage-docs]: Backstage (CNCF), "What is Backstage?", <https://backstage.io/docs/overview/what-is-backstage/>. Retrieved 2026-12-16 (primary).
+[^platformeng-maturity-2026]: platformengineering.org (State of Platform Engineering Vol. 4), "Platform engineering maturity in 2026: What the data tells us", <https://platformengineering.org/blog/platform-engineering-maturity-in-2026>. Published 2026-01-13. Retrieved 2026-12-16 (research).
+[^finops-2026]: FinOps Foundation / Linux Foundation, "State of FinOps Survey: AI Value and Skills Top Priorities as FinOps Matures Across Technology Value", <https://www.linuxfoundation.org/press/state-of-finops-survey-ai-value-and-skills-top-priorities-as-finops-matures-across-technology-value-98-manage-ai-90-saas-64-licensing-48-data-center-1>. Published 2026-02-19. Retrieved 2026-12-16 (research).
+[^argocd-docs]: Argo Project (CNCF), "Argo CD documentation", <https://argo-cd.readthedocs.io/en/stable/>. Retrieved 2026-12-16 (primary).
+[^k8s-docs]: Kubernetes, "Kubernetes documentation", <https://kubernetes.io/docs/concepts/>. Retrieved 2026-12-16 (primary).
 
 ## Related pages
 

@@ -62,13 +62,13 @@ The platform engineering market is estimated at USD 7.30 billion for 2026 rising
 
 ## Sources
 
-[^finops-2026]: FinOps Foundation / Linux Foundation, "State of FinOps Survey: AI Value and Skills Top Priorities as FinOps Matures Across Technology Value", https://www.linuxfoundation.org/press/state-of-finops-survey-ai-value-and-skills-top-priorities-as-finops-matures-across-technology-value-98-manage-ai-90-saas-64-licensing-48-data-center-1. Published 2026-02-19. Retrieved 2026-12-16 (research).
-[^flexera-blog-2026]: Flexera, "Cloud cost management isn't just about cutting waste: What 5 years of Flexera's State of the Cloud data reveals", https://www.flexera.com/blog/finops/cloud-cost-management-trends/. Retrieved 2026-12-16 (secondary).
-[^prosperops-flexera-2026]: ProsperOps, "Flexera's 2026 State of the Cloud Report: 5 Essential FinOps Takeaways", https://www.prosperops.com/blog/flexeras-2026-state-of-the-cloud-report-takeaways/. Published 2026. Retrieved 2026-12-16 (secondary).
-[^gartner-it-spending-2027]: Gartner, "Gartner Forecasts Worldwide IT Spending to Grow 15% in 2027, Totaling $7.35 Trillion", https://www.gartner.com/en/newsroom/press-releases/2026-10-21-gartner-forecasts-worldwide-it-spending-to-grow-15-percent-in-2027-totaling-7-point-35-trillion. Published 2026-10-21. Retrieved 2026-12-16 (secondary).
-[^splunk-downtime]: Splunk (via Traversal citation; gated PDF not read), "The Hidden Costs of Downtime (2026)", https://www.splunk.com/en_us/pdfs/gated/ebooks/the-hidden-costs-of-downtime-2026.pdf. Published 2026. Retrieved 2026-12-16 (secondary).
-[^dora-2025]: Google Cloud (DORA), "Announcing the 2025 DORA Report: State of AI-Assisted Software Development", https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report. Published 2025-09-23. Retrieved 2026-12-16 (research).
-[^emergen-platform-market]: Emergen Research, "Platform Engineering Market Size, Share & Trends (2025-2035)", https://www.emergenresearch.com/industry-report/platform-engineering-market. Retrieved 2026-12-16 (secondary).
+[^finops-2026]: FinOps Foundation / Linux Foundation, "State of FinOps Survey: AI Value and Skills Top Priorities as FinOps Matures Across Technology Value", <https://www.linuxfoundation.org/press/state-of-finops-survey-ai-value-and-skills-top-priorities-as-finops-matures-across-technology-value-98-manage-ai-90-saas-64-licensing-48-data-center-1>. Published 2026-02-19. Retrieved 2026-12-16 (research).
+[^flexera-blog-2026]: Flexera, "Cloud cost management isn't just about cutting waste: What 5 years of Flexera's State of the Cloud data reveals", <https://www.flexera.com/blog/finops/cloud-cost-management-trends/>. Retrieved 2026-12-16 (secondary).
+[^prosperops-flexera-2026]: ProsperOps, "Flexera's 2026 State of the Cloud Report: 5 Essential FinOps Takeaways", <https://www.prosperops.com/blog/flexeras-2026-state-of-the-cloud-report-takeaways/>. Published 2026. Retrieved 2026-12-16 (secondary).
+[^gartner-it-spending-2027]: Gartner, "Gartner Forecasts Worldwide IT Spending to Grow 15% in 2027, Totaling $7.35 Trillion", <https://www.gartner.com/en/newsroom/press-releases/2026-10-21-gartner-forecasts-worldwide-it-spending-to-grow-15-percent-in-2027-totaling-7-point-35-trillion>. Published 2026-10-21. Retrieved 2026-12-16 (secondary).
+[^splunk-downtime]: Splunk (via Traversal citation; gated PDF not read), "The Hidden Costs of Downtime (2026)", <https://www.splunk.com/en_us/pdfs/gated/ebooks/the-hidden-costs-of-downtime-2026.pdf>. Published 2026. Retrieved 2026-12-16 (secondary).
+[^dora-2025]: Google Cloud (DORA), "Announcing the 2025 DORA Report: State of AI-Assisted Software Development", <https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report>. Published 2025-09-23. Retrieved 2026-12-16 (research).
+[^emergen-platform-market]: Emergen Research, "Platform Engineering Market Size, Share & Trends (2025-2035)", <https://www.emergenresearch.com/industry-report/platform-engineering-market>. Retrieved 2026-12-16 (secondary).
 
 ## Related pages
 

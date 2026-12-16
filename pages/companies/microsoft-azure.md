@@ -54,9 +54,9 @@ Hyperscaler; the competitive axis against AWS and Google is agent scope across m
 
 ## Sources
 
-[^azure-sre-agent]: Microsoft, "Azure SRE Agent documentation", https://learn.microsoft.com/en-us/azure/sre-agent/. Retrieved 2026-12-16 (primary).
-[^kubesense-ai-sre]: Kubesense, "Best AI SRE Tool for Kubernetes: EKS, GKE and AKS Compared", https://www.kubesense.ai/blog/best-ai-sre-tool-for-kubernetes/. Published 2026-11-30. Retrieved 2026-12-16 (secondary).
-[^otel-genai]: OpenTelemetry, "Inside the LLM Call: GenAI Observability with OpenTelemetry", https://opentelemetry.io/blog/2026/genai-observability/. Published 2026-05-14. Retrieved 2026-12-16 (primary).
+[^azure-sre-agent]: Microsoft, "Azure SRE Agent documentation", <https://learn.microsoft.com/en-us/azure/sre-agent/>. Retrieved 2026-12-16 (primary).
+[^kubesense-ai-sre]: Kubesense, "Best AI SRE Tool for Kubernetes: EKS, GKE and AKS Compared", <https://www.kubesense.ai/blog/best-ai-sre-tool-for-kubernetes/>. Published 2026-11-30. Retrieved 2026-12-16 (secondary).
+[^otel-genai]: OpenTelemetry, "Inside the LLM Call: GenAI Observability with OpenTelemetry", <https://opentelemetry.io/blog/2026/genai-observability/>. Published 2026-05-14. Retrieved 2026-12-16 (primary).
 
 ## Related pages
 

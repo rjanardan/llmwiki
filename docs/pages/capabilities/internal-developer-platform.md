@@ -61,13 +61,13 @@ Portals are the contested layer of the platform market; the IDP segment accounts
 
 ## Sources
 
-[^backstage-docs]: Backstage (CNCF), "What is Backstage?", https://backstage.io/docs/overview/what-is-backstage/. Retrieved 2026-12-16 (primary).
-[^backstage-mcp-actions]: Backstage (CNCF), "MCP Actions Backend", https://backstage.io/docs/ai/mcp-actions/. Retrieved 2026-12-16 (primary).
-[^port-docs]: Port, "Port documentation", https://docs.port.io/. Retrieved 2026-12-16 (primary).
-[^platformeng-maturity-2026]: platformengineering.org (State of Platform Engineering Vol. 4), "Platform engineering maturity in 2026: What the data tells us", https://platformengineering.org/blog/platform-engineering-maturity-in-2026. Published 2026-01-13. Retrieved 2026-12-16 (research).
-[^cncf-platform-maturity]: CNCF TAG App Delivery, "Platform Engineering Maturity Model", https://tag-app-delivery.cncf.io/whitepapers/platform-eng-maturity-model/. Retrieved 2026-12-16 (primary).
-[^otel-genai]: OpenTelemetry, "Inside the LLM Call: GenAI Observability with OpenTelemetry", https://opentelemetry.io/blog/2026/genai-observability/. Published 2026-05-14. Retrieved 2026-12-16 (primary).
-[^emergen-platform-market]: Emergen Research, "Platform Engineering Market Size, Share & Trends (2025-2035)", https://www.emergenresearch.com/industry-report/platform-engineering-market. Retrieved 2026-12-16 (secondary).
+[^backstage-docs]: Backstage (CNCF), "What is Backstage?", <https://backstage.io/docs/overview/what-is-backstage/>. Retrieved 2026-12-16 (primary).
+[^backstage-mcp-actions]: Backstage (CNCF), "MCP Actions Backend", <https://backstage.io/docs/ai/mcp-actions/>. Retrieved 2026-12-16 (primary).
+[^port-docs]: Port, "Port documentation", <https://docs.port.io/>. Retrieved 2026-12-16 (primary).
+[^platformeng-maturity-2026]: platformengineering.org (State of Platform Engineering Vol. 4), "Platform engineering maturity in 2026: What the data tells us", <https://platformengineering.org/blog/platform-engineering-maturity-in-2026>. Published 2026-01-13. Retrieved 2026-12-16 (research).
+[^cncf-platform-maturity]: CNCF TAG App Delivery, "Platform Engineering Maturity Model", <https://tag-app-delivery.cncf.io/whitepapers/platform-eng-maturity-model/>. Retrieved 2026-12-16 (primary).
+[^otel-genai]: OpenTelemetry, "Inside the LLM Call: GenAI Observability with OpenTelemetry", <https://opentelemetry.io/blog/2026/genai-observability/>. Published 2026-05-14. Retrieved 2026-12-16 (primary).
+[^emergen-platform-market]: Emergen Research, "Platform Engineering Market Size, Share & Trends (2025-2035)", <https://www.emergenresearch.com/industry-report/platform-engineering-market>. Retrieved 2026-12-16 (secondary).
 
 ## Related pages
 

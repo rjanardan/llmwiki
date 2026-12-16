@@ -63,16 +63,16 @@ Traversal USD 120 million Series B at USD 1 billion (December 2026); Resolve AI 
 
 ## Sources
 
-[^datadog-bits-sre]: Datadog, "Datadog Launches Bits AI SRE Agent to Resolve Incidents Faster", https://www.datadoghq.com/newsroom/press-releases/datadog-launches-bits-ai-sre-agent-to-resolve-incidents-faster/. Published 2025-12-02. Retrieved 2026-12-16 (primary).
-[^resolve-sre1]: SiliconANGLE, "Resolve AI's SRE-1 model finds root causes of production alerts as AI agents go on call", https://siliconangle.com/2026/11/19/resolve-ais-sre-1-model-finds-root-causes-of-production-alerts-as-ai-agents-go-on-call/. Published 2026-11-19. Retrieved 2026-12-16 (secondary).
-[^aws-devops-agent-ga]: AWS, "AWS DevOps Agent is now generally available", https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/. Published 2026-03-31. Retrieved 2026-12-16 (primary).
-[^gcp-cloud-assist]: Google Cloud, "Gemini Cloud Assist product page", https://cloud.google.com/products/gemini/cloud-assist. Retrieved 2026-12-16 (primary).
-[^azure-sre-agent]: Microsoft, "Azure SRE Agent documentation", https://learn.microsoft.com/en-us/azure/sre-agent/. Retrieved 2026-12-16 (primary).
-[^ai-sre-market-map]: Mezmo, "The 2026 AI SRE Market Map: Agents, Harnesses, and the Data Layer", https://www.mezmo.com/learn/the-2026-ai-sre-market-map-agents-harnesses-and-the-data-layer. Published 2026. Retrieved 2026-12-16 (secondary).
-[^dynatrace-davis]: Dynatrace, "Dynatrace Davis AI product page", https://www.dynatrace.com/platform/artificial-intelligence/. Retrieved 2026-12-16 (primary).
-[^pagerduty-aiops]: PagerDuty, "PagerDuty AIOps / Signal Intelligence product page", https://www.pagerduty.com/platform/signal-intelligence/. Retrieved 2026-12-16 (primary).
-[^kubesense-ai-sre]: Kubesense, "Best AI SRE Tool for Kubernetes: EKS, GKE and AKS Compared", https://www.kubesense.ai/blog/best-ai-sre-tool-for-kubernetes/. Published 2026-11-30. Retrieved 2026-12-16 (secondary).
-[^traversal-series-b]: Traversal, "We've Raised $120M to Close the Outer Loop of the SDLC with a Superintelligent AI SRE", https://www.traversal.com/blog/traversal-series-b-120-million-ai-sre. Published 2026-12-06. Retrieved 2026-12-16 (primary).
+[^datadog-bits-sre]: Datadog, "Datadog Launches Bits AI SRE Agent to Resolve Incidents Faster", <https://www.datadoghq.com/newsroom/press-releases/datadog-launches-bits-ai-sre-agent-to-resolve-incidents-faster/>. Published 2025-12-02. Retrieved 2026-12-16 (primary).
+[^resolve-sre1]: SiliconANGLE, "Resolve AI's SRE-1 model finds root causes of production alerts as AI agents go on call", <https://siliconangle.com/2026/11/19/resolve-ais-sre-1-model-finds-root-causes-of-production-alerts-as-ai-agents-go-on-call/>. Published 2026-11-19. Retrieved 2026-12-16 (secondary).
+[^aws-devops-agent-ga]: AWS, "AWS DevOps Agent is now generally available", <https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/>. Published 2026-03-31. Retrieved 2026-12-16 (primary).
+[^gcp-cloud-assist]: Google Cloud, "Gemini Cloud Assist product page", <https://cloud.google.com/products/gemini/cloud-assist>. Retrieved 2026-12-16 (primary).
+[^azure-sre-agent]: Microsoft, "Azure SRE Agent documentation", <https://learn.microsoft.com/en-us/azure/sre-agent/>. Retrieved 2026-12-16 (primary).
+[^ai-sre-market-map]: Mezmo, "The 2026 AI SRE Market Map: Agents, Harnesses, and the Data Layer", <https://www.mezmo.com/learn/the-2026-ai-sre-market-map-agents-harnesses-and-the-data-layer>. Published 2026. Retrieved 2026-12-16 (secondary).
+[^dynatrace-davis]: Dynatrace, "Dynatrace Davis AI product page", <https://www.dynatrace.com/platform/artificial-intelligence/>. Retrieved 2026-12-16 (primary).
+[^pagerduty-aiops]: PagerDuty, "PagerDuty AIOps / Signal Intelligence product page", <https://www.pagerduty.com/platform/signal-intelligence/>. Retrieved 2026-12-16 (primary).
+[^kubesense-ai-sre]: Kubesense, "Best AI SRE Tool for Kubernetes: EKS, GKE and AKS Compared", <https://www.kubesense.ai/blog/best-ai-sre-tool-for-kubernetes/>. Published 2026-11-30. Retrieved 2026-12-16 (secondary).
+[^traversal-series-b]: Traversal, "We've Raised $120M to Close the Outer Loop of the SDLC with a Superintelligent AI SRE", <https://www.traversal.com/blog/traversal-series-b-120-million-ai-sre>. Published 2026-12-06. Retrieved 2026-12-16 (primary).
 
 ## Related pages
 

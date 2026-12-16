@@ -56,10 +56,10 @@ A public company defending its data layer against agents built elsewhere; the ma
 
 ## Sources
 
-[^datadog-bits-sre]: Datadog, "Datadog Launches Bits AI SRE Agent to Resolve Incidents Faster", https://www.datadoghq.com/newsroom/press-releases/datadog-launches-bits-ai-sre-agent-to-resolve-incidents-faster/. Published 2025-12-02. Retrieved 2026-12-16 (primary).
-[^datadog-sre-page]: Datadog, "Bits AI SRE product page", https://www.datadoghq.com/product/ai/bits-investigation/. Retrieved 2026-12-16 (primary).
-[^ai-sre-market-map]: Mezmo, "The 2026 AI SRE Market Map: Agents, Harnesses, and the Data Layer", https://www.mezmo.com/learn/the-2026-ai-sre-market-map-agents-harnesses-and-the-data-layer. Published 2026. Retrieved 2026-12-16 (secondary).
-[^otel-genai]: OpenTelemetry, "Inside the LLM Call: GenAI Observability with OpenTelemetry", https://opentelemetry.io/blog/2026/genai-observability/. Published 2026-05-14. Retrieved 2026-12-16 (primary).
+[^datadog-bits-sre]: Datadog, "Datadog Launches Bits AI SRE Agent to Resolve Incidents Faster", <https://www.datadoghq.com/newsroom/press-releases/datadog-launches-bits-ai-sre-agent-to-resolve-incidents-faster/>. Published 2025-12-02. Retrieved 2026-12-16 (primary).
+[^datadog-sre-page]: Datadog, "Bits AI SRE product page", <https://www.datadoghq.com/product/ai/bits-investigation/>. Retrieved 2026-12-16 (primary).
+[^ai-sre-market-map]: Mezmo, "The 2026 AI SRE Market Map: Agents, Harnesses, and the Data Layer", <https://www.mezmo.com/learn/the-2026-ai-sre-market-map-agents-harnesses-and-the-data-layer>. Published 2026. Retrieved 2026-12-16 (secondary).
+[^otel-genai]: OpenTelemetry, "Inside the LLM Call: GenAI Observability with OpenTelemetry", <https://opentelemetry.io/blog/2026/genai-observability/>. Published 2026-05-14. Retrieved 2026-12-16 (primary).
 
 ## Related pages
 

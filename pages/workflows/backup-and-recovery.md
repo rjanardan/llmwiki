@@ -60,11 +60,11 @@ Data protection is an incumbent market; the cost pressure is visible in FinOps d
 
 ## Sources
 
-[^velero-docs]: Velero (CNCF), "Velero documentation", https://velero.io/docs/v1.19/. Retrieved 2026-12-16 (primary).
-[^sre-book]: Google, "Site Reliability Engineering (book, table of contents)", https://sre.google/sre-book/table-of-contents/. Published 2016. Retrieved 2026-12-16 (primary).
-[^k8s-docs]: Kubernetes, "Kubernetes documentation", https://kubernetes.io/docs/concepts/. Retrieved 2026-12-16 (primary).
-[^cncf-heterogeneous]: CNCF (Vultr), "CPU + GPU: Why AI platform engineering is a heterogeneous infrastructure problem", https://www.cncf.io/blog/2026/09/04/cpu-gpu-why-ai-platform-engineering-is-a-heterogeneous-infrastructure-problem/. Published 2026-09-04. Retrieved 2026-12-16 (secondary).
-[^finops-2026]: FinOps Foundation / Linux Foundation, "State of FinOps Survey: AI Value and Skills Top Priorities as FinOps Matures Across Technology Value", https://www.linuxfoundation.org/press/state-of-finops-survey-ai-value-and-skills-top-priorities-as-finops-matures-across-technology-value-98-manage-ai-90-saas-64-licensing-48-data-center-1. Published 2026-02-19. Retrieved 2026-12-16 (research).
+[^velero-docs]: Velero (CNCF), "Velero documentation", <https://velero.io/docs/v1.19/>. Retrieved 2026-12-16 (primary).
+[^sre-book]: Google, "Site Reliability Engineering (book, table of contents)", <https://sre.google/sre-book/table-of-contents/>. Published 2016. Retrieved 2026-12-16 (primary).
+[^k8s-docs]: Kubernetes, "Kubernetes documentation", <https://kubernetes.io/docs/concepts/>. Retrieved 2026-12-16 (primary).
+[^cncf-heterogeneous]: CNCF (Vultr), "CPU + GPU: Why AI platform engineering is a heterogeneous infrastructure problem", <https://www.cncf.io/blog/2026/09/04/cpu-gpu-why-ai-platform-engineering-is-a-heterogeneous-infrastructure-problem/>. Published 2026-09-04. Retrieved 2026-12-16 (secondary).
+[^finops-2026]: FinOps Foundation / Linux Foundation, "State of FinOps Survey: AI Value and Skills Top Priorities as FinOps Matures Across Technology Value", <https://www.linuxfoundation.org/press/state-of-finops-survey-ai-value-and-skills-top-priorities-as-finops-matures-across-technology-value-98-manage-ai-90-saas-64-licensing-48-data-center-1>. Published 2026-02-19. Retrieved 2026-12-16 (research).
 
 ## Related pages
 

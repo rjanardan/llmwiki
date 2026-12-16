@@ -50,9 +50,9 @@ A subsidiary of IBM. Distribution vendors are the counterweight to hyperscaler b
 
 ## Sources
 
-[^redhat-openshift]: Red Hat, "Red Hat OpenShift", https://www.redhat.com/en/technologies/cloud-computing/openshift. Retrieved 2026-12-16 (primary).
-[^cncf-survey-2025]: CNCF, "Kubernetes Established as the De Facto 'Operating System' for AI as Production Use Hits 82% in 2025 (CNCF Annual Cloud Native Survey)", https://www.cncf.io/announcements/2026/01/20/kubernetes-established-as-the-de-facto-operating-system-for-ai-as-production-use-hits-82-in-2025-cncf-annual-cloud-native-survey/. Published 2026-01-20. Retrieved 2026-12-16 (research).
-[^k8s-wg-device-management]: Kubernetes, "Spotlight on WG Device Management", https://kubernetes.io/blog/2026/06/24/wg-device-management-spotlight-2026/. Published 2026-06-24. Retrieved 2026-12-16 (primary).
+[^redhat-openshift]: Red Hat, "Red Hat OpenShift", <https://www.redhat.com/en/technologies/cloud-computing/openshift>. Retrieved 2026-12-16 (primary).
+[^cncf-survey-2025]: CNCF, "Kubernetes Established as the De Facto 'Operating System' for AI as Production Use Hits 82% in 2025 (CNCF Annual Cloud Native Survey)", <https://www.cncf.io/announcements/2026/01/20/kubernetes-established-as-the-de-facto-operating-system-for-ai-as-production-use-hits-82-in-2025-cncf-annual-cloud-native-survey/>. Published 2026-01-20. Retrieved 2026-12-16 (research).
+[^k8s-wg-device-management]: Kubernetes, "Spotlight on WG Device Management", <https://kubernetes.io/blog/2026/06/24/wg-device-management-spotlight-2026/>. Published 2026-06-24. Retrieved 2026-12-16 (primary).
 
 ## Related pages
 

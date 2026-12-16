@@ -55,9 +55,9 @@ Open source under CNCF; commercial offerings bundled by platform vendors.
 
 ## Sources
 
-[^crossplane-docs]: Crossplane (CNCF), "Crossplane documentation", https://docs.crossplane.io/. Retrieved 2026-12-16 (primary).
-[^terraform-docs]: HashiCorp, "Terraform documentation", https://developer.hashicorp.com/terraform/docs. Retrieved 2026-12-16 (primary).
-[^cncf-heterogeneous]: CNCF (Vultr), "CPU + GPU: Why AI platform engineering is a heterogeneous infrastructure problem", https://www.cncf.io/blog/2026/09/04/cpu-gpu-why-ai-platform-engineering-is-a-heterogeneous-infrastructure-problem/. Published 2026-09-04. Retrieved 2026-12-16 (secondary).
+[^crossplane-docs]: Crossplane (CNCF), "Crossplane documentation", <https://docs.crossplane.io/>. Retrieved 2026-12-16 (primary).
+[^terraform-docs]: HashiCorp, "Terraform documentation", <https://developer.hashicorp.com/terraform/docs>. Retrieved 2026-12-16 (primary).
+[^cncf-heterogeneous]: CNCF (Vultr), "CPU + GPU: Why AI platform engineering is a heterogeneous infrastructure problem", <https://www.cncf.io/blog/2026/09/04/cpu-gpu-why-ai-platform-engineering-is-a-heterogeneous-infrastructure-problem/>. Published 2026-09-04. Retrieved 2026-12-16 (secondary).
 
 ## Related pages
 

@@ -63,13 +63,13 @@ Providers are bundling agents into managed offerings rather than pricing them se
 
 ## Sources
 
-[^cncf-platforms-whitepaper]: CNCF TAG App Delivery, "CNCF Platforms White Paper", https://tag-app-delivery.cncf.io/whitepapers/platforms/. Retrieved 2026-12-16 (primary).
-[^platformeng-maturity-2026]: platformengineering.org (State of Platform Engineering Vol. 4), "Platform engineering maturity in 2026: What the data tells us", https://platformengineering.org/blog/platform-engineering-maturity-in-2026. Published 2026-01-13. Retrieved 2026-12-16 (research).
-[^finops-2026]: FinOps Foundation / Linux Foundation, "State of FinOps Survey: AI Value and Skills Top Priorities as FinOps Matures Across Technology Value", https://www.linuxfoundation.org/press/state-of-finops-survey-ai-value-and-skills-top-priorities-as-finops-matures-across-technology-value-98-manage-ai-90-saas-64-licensing-48-data-center-1. Published 2026-02-19. Retrieved 2026-12-16 (research).
-[^aws-devops-agent-ga]: AWS, "AWS DevOps Agent is now generally available", https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/. Published 2026-03-31. Retrieved 2026-12-16 (primary).
-[^azure-sre-agent]: Microsoft, "Azure SRE Agent documentation", https://learn.microsoft.com/en-us/azure/sre-agent/. Retrieved 2026-12-16 (primary).
-[^gcp-cloud-assist]: Google Cloud, "Gemini Cloud Assist product page", https://cloud.google.com/products/gemini/cloud-assist. Retrieved 2026-12-16 (primary).
-[^cncf-platform-maturity]: CNCF TAG App Delivery, "Platform Engineering Maturity Model", https://tag-app-delivery.cncf.io/whitepapers/platform-eng-maturity-model/. Retrieved 2026-12-16 (primary).
+[^cncf-platforms-whitepaper]: CNCF TAG App Delivery, "CNCF Platforms White Paper", <https://tag-app-delivery.cncf.io/whitepapers/platforms/>. Retrieved 2026-12-16 (primary).
+[^platformeng-maturity-2026]: platformengineering.org (State of Platform Engineering Vol. 4), "Platform engineering maturity in 2026: What the data tells us", <https://platformengineering.org/blog/platform-engineering-maturity-in-2026>. Published 2026-01-13. Retrieved 2026-12-16 (research).
+[^finops-2026]: FinOps Foundation / Linux Foundation, "State of FinOps Survey: AI Value and Skills Top Priorities as FinOps Matures Across Technology Value", <https://www.linuxfoundation.org/press/state-of-finops-survey-ai-value-and-skills-top-priorities-as-finops-matures-across-technology-value-98-manage-ai-90-saas-64-licensing-48-data-center-1>. Published 2026-02-19. Retrieved 2026-12-16 (research).
+[^aws-devops-agent-ga]: AWS, "AWS DevOps Agent is now generally available", <https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/>. Published 2026-03-31. Retrieved 2026-12-16 (primary).
+[^azure-sre-agent]: Microsoft, "Azure SRE Agent documentation", <https://learn.microsoft.com/en-us/azure/sre-agent/>. Retrieved 2026-12-16 (primary).
+[^gcp-cloud-assist]: Google Cloud, "Gemini Cloud Assist product page", <https://cloud.google.com/products/gemini/cloud-assist>. Retrieved 2026-12-16 (primary).
+[^cncf-platform-maturity]: CNCF TAG App Delivery, "Platform Engineering Maturity Model", <https://tag-app-delivery.cncf.io/whitepapers/platform-eng-maturity-model/>. Retrieved 2026-12-16 (primary).
 
 ## Related pages
 

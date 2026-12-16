@@ -56,9 +56,9 @@ HashiCorp (IBM) and the OpenTofu community. Value is moving to the platform laye
 
 ## Sources
 
-[^terraform-docs]: HashiCorp, "Terraform documentation", https://developer.hashicorp.com/terraform/docs. Retrieved 2026-12-16 (primary).
-[^aws-devops-agent-ga]: AWS, "AWS DevOps Agent is now generally available", https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/. Published 2026-03-31. Retrieved 2026-12-16 (primary).
-[^cncf-meta-kargo]: CNCF, "Meta Wins CNCF End User Case Study Contest for Accelerating AI Infrastructure Deployments From Hours to Minutes", https://www.cncf.io/announcements/2026/11/11/meta-wins-cncf-end-user-case-study-contest-for-accelerating-ai-infrastructure-deployments-from-hours-to-minutes/. Published 2026-11-11. Retrieved 2026-12-16 (primary).
+[^terraform-docs]: HashiCorp, "Terraform documentation", <https://developer.hashicorp.com/terraform/docs>. Retrieved 2026-12-16 (primary).
+[^aws-devops-agent-ga]: AWS, "AWS DevOps Agent is now generally available", <https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/>. Published 2026-03-31. Retrieved 2026-12-16 (primary).
+[^cncf-meta-kargo]: CNCF, "Meta Wins CNCF End User Case Study Contest for Accelerating AI Infrastructure Deployments From Hours to Minutes", <https://www.cncf.io/announcements/2026/11/11/meta-wins-cncf-end-user-case-study-contest-for-accelerating-ai-infrastructure-deployments-from-hours-to-minutes/>. Published 2026-11-11. Retrieved 2026-12-16 (primary).
 
 ## Related pages
 

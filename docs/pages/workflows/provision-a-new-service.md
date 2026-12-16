@@ -66,17 +66,17 @@ Analyst estimates put the platform engineering market at USD 7.30 billion in 202
 
 ## Sources
 
-[^platformeng-maturity-2026]: platformengineering.org (State of Platform Engineering Vol. 4), "Platform engineering maturity in 2026: What the data tells us", https://platformengineering.org/blog/platform-engineering-maturity-in-2026. Published 2026-01-13. Retrieved 2026-12-16 (research).
-[^backstage-docs]: Backstage (CNCF), "What is Backstage?", https://backstage.io/docs/overview/what-is-backstage/. Retrieved 2026-12-16 (primary).
-[^backstage-mcp-actions]: Backstage (CNCF), "MCP Actions Backend", https://backstage.io/docs/ai/mcp-actions/. Retrieved 2026-12-16 (primary).
-[^argocd-docs]: Argo Project (CNCF), "Argo CD documentation", https://argo-cd.readthedocs.io/en/stable/. Retrieved 2026-12-16 (primary).
-[^kyverno-docs]: Kyverno (CNCF), "Kyverno documentation", https://kyverno.io/docs/introduction/. Retrieved 2026-12-16 (primary).
-[^cncf-platform-maturity]: CNCF TAG App Delivery, "Platform Engineering Maturity Model", https://tag-app-delivery.cncf.io/whitepapers/platform-eng-maturity-model/. Retrieved 2026-12-16 (primary).
-[^otel-genai]: OpenTelemetry, "Inside the LLM Call: GenAI Observability with OpenTelemetry", https://opentelemetry.io/blog/2026/genai-observability/. Published 2026-05-14. Retrieved 2026-12-16 (primary).
-[^aws-devops-agent-ga]: AWS, "AWS DevOps Agent is now generally available", https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/. Published 2026-03-31. Retrieved 2026-12-16 (primary).
-[^gcp-cloud-assist]: Google Cloud, "Gemini Cloud Assist product page", https://cloud.google.com/products/gemini/cloud-assist. Retrieved 2026-12-16 (primary).
-[^azure-sre-agent]: Microsoft, "Azure SRE Agent documentation", https://learn.microsoft.com/en-us/azure/sre-agent/. Retrieved 2026-12-16 (primary).
-[^emergen-platform-market]: Emergen Research, "Platform Engineering Market Size, Share & Trends (2025-2035)", https://www.emergenresearch.com/industry-report/platform-engineering-market. Retrieved 2026-12-16 (secondary).
+[^platformeng-maturity-2026]: platformengineering.org (State of Platform Engineering Vol. 4), "Platform engineering maturity in 2026: What the data tells us", <https://platformengineering.org/blog/platform-engineering-maturity-in-2026>. Published 2026-01-13. Retrieved 2026-12-16 (research).
+[^backstage-docs]: Backstage (CNCF), "What is Backstage?", <https://backstage.io/docs/overview/what-is-backstage/>. Retrieved 2026-12-16 (primary).
+[^backstage-mcp-actions]: Backstage (CNCF), "MCP Actions Backend", <https://backstage.io/docs/ai/mcp-actions/>. Retrieved 2026-12-16 (primary).
+[^argocd-docs]: Argo Project (CNCF), "Argo CD documentation", <https://argo-cd.readthedocs.io/en/stable/>. Retrieved 2026-12-16 (primary).
+[^kyverno-docs]: Kyverno (CNCF), "Kyverno documentation", <https://kyverno.io/docs/introduction/>. Retrieved 2026-12-16 (primary).
+[^cncf-platform-maturity]: CNCF TAG App Delivery, "Platform Engineering Maturity Model", <https://tag-app-delivery.cncf.io/whitepapers/platform-eng-maturity-model/>. Retrieved 2026-12-16 (primary).
+[^otel-genai]: OpenTelemetry, "Inside the LLM Call: GenAI Observability with OpenTelemetry", <https://opentelemetry.io/blog/2026/genai-observability/>. Published 2026-05-14. Retrieved 2026-12-16 (primary).
+[^aws-devops-agent-ga]: AWS, "AWS DevOps Agent is now generally available", <https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/>. Published 2026-03-31. Retrieved 2026-12-16 (primary).
+[^gcp-cloud-assist]: Google Cloud, "Gemini Cloud Assist product page", <https://cloud.google.com/products/gemini/cloud-assist>. Retrieved 2026-12-16 (primary).
+[^azure-sre-agent]: Microsoft, "Azure SRE Agent documentation", <https://learn.microsoft.com/en-us/azure/sre-agent/>. Retrieved 2026-12-16 (primary).
+[^emergen-platform-market]: Emergen Research, "Platform Engineering Market Size, Share & Trends (2025-2035)", <https://www.emergenresearch.com/industry-report/platform-engineering-market>. Retrieved 2026-12-16 (secondary).
 
 ## Related pages
 

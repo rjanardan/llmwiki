@@ -46,6 +46,23 @@ kramdown:
 """
 
 
+
+BARE_URL = re.compile(r'(?<![\("<])(https?://[^\s<>)\]]+)')
+
+
+def autolink(text):
+    """Wrap bare URLs in angle brackets so kramdown renders them as links.
+    Trailing sentence punctuation is kept outside the link."""
+    def repl(m):
+        url = m.group(1)
+        tail = ""
+        while url and url[-1] in ".,;:*":
+            tail = url[-1] + tail
+            url = url[:-1]
+        return "<%s>%s" % (url, tail)
+    return BARE_URL.sub(repl, text)
+
+
 def rel(from_rel, to_rel):
     """Relative path from one docs/ file (posix) to another, e.g. pages/workflows/x.md."""
     a = from_rel.split("/")[:-1]          # directory parts of the source file
@@ -69,7 +86,7 @@ def main():
             if slug not in target:
                 return m.group(0)
             return "[%s](%s)" % (slug, rel(this_rel, target[slug]))
-        return re.sub(r"\[\[([A-Za-z0-9_ -]+)\]\]", repl, text)
+        return autolink(re.sub(r"\[\[([A-Za-z0-9_ -]+)\]\]", repl, text))
 
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)

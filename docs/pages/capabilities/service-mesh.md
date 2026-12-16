@@ -55,10 +55,10 @@ The mesh market consolidated around platform vendors and cloud providers; standa
 
 ## Sources
 
-[^istio-docs]: Istio, "Istio documentation", https://istio.io/latest/docs/. Retrieved 2026-12-16 (primary).
-[^linkerd-docs]: Linkerd, "Linkerd documentation", https://linkerd.io/2.17/overview/. Retrieved 2026-12-16 (primary).
-[^k8s-docs]: Kubernetes, "Kubernetes documentation", https://kubernetes.io/docs/concepts/. Retrieved 2026-12-16 (primary).
-[^sre-book]: Google, "Site Reliability Engineering (book, table of contents)", https://sre.google/sre-book/table-of-contents/. Published 2016. Retrieved 2026-12-16 (primary).
+[^istio-docs]: Istio, "Istio documentation", <https://istio.io/latest/docs/>. Retrieved 2026-12-16 (primary).
+[^linkerd-docs]: Linkerd, "Linkerd documentation", <https://linkerd.io/2.17/overview/>. Retrieved 2026-12-16 (primary).
+[^k8s-docs]: Kubernetes, "Kubernetes documentation", <https://kubernetes.io/docs/concepts/>. Retrieved 2026-12-16 (primary).
+[^sre-book]: Google, "Site Reliability Engineering (book, table of contents)", <https://sre.google/sre-book/table-of-contents/>. Published 2016. Retrieved 2026-12-16 (primary).
 
 ## Related pages
 

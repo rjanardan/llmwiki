@@ -51,9 +51,9 @@ Private vendor in the internal developer platform segment; platform budgets are 
 
 ## Sources
 
-[^port-docs]: Port, "Port documentation", https://docs.port.io/. Retrieved 2026-12-16 (primary).
-[^backstage-docs]: Backstage (CNCF), "What is Backstage?", https://backstage.io/docs/overview/what-is-backstage/. Retrieved 2026-12-16 (primary).
-[^platformeng-maturity-2026]: platformengineering.org (State of Platform Engineering Vol. 4), "Platform engineering maturity in 2026: What the data tells us", https://platformengineering.org/blog/platform-engineering-maturity-in-2026. Published 2026-01-13. Retrieved 2026-12-16 (research).
+[^port-docs]: Port, "Port documentation", <https://docs.port.io/>. Retrieved 2026-12-16 (primary).
+[^backstage-docs]: Backstage (CNCF), "What is Backstage?", <https://backstage.io/docs/overview/what-is-backstage/>. Retrieved 2026-12-16 (primary).
+[^platformeng-maturity-2026]: platformengineering.org (State of Platform Engineering Vol. 4), "Platform engineering maturity in 2026: What the data tells us", <https://platformengineering.org/blog/platform-engineering-maturity-in-2026>. Published 2026-01-13. Retrieved 2026-12-16 (research).
 
 ## Related pages
 

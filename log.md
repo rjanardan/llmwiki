@@ -58,3 +58,8 @@
 - Visibility: private → public (review period ended after browser access requested)
 - Making the repository private had removed the Pages site (API returned 404, public URL 404); re-enabled with source branch main, path /docs
 - Site rebuilt and verified at https://rjanardan.github.io/llmwiki/
+
+## [2026-12-16] update | Reference URLs made clickable on the website
+- Cause: Jekyll's kramdown does not autolink bare URLs, so footnote definitions and bare links rendered as text
+- Fix: footnote definition lines now wrap the URL in angle brackets in all 58 pages (`<https://…>`), the page builder emits the same form, and `scripts/build_pages.py` autolinks any remaining bare URL in docs/ (trailing punctuation kept outside the link)
+- Rebuilt docs/ and pushed; lint clean

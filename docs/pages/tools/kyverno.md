@@ -54,9 +54,9 @@ Open source under CNCF, with commercial policy platforms competing.
 
 ## Sources
 
-[^kyverno-docs]: Kyverno (CNCF), "Kyverno documentation", https://kyverno.io/docs/introduction/. Retrieved 2026-12-16 (primary).
-[^k8s-docs]: Kubernetes, "Kubernetes documentation", https://kubernetes.io/docs/concepts/. Retrieved 2026-12-16 (primary).
-[^argocd-docs]: Argo Project (CNCF), "Argo CD documentation", https://argo-cd.readthedocs.io/en/stable/. Retrieved 2026-12-16 (primary).
+[^kyverno-docs]: Kyverno (CNCF), "Kyverno documentation", <https://kyverno.io/docs/introduction/>. Retrieved 2026-12-16 (primary).
+[^k8s-docs]: Kubernetes, "Kubernetes documentation", <https://kubernetes.io/docs/concepts/>. Retrieved 2026-12-16 (primary).
+[^argocd-docs]: Argo Project (CNCF), "Argo CD documentation", <https://argo-cd.readthedocs.io/en/stable/>. Retrieved 2026-12-16 (primary).
 
 ## Related pages
 

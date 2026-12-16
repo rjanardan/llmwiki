@@ -4,7 +4,7 @@ permalink: /about/
 ---
 
 
-**Read the wiki as a website: https://rjanardan.github.io/llmwiki/** (GitHub Pages, built from `docs/`).
+**Read the wiki as a website: <https://rjanardan.github.io/llmwiki/>** (GitHub Pages, built from `docs/`).
 
 A Karpathy-style **LLM Wiki**: a git repository of interlinked markdown pages that an LLM agent builds and maintains, sitting between you and the raw sources. Read it in Obsidian, GitHub, or any editor. Cross-references are already there; contradictions are flagged; the synthesis reflects every source ingested.
 
@@ -111,7 +111,7 @@ The build was commissioned without answers to five scoping questions, so these d
 
 ## Publishing as a website (GitHub Pages)
 
-Live at **https://rjanardan.github.io/llmwiki/** (Pages source: branch `main`, folder `/docs`). GitHub Pages runs Jekyll, which turns any `.md` with YAML front matter into `.html`; wikilinks are not supported by Jekyll, so the site is built from a converted copy.
+Live at **<https://rjanardan.github.io/llmwiki/>** (Pages source: branch `main`, folder `/docs`). GitHub Pages runs Jekyll, which turns any `.md` with YAML front matter into `.html`; wikilinks are not supported by Jekyll, so the site is built from a converted copy.
 
 ```bash
 python3 scripts/build_pages.py    # writes docs/ from pages/, index.md, README.md, SCHEMA.md, AGENTS.md

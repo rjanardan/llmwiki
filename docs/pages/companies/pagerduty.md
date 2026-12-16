@@ -51,9 +51,9 @@ Public company; the risk is disintermediation if an investigation agent also han
 
 ## Sources
 
-[^pagerduty-aiops]: PagerDuty, "PagerDuty AIOps / Signal Intelligence product page", https://www.pagerduty.com/platform/signal-intelligence/. Retrieved 2026-12-16 (primary).
-[^datadog-bits-sre]: Datadog, "Datadog Launches Bits AI SRE Agent to Resolve Incidents Faster", https://www.datadoghq.com/newsroom/press-releases/datadog-launches-bits-ai-sre-agent-to-resolve-incidents-faster/. Published 2025-12-02. Retrieved 2026-12-16 (primary).
-[^resolve-sre1]: SiliconANGLE, "Resolve AI's SRE-1 model finds root causes of production alerts as AI agents go on call", https://siliconangle.com/2026/11/19/resolve-ais-sre-1-model-finds-root-causes-of-production-alerts-as-ai-agents-go-on-call/. Published 2026-11-19. Retrieved 2026-12-16 (secondary).
+[^pagerduty-aiops]: PagerDuty, "PagerDuty AIOps / Signal Intelligence product page", <https://www.pagerduty.com/platform/signal-intelligence/>. Retrieved 2026-12-16 (primary).
+[^datadog-bits-sre]: Datadog, "Datadog Launches Bits AI SRE Agent to Resolve Incidents Faster", <https://www.datadoghq.com/newsroom/press-releases/datadog-launches-bits-ai-sre-agent-to-resolve-incidents-faster/>. Published 2025-12-02. Retrieved 2026-12-16 (primary).
+[^resolve-sre1]: SiliconANGLE, "Resolve AI's SRE-1 model finds root causes of production alerts as AI agents go on call", <https://siliconangle.com/2026/11/19/resolve-ais-sre-1-model-finds-root-causes-of-production-alerts-as-ai-agents-go-on-call/>. Published 2026-11-19. Retrieved 2026-12-16 (secondary).
 
 ## Related pages
 

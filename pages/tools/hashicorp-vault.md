@@ -53,8 +53,8 @@ HashiCorp is part of IBM; workload identity providers compete on breadth.
 
 ## Sources
 
-[^vault-docs]: HashiCorp, "Vault documentation", https://developer.hashicorp.com/vault/docs. Retrieved 2026-12-16 (primary).
-[^aws-devops-agent-ga]: AWS, "AWS DevOps Agent is now generally available", https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/. Published 2026-03-31. Retrieved 2026-12-16 (primary).
+[^vault-docs]: HashiCorp, "Vault documentation", <https://developer.hashicorp.com/vault/docs>. Retrieved 2026-12-16 (primary).
+[^aws-devops-agent-ga]: AWS, "AWS DevOps Agent is now generally available", <https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/>. Published 2026-03-31. Retrieved 2026-12-16 (primary).
 
 ## Related pages
 
