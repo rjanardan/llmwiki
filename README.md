@@ -6,6 +6,22 @@ The pattern comes from Andrej Karpathy's [LLM Wiki gist](https://gist.github.com
 
 **First edition: platform engineering** — infrastructure, site reliability, DevOps, cloud management, Kubernetes, observability. Later domains (AI, LLMs, AGI, knowledge formats) are added as new `pages/<domain>/` trees, not as edits to this one.
 
+## Public repository: what is never in it
+
+This repository is public and is published as a website through GitHub Pages. Everything committed here — pages, sources, raw captures, logs, commit messages, git history — is readable by anyone. The boundary rules are binding for every agent and human that edits it; they live in [`AGENTS.md`](AGENTS.md) and [`SCHEMA.md`](SCHEMA.md) ("Public boundary").
+
+Never published here:
+
+1. **Personal life** — the maintainer's name, contact details, city, family, health, finances, job search, interviews, salary or career history. No page is written about the maintainer.
+2. **Employment** — the employer's name, internal projects, products, customers, incidents, metrics, URLs, documents or code names.
+3. **Private notes** — anything from the Obsidian vault, journals, emails, chats, CVs or drafts. Private material is used **only to choose which public topics are worth covering**; it is never a source, never quoted, never paraphrased into a citable claim.
+4. **Machine leakage** — local paths, hostnames, credentials, tokens, environment files, cache paths, screenshots of the desktop.
+5. **Third-party private data** — customer names not public in the source, private messages, anything under a non-disclosure agreement.
+
+The test applied to every sentence: *could a stranger with only the cited URLs have written it?* If not, the sentence stays out. When a fact can only come from private context, the page says "not found in public sources as of <date>" — that is the correct output.
+
+`scripts/lint.py` fails the build on local-path or credential patterns in tracked markdown, and reads an optional private term list at `~/.config/llmwiki/private-terms.txt` (kept outside the repository) so a name, employer or project term cannot land by accident. The list never enters git; only that it exists is documented here.
+
 ## What is in the first edition
 
 | | Count | Where |
@@ -23,6 +39,7 @@ Every content page has the same shape: **what exists today**, then how AI change
 
 ```
 SCHEMA.md            the agent contract: conventions, frontmatter, tags, sections, honesty rules
+AGENTS.md            instructions every agent reads first: the public boundary, commit checklist
 README.md            this file
 sources.yaml         canonical source registry (id, title, org, url, kind, published, retrieved)
 index.md             generated catalog of every page with a one-line summary
@@ -79,11 +96,21 @@ The build was commissioned without answers to five scoping questions, so these d
 
 | Decision | Default | How to reverse |
 |---|---|---|
-| Repository visibility | public | `gh repo edit rjanardan/llmwiki --visibility private` |
+| Repository visibility | public | `gh repo edit <owner>/llmwiki --visibility private` |
 | First release scope | 13 workflows, 45 pages | add or remove files in `pages/`; rebuild index |
 | Citation strictness | per-page `sources[]`; inline footnotes on numbers and contested claims | add footnotes page by page, or run a stricter pass |
 | OKF shape | three-layer wiki + OKF frontmatter and typed relations, not full v0.3 conformance | see "Future OKF export" |
 | Repo tooling | index builder, linter, search script included | delete `scripts/`; `index.md` still works |
+
+## Publishing as a website (GitHub Pages)
+
+Pages serves files straight from the repository, so the public boundary above applies to the site exactly as it applies to the repo. Before exposing it:
+
+- Run the leak scan: `python3 scripts/lint.py` must be clean, and `git log --format='%an <%ae>'` should contain no address you would not publish.
+- Check `raw/articles/` and `git history` (not just the working tree): a removed file still exists in history and in caches.
+- Keep the private term list on the editing machine, outside the repo.
+
+Copyright note on `raw/`: those captures are third-party text (vendor pages, news articles, survey announcements) kept for provenance. Publishing the repository as a site redistributes them. The safer public configuration is to keep only the metadata in `sources.yaml`, with `raw/articles/` removed from the published tree; decide that before enabling Pages, because removal after the fact does not undo the redistribution.
 
 ## Future OKF export
 

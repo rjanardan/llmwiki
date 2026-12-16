@@ -11,6 +11,8 @@ Checks:
   E7 every relations target resolves to a file
   E8 page listed in index.md
   E9 page has at least 2 outgoing links (wikilink or relation)
+  E11 local-path/credential pattern in any tracked text file; E12 term from the optional private
+       denylist at ~/.config/llmwiki/private-terms.txt (outside the repo)
   W1 page > 200 lines; W2 zero wikilinks; W3 stale updated date (>90 days); W4 raw sha mismatch
 """
 import os, re, sys, hashlib, datetime
@@ -34,6 +36,54 @@ def load_source_ids():
             ids.add(m.group(1))
     return ids
 
+
+
+LEAK_PATTERNS = [
+    (r"/home/[A-Za-z0-9_.-]+", "absolute local path"),  # leak-scan:ignore
+    (r"/Users/[A-Za-z0-9_.-]+", "absolute local path"),  # leak-scan:ignore
+    (r"\.hermes/", "local cache path"),  # leak-scan:ignore
+    (r"file:///", "local file URL"),  # leak-scan:ignore
+    (r"[A-Za-z0-9._%+-]+@gmail\.com", "personal email address"),
+    (r"-----BEGIN [A-Z ]*PRIVATE KEY-----", "private key"),
+    (r"\bgh[pousr]_[A-Za-z0-9]{20,}", "GitHub token"),
+    (r"\bgithub_pat_[A-Za-z0-9_]{20,}", "GitHub token"),
+    (r"\bAKIA[0-9A-Z]{16}\b", "AWS access key id"),
+]
+TEXT_EXT = (".md", ".yaml", ".yml", ".json", ".py", ".txt")
+PRIVATE_TERMS_FILE = os.path.expanduser("~/.config/llmwiki/private-terms.txt")
+
+
+def load_private_terms():
+    """Optional denylist, one term per line, kept OUTSIDE the repository."""
+    if not os.path.exists(PRIVATE_TERMS_FILE):
+        return []
+    return [l.strip() for l in open(PRIVATE_TERMS_FILE, encoding="utf-8") if l.strip() and not l.startswith("#")]
+
+
+def leak_scan(errors):
+    """E11 local-path / credential patterns, E12 private terms (never from the repo)."""
+    terms = load_private_terms()
+    for base, dirs, files in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if d not in (".git", "__pycache__", ".obsidian")]
+        for fn in files:
+            if not fn.endswith(TEXT_EXT):
+                continue
+            path = os.path.join(base, fn)
+            rel = os.path.relpath(path, ROOT)
+            try:
+                lines = open(path, encoding="utf-8", errors="ignore").read().split("\n")
+            except OSError:
+                continue
+            for i, line in enumerate(lines, 1):
+                if "leak-scan:ignore" in line:
+                    continue
+                for pat, what in LEAK_PATTERNS:
+                    if re.search(pat, line):
+                        errors.append(f"E11 {rel}:{i}: {what} matches leak pattern ({pat})")
+                for term in terms:
+                    if re.search(r"(?i)(?<![A-Za-z0-9])" + re.escape(term) + r"(?![A-Za-z0-9])", line):
+                        errors.append(f"E12 {rel}:{i}: private term from the local denylist found")
+    return len(terms)
 
 def main():
     errors, warnings = [], []
@@ -120,7 +170,8 @@ def main():
         if sha and hashlib.sha256(m.group(2).strip().encode()).hexdigest() != sha.group(1):
             warnings.append(f"W4 raw/articles/{fn}: sha256 mismatch (raw source was edited)")
 
-    print(f"pages: {len(pages)}  sources: {len(ok_sources)}  errors: {len(errors)}  warnings: {len(warnings)}")
+    n_terms = leak_scan(errors)
+    print(f"pages: {len(pages)}  sources: {len(ok_sources)}  private terms checked: {n_terms}  errors: {len(errors)}  warnings: {len(warnings)}")
     for e in errors: print("ERROR  ", e)
     for w in warnings: print("warn   ", w)
     return 1 if errors else 0

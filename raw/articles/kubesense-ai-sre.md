@@ -4,7 +4,7 @@ source_url: https://www.kubesense.ai/blog/best-ai-sre-tool-for-kubernetes/
 title: "Best AI SRE Tool for Kubernetes: EKS, GKE and AKS Compared"
 org: "Kubesense"
 ingested: 2026-12-16
-sha256: 2b8e668c33a21d2b57054368ad57a0a39d6683b21a235004e48210d1e1898a2d
+sha256: 98842c82e2ad6c036e79e3426a486932edac4a555f4738bd3f73ccbcdb854993
 ---
 [![left-arrow](https://www.kubesense.ai/images/left-arrow.svg)Blog](https://www.kubesense.ai/blog/)
 
@@ -103,8 +103,4 @@ AWS DevOps Agent
 
 Gemini Cloud Assist investigations
 
-──────── [TRUNCATED] ────────
-Showing 5,235 chars (head) + 1,716 chars (tail) of 15,440 total clean characters.
-Full text saved to: /home/jana/.hermes/cache/web/www.kubesense.ai-e4e71f746d.md
-To read the omitted middle: read_file path="/home/jana/.hermes/cache/web/www.kubesense.ai-e4e71f746d.md" offset=54 limit=200  (the file is the complete page; raise/lower offset to page through it).
-─────────────────────────────
+[capture note] Truncated capture: the head and tail of the source page only. Middle content not retained. Read the source URL above for the full page.

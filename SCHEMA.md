@@ -109,6 +109,17 @@ Outlook pages replace 1-6 with: corpus summary, forecast table with confidence, 
 - If a URL returned a paywall or was only read as a snippet, say so in the source registry entry, not in a footnote nobody reads.
 - No credential, no customer name, no private incident detail. Public sources only.
 
+## Public boundary (binding, see AGENTS.md)
+
+This repository is public and is published as a website. The maintainer's private notes (Obsidian vault, CVs, work documents, conversations) may inform **which topics are covered and how they are framed**, and never appear in a page, a source, a citation, a commit message or a capture.
+
+- A private note is not a source: never cite, quote or paraphrase it. Every claim resolves to a public URL in `sources.yaml`.
+- Never write about the maintainer: no name, employer, city, career history, job search, salary, or an "about" page.
+- Never write about a named employer's internal projects, customers, incidents, metrics or documents.
+- Never commit local paths, hostnames, credentials, tokens, `.env` contents or tool output that carries them. Web captures are scrubbed of local-path footers before commit.
+- Test before saving a sentence: could a stranger with only the cited URLs have written it? If not, it is not ready.
+- `scripts/lint.py` scans tracked text for local-path and credential patterns and, when `~/.config/llmwiki/private-terms.txt` exists on the editing machine (never in this repo), for a private term list.
+
 ## Page thresholds
 
 - Create a page when a subject appears in two or more sources, or is the subject of one primary source and connects to two existing pages.

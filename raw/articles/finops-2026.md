@@ -4,7 +4,7 @@ source_url: https://www.linuxfoundation.org/press/state-of-finops-survey-ai-valu
 title: "State of FinOps Survey: AI Value and Skills Top Priorities as FinOps Matures Across Technology Value"
 org: "FinOps Foundation / Linux Foundation"
 ingested: 2026-12-16
-sha256: 7098db687df4ef49ec9bdb0d71557dbdfac59e34b844fe8c94731b4313c190b4
+sha256: a4ade3dd5c43568c27fc2ff859f0b76e32d9434a945794241590fa022a08e363
 ---
 6 MIN READ
 
@@ -52,8 +52,4 @@ The Linux Foundation is the world’s leading home for collaboration on open sou
 
 _The Linux Foundation has registered trademarks and uses trademarks. For a list of trademarks of the Linux Foundation, please see its trademark usage page: [linuxfoundation.org/trademark-usage](https://www.linuxfoundation.org/trademark-usage?hsLang=en). Linux is a registered trademark of Linus Torvalds._
 
-──────── [TRUNCATED] ────────
-Showing 4,372 chars (head) + 990 chars (tail) of 10,773 total clean characters.
-Full text saved to: /home/jana/.hermes/cache/web/www.linuxfoundation.org-1f357b7d29.md
-To read the omitted middle: read_file path="/home/jana/.hermes/cache/web/www.linuxfoundation.org-1f357b7d29.md" offset=33 limit=200  (the file is the complete page; raise/lower offset to page through it).
-─────────────────────────────
+[capture note] Truncated capture: the head and tail of the source page only. Middle content not retained. Read the source URL above for the full page.

@@ -4,7 +4,7 @@ source_url: https://kubernetes.io/blog/2026/06/24/wg-device-management-spotlight
 title: "Spotlight on WG Device Management"
 org: "Kubernetes"
 ingested: 2026-12-16
-sha256: fef7b1c1ad18e5008a6401adec862a194b9828eee3e4e6255bd3b8232427e31f
+sha256: 8c4ce7c82f3b91f56c98a3ca67316b122d4c54f359bae5fb58bd60698f3de335
 ---
 # Spotlight on WG Device Management
 
@@ -56,8 +56,4 @@ This is a mirror of the [original article](https://www.kubernetes.dev/blog/2026/
 
 Last modified July 27, 2026 at 8:54 PM PST: [Repoint DRA links after docs reorganization (b4811b23fd)](https://github.com/kubernetes/website/commit/b4811b23fdc1a199b0d9754edf90579aa93b45de)
 
-──────── [TRUNCATED] ────────
-Showing 4,432 chars (head) + 1,386 chars (tail) of 24,314 total clean characters.
-Full text saved to: /home/jana/.hermes/cache/web/kubernetes.io-1924dfdef8.md
-To read the omitted middle: read_file path="/home/jana/.hermes/cache/web/kubernetes.io-1924dfdef8.md" offset=30 limit=200  (the file is the complete page; raise/lower offset to page through it).
-─────────────────────────────
+[capture note] Truncated capture: the head and tail of the source page only. Middle content not retained. Read the source URL above for the full page.

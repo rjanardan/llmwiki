@@ -4,7 +4,7 @@ source_url: https://opentelemetry.io/blog/2026/genai-observability/
 title: "Inside the LLM Call: GenAI Observability with OpenTelemetry"
 org: "OpenTelemetry"
 ingested: 2026-12-16
-sha256: 524d52dd2c098f1bd0d6f1341fb1928e84ccf90841edc7f4458985130d42ed30
+sha256: 606341e168206f383be0006cf9d4a992154c8c951837f43cf7426e6e428e1ad4
 ---
 # Inside the LLM Call: GenAI Observability with OpenTelemetry
 
@@ -156,8 +156,4 @@ discussions.
 
 Last modified September 14, 2026: [Refresh link cache (#11719) (793adca89)](https://github.com/open-telemetry/opentelemetry.io/commit/793adca89568db7c77dae3b0499ce61a0b9321ca)
 
-──────── [TRUNCATED] ────────
-Showing 5,216 chars (head) + 1,704 chars (tail) of 7,284 total clean characters.
-Full text saved to: /home/jana/.hermes/cache/web/opentelemetry.io-ad5041ab62.md
-To read the omitted middle: read_file path="/home/jana/.hermes/cache/web/opentelemetry.io-ad5041ab62.md" offset=111 limit=200  (the file is the complete page; raise/lower offset to page through it).
-─────────────────────────────
+[capture note] Truncated capture: the head and tail of the source page only. Middle content not retained. Read the source URL above for the full page.

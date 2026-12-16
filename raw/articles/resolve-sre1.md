@@ -4,7 +4,7 @@ source_url: https://siliconangle.com/2026/11/19/resolve-ais-sre-1-model-finds-ro
 title: "Resolve AI's SRE-1 model finds root causes of production alerts as AI agents go on call"
 org: "SiliconANGLE"
 ingested: 2026-12-16
-sha256: 0e75a4f4c4006c69f38bcedbf6481287921860070aa9ef512e451aaa1d2634a2
+sha256: d36f6bdc2aeda01deff03028071ae64155aa0497ef13b21fb83341803e2c5ff3
 ---
 UPDATED 18:11 EST / NOVEMBER 19 2026
 
@@ -72,8 +72,4 @@ AI \- BY [DUNCAN RILEY](https://siliconangle.com/author/duncanriley/) . 8 HOURS 
 
 INFRA \- BY [SLOANE KALI FAYE](https://siliconangle.com/author/sloanekalifaye/) . 9 HOURS AGO
 
-──────── [TRUNCATED] ────────
-Showing 4,306 chars (head) + 1,298 chars (tail) of 15,228 total clean characters.
-Full text saved to: /home/jana/.hermes/cache/web/siliconangle.com-d876324c8c.md
-To read the omitted middle: read_file path="/home/jana/.hermes/cache/web/siliconangle.com-d876324c8c.md" offset=41 limit=200  (the file is the complete page; raise/lower offset to page through it).
-─────────────────────────────
+[capture note] Truncated capture: the head and tail of the source page only. Middle content not retained. Read the source URL above for the full page.

@@ -4,7 +4,7 @@ source_url: https://www.traversal.com/blog/traversal-series-b-120-million-ai-sre
 title: "We've Raised $120M to Close the Outer Loop of the SDLC with a Superintelligent AI SRE"
 org: "Traversal"
 ingested: 2026-12-16
-sha256: dc6088670ca008c2b65e7d01f282cb6482e6d339d9e159106c0d25a87cb4abed
+sha256: 7c4d4b3dca5908cf9f2ea7e2985b6db09acc60ce8c304857aba58599da438e83
 ---
 # We’ve Raised $120M to Close the Outer Loop of the SDLC with a Superintelligent AI SRE
 
@@ -90,8 +90,4 @@ Incident Management
 
 Traversal
 
-──────── [TRUNCATED] ────────
-Showing 4,297 chars (head) + 1,484 chars (tail) of 12,396 total clean characters.
-Full text saved to: /home/jana/.hermes/cache/web/www.traversal.com-24f37106e8.md
-To read the omitted middle: read_file path="/home/jana/.hermes/cache/web/www.traversal.com-24f37106e8.md" offset=43 limit=200  (the file is the complete page; raise/lower offset to page through it).
-─────────────────────────────
+[capture note] Truncated capture: the head and tail of the source page only. Middle content not retained. Read the source URL above for the full page.

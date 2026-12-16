@@ -18,7 +18,7 @@ How to build a new domain edition of the `llmwiki` pattern: Karpathy's three-lay
 LLM wiki with OKF v0.3-style typed pages, typed edges and a canonical source registry,
 so the repo can be exported as a Google OKF knowledge bundle later without rewriting.
 
-Reference implementation: `/home/jana/github/llmwiki` (platform engineering edition,
+Reference implementation: `~/github/llmwiki` (public repo; see its README) (platform engineering edition,
 13 workflows / 45 pages / 40 sources). Reuse `scripts/build_index.py`,
 `scripts/lint.py`, `scripts/search.py` and `SCHEMA.md` from there verbatim; adapt the
 tag taxonomy and the domain spine.
@@ -35,11 +35,62 @@ about generating a whole new domain repo in one sitting.
 
 ## Ask first, default second
 
-Five scope decisions change the build and cost little to ask: repo visibility, first
-release page count, citation strictness (per-page sources vs footnote per claim), how
-OKF-conformant day one, repo tooling yes/no. Ask in ONE clarify call with recommended
-options. If it times out or is skipped, proceed on the defaults and record them in a
-README table ("Decisions taken by default") so each is reversible in one commit.
+Five scope decisions change the build and cost little to ask: repo visibility, whether it
+will be served as a website (GitHub Pages), first release page count, citation strictness
+(per-page sources vs footnote per claim), how OKF-conformant day one, repo tooling yes/no.
+Ask in ONE clarify call with recommended options. If it times out or is skipped, proceed on
+the defaults and record them in a README table ("Decisions taken by default") so each is
+reversible in one commit.
+
+## Public boundary (assume the repo is public from commit one)
+
+A wiki that might be published is a published wiki: git history, `raw/`, `log.md` and
+commit messages are as readable as `pages/`. Write these rules into the repo itself so any
+agent that later enhances it inherits them: a `## Public boundary` section in `SCHEMA.md`,
+a root `AGENTS.md` (agents read that file first), a README section, and a linter check.
+
+What is never published:
+
+1. **The maintainer's life** — name, email, city, family, health, finances, job search,
+   interviews, salary, career history. Never write a page about the maintainer, no author
+   page, no acknowledgement naming them.
+2. **Employment** — employer name, org chart, internal projects, products, customers,
+   incidents, metrics, internal URLs, document names, code names.
+3. **Private notes** — Obsidian vault, journals, emails, chats, CVs, drafts. These may
+   choose *which public topics* to cover and how to frame them; they are never a source,
+   never quoted, never footnoted, never paraphrased into a citable claim.
+4. **Machine leakage** — local absolute paths, hostnames, credentials, tokens, `.env`
+   contents. Web-capture footers from extractors routinely carry local cache paths: strip
+   everything from the truncation marker onward and recompute the raw file's sha256.
+5. **Third-party private data** — customer names not public in the source, private
+   messages, anything under an NDA.
+
+Test to apply to every sentence: could a stranger with only the cited URLs have written
+it? If not, it is not ready. When a fact exists only in private context, the correct
+output is "not found in public sources as of <date>".
+
+Mechanical enforcement, all three tiers:
+
+- **Lint (E11)** — regex scan of every tracked text file for `/home/<user>`, `/Users/<user>`,
+  `.hermes/`, `file:///`, personal email domains, private-key headers, GitHub and AWS token  <!-- leak-scan:ignore -->
+  prefixes. Inline waiver `leak-scan:ignore` for lines that document the patterns; the
+  linter's own pattern table carries the waiver.
+- **Lint (E12)** — an optional denylist at `~/.config/llmwiki/private-terms.txt` (one term
+  per line, case-insensitive, word-boundary) kept **outside** the repo and never committed.
+  Create it on the editing machine with the user's name, city, employers and private
+  project names; the linter reports any hit as an error. Prove it works: copy the repo to
+  scratch, add a scratch line containing a listed term, run lint with `HOME=<fake home>`
+  and confirm E12 fires.
+- **Delivery** — also genericize identifiers in the repo itself: vendored skill paths
+  (`~/github/llmwiki`, not `/home/<user>/...`), `<owner>/<repo>` instead of the real
+  handle, and check `git log --format='%an <%ae>'` before pushing (the author email is
+  public; flag it to the user, since rewriting history to change it is their call).
+
+If the wiki will be served as a site: GitHub Pages serves the repository as-is. Flag the
+`raw/` captures — they are third-party article text, and republishing them is a
+redistribution the user may not want; the safe public configuration is `sources.yaml`
+metadata only. Raise it before Pages is enabled, because removing files later does not
+undo a redistribution or clear caches.
 
 ## Repository anatomy
 
@@ -152,13 +203,13 @@ drift.
 
 ## GitHub delivery
 
-- `gh auth status` first; repo is created under the user's account (`rjanardan`) with
-  HTTPS remotes (`gh repo create rjanardan/<name> --public --source . --remote origin --push`).
+- `gh auth status` first; repo is created under the owner's own account with
+  HTTPS remotes (`gh repo create <owner>/<name> --public --source . --remote origin --push`).
 - Commit in one or two logical commits (skeleton+pages, then tooling/docs) or one honest
   commit; never fabricate a clean split after the fact.
 - Default branch `main`; the CI workflow runs the index rebuild (must be no-diff) and lint.
 - Verify after push: `gh repo view --json url,visibility,defaultBranchRef` and
-  `gh run list -R rjanardan/<name> -L 1`.
+  `gh run list -R <owner>/<name> -L 1`.
 
 ## Verification before reporting
 

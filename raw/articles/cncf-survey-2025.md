@@ -4,7 +4,7 @@ source_url: https://www.cncf.io/announcements/2026/01/20/kubernetes-established-
 title: "Kubernetes Established as the De Facto 'Operating System' for AI as Production Use Hits 82% in 2025 (CNCF Annual Cloud Native Survey)"
 org: "CNCF"
 ingested: 2026-12-16
-sha256: 9d5789a685e0e6105464f57c421e6871d6118d9e888b3af31616917c1b4bd3d6
+sha256: 4294f5e48b597855c4e9e4ad56be266d87bfe69df11e2274bd8b89790c3d5668
 ---
 _New CNCF Annual Cloud Native Survey reveals near-universal adoption of Kubernetes_
 
@@ -59,8 +59,4 @@ The Linux Foundation
 
 [pr@cncf.io](mailto:pr@cncf.io)
 
-──────── [TRUNCATED] ────────
-Showing 4,337 chars (head) + 994 chars (tail) of 9,247 total clean characters.
-Full text saved to: /home/jana/.hermes/cache/web/www.cncf.io-07c3eb0c99.md
-To read the omitted middle: read_file path="/home/jana/.hermes/cache/web/www.cncf.io-07c3eb0c99.md" offset=36 limit=200  (the file is the complete page; raise/lower offset to page through it).
-─────────────────────────────
+[capture note] Truncated capture: the head and tail of the source page only. Middle content not retained. Read the source URL above for the full page.

@@ -26,3 +26,11 @@
 - README with usage, ingest procedure, honesty rules, defaulted decisions, OKF export path
 - `skills/llm-wiki-generator/SKILL.md` for building another domain the same way
 - `ci/github-workflow-lint.yml` is the CI definition (rebuild index, fail on stale index, lint). It lives outside `.github/` because the gh token used for the first push lacked the `workflow` scope; copy it to `.github/workflows/lint.yml` to enable on GitHub.
+
+## [2026-12-16] update | Public boundary enforced before GitHub Pages publication
+- Added `AGENTS.md` (rules every agent reads first), a `## Public boundary` section in `SCHEMA.md`, and a README section on what is never published
+- Rule: private material (Obsidian vault, CVs, work documents, conversations) may choose which public topics are covered and never appears as source, quote, citation or paraphrase; every claim resolves to a public URL
+- `scripts/lint.py`: E11 leak scan (local paths, personal email domains, private-key headers, token prefixes) over every tracked text file; E12 optional private-term denylist read from `~/.config/llmwiki/private-terms.txt`, outside the repository
+- Privacy scrub of `raw/articles/`: 11 captures carried extractor footers with local cache paths; footers removed, a neutral capture note left in place, sha256 recomputed for each
+- Genericized repository-local identifiers: LICENSE holder is `llmwiki contributors`; vendored skill uses `~/github/llmwiki` and `<owner>/<repo>`
+- Verified the scanners on a scratch copy (a planted name and a planted local path each raised errors); corpus lint clean with 16 private terms checked

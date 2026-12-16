@@ -4,7 +4,7 @@ source_url: https://backstage.io/docs/ai/mcp-actions/
 title: "MCP Actions Backend"
 org: "Backstage (CNCF)"
 ingested: 2026-12-16
-sha256: f1bc83c9788f3d1298789b3c8090f77866c2892621a3a7a19d2274dd2de87677
+sha256: a9deebf58fcda0b4f3dbc75b95d2e911ae0a273a12b83630c2fe7154106d1040
 ---
 # MCP Actions Backend
 
@@ -210,8 +210,4 @@ auth:
 
 4. **New Frontend System requirement**: OAuth authentication requires the [new frontend system](https://backstage.io/docs/frontend-system/architecture/index). If you are using the old frontend system, [migrate to the new frontend system](https://backstage.io/docs/frontend-system/architecture/index) to use OAuth authentication. If migration is not possible, use [static tokens](https://backstage.io/docs/ai/mcp-actions/#external-access-with-static-tokens) as a fallback.
 
-──────── [TRUNCATED] ────────
-Showing 4,403 chars (head) + 1,493 chars (tail) of 20,401 total clean characters.
-Full text saved to: /home/jana/.hermes/cache/web/backstage.io-2844b091af.md
-To read the omitted middle: read_file path="/home/jana/.hermes/cache/web/backstage.io-2844b091af.md" offset=147 limit=200  (the file is the complete page; raise/lower offset to page through it).
-─────────────────────────────
+[capture note] Truncated capture: the head and tail of the source page only. Middle content not retained. Read the source URL above for the full page.

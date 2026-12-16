@@ -4,7 +4,7 @@ source_url: https://www.datadoghq.com/newsroom/press-releases/datadog-launches-b
 title: "Datadog Launches Bits AI SRE Agent to Resolve Incidents Faster"
 org: "Datadog"
 ingested: 2026-12-16
-sha256: 4cfac4c47b8e12ecaadf2de9271522c1fecf99696206d8ecc7f20287468cbd8b
+sha256: 3118965e57068ad691b2965fec4ed82a8ebee43675deff53637714215adb0a04
 ---
 [Back to announcements](https://www.datadoghq.com/newsroom/press-releases/)
 
@@ -45,8 +45,4 @@ Published by Datadog, Inc.
 
 This press release may include certain “forward-looking statements” within the meaning of Section 27A of the Securities Act of 1933, as amended, or the Securities Act, and Section 21E of the Securities Exchange Act of 1934, as amended including statements on the benefits of new products and features. These forward-looking statements reflect our current views about our plans, intentions, expectations, strategies and prospects, which are based on the information currently available to us and on assumptions we have made. Actual results may differ materially from those described in the forward-looking statements and are subject to a variety of assumptions, uncertainties, risks and factors that are beyond our control, including those risks detailed under the caption “Risk Factors” and elsewhere in our Securities and Exchange Commission filings and reports, including the Quarterly Report on Form 10-Q filed with the Securities and Exchange Commission on November 7, 2025, as well as future filings and reports by us. Except as required by law, we undertake no duty or obligation to update any forward-looking statements contained in this release as a result of new information, future events, changes in expectations or otherwise.
 
-──────── [TRUNCATED] ────────
-Showing 4,421 chars (head) + 1,269 chars (tail) of 6,656 total clean characters.
-Full text saved to: /home/jana/.hermes/cache/web/www.datadoghq.com-612150bcfa.md
-To read the omitted middle: read_file path="/home/jana/.hermes/cache/web/www.datadoghq.com-612150bcfa.md" offset=32 limit=200  (the file is the complete page; raise/lower offset to page through it).
-─────────────────────────────
+[capture note] Truncated capture: the head and tail of the source page only. Middle content not retained. Read the source URL above for the full page.

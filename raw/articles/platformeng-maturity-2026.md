@@ -4,7 +4,7 @@ source_url: https://platformengineering.org/blog/platform-engineering-maturity-i
 title: "Platform engineering maturity in 2026: What the data tells us"
 org: "platformengineering.org (State of Platform Engineering Vol. 4)"
 ingested: 2026-12-16
-sha256: 6311d2cfaa9bc71d3d657810ff368c3b6231e57cb8ca6c8f42f1545a17cef502
+sha256: cdd986a4554d966385498ddaf17fcb70b3b5bc68a2ca9e578e3cbd19bf211033
 ---
 ![](https://framerusercontent.com/images/9PiFnOKYEacwKwdQQBYJqQ0eQ1U.jpg?width=320&height=180)
 
@@ -140,8 +140,4 @@ Feb 25, 2027\
 \
 Get ticket](https://platformengineering.org/events)
 
-──────── [TRUNCATED] ────────
-Showing 4,253 chars (head) + 1,496 chars (tail) of 22,514 total clean characters.
-Full text saved to: /home/jana/.hermes/cache/web/platformengineering.org-57c33678aa.md
-To read the omitted middle: read_file path="/home/jana/.hermes/cache/web/platformengineering.org-57c33678aa.md" offset=57 limit=200  (the file is the complete page; raise/lower offset to page through it).
-─────────────────────────────
+[capture note] Truncated capture: the head and tail of the source page only. Middle content not retained. Read the source URL above for the full page.
