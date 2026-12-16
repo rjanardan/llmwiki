@@ -53,3 +53,8 @@
 - Visibility changed to private; GitHub Pages unpublished the site for a private repository on this plan (public URL returned 404 immediately after the change)
 - Pages source configuration (branch main, /docs) retained; flipping the repository back to public re-exposes the site from the same source
 - README updated to say the site link is inactive while private
+
+## [2026-12-16] update | Repository made public again; Pages re-enabled
+- Visibility: private → public (review period ended after browser access requested)
+- Making the repository private had removed the Pages site (API returned 404, public URL 404); re-enabled with source branch main, path /docs
+- Site rebuilt and verified at https://rjanardan.github.io/llmwiki/
