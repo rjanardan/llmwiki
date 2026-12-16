@@ -4,6 +4,8 @@ permalink: /about/
 ---
 
 
+**Read the wiki as a website: https://rjanardan.github.io/llmwiki/**
+
 A Karpathy-style **LLM Wiki**: a git repository of interlinked markdown pages that an LLM agent builds and maintains, sitting between you and the raw sources. Read it in Obsidian, GitHub, or any editor. Cross-references are already there; contradictions are flagged; the synthesis reflects every source ingested.
 
 The pattern comes from Andrej Karpathy's [LLM Wiki gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). The format borrows the load-bearing conventions of Google's [Open Knowledge Format v0.3](https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md) so the same files can later be exported as a knowledge bundle without rewriting them.
@@ -109,13 +111,18 @@ The build was commissioned without answers to five scoping questions, so these d
 
 ## Publishing as a website (GitHub Pages)
 
-Pages serves files straight from the repository, so the public boundary above applies to the site exactly as it applies to the repo. Before exposing it:
+Live at **https://rjanardan.github.io/llmwiki/** (Pages source: branch `main`, folder `/docs`). GitHub Pages runs Jekyll, which turns any `.md` with YAML front matter into `.html`; wikilinks are not supported by Jekyll, so the site is built from a converted copy.
 
-- Run the leak scan: `python3 scripts/lint.py` must be clean, and `git log --format='%an <%ae>'` should contain no address you would not publish.
-- Check `raw/articles/` and `git history` (not just the working tree): a removed file still exists in history and in caches.
-- Keep the private term list on the editing machine, outside the repo.
+```bash
+python3 scripts/build_pages.py    # writes docs/ from pages/, index.md, README.md, SCHEMA.md, AGENTS.md
+```
 
-Copyright note on `raw/`: those captures are third-party text (vendor pages, news articles, survey announcements) kept for provenance. Publishing the repository as a site redistributes them. The safer public configuration is to keep only the metadata in `sources.yaml`, with `raw/articles/` removed from the published tree; decide that before enabling Pages, because removal after the fact does not undo the redistribution.
+- `docs/` holds the published Markdown with `[[slug]]` converted to relative links (Jekyll's `jekyll-relative-links` turns them into `.html`), plus `_config.yml` (minima theme, nav = About / Schema / Agents). Never edit `docs/` by hand; rebuild it after changing any page, then commit and push.
+- The wiki source keeps `[[wikilinks]]` for Obsidian; `docs/` is the web rendering of the same content.
+- `raw/`, `scripts/`, `skills/` and `sources.yaml` are not copied into `docs/`, so they are not served by the site — they remain in the public repository, so the boundary rules and the copyright note below still apply to them.
+- Before a release: `python3 scripts/lint.py` clean, no personal detail in new text, and the private term list up to date on the editing machine.
+
+Copyright note on `raw/`: those captures are third-party text (vendor pages, news articles, survey announcements) kept for provenance for readers of the repository. The site does not serve them; the repository still contains them.
 
 ## Future OKF export
 

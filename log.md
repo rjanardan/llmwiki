@@ -41,3 +41,10 @@
 - Schema: type `Leadership` added to `directories` and section contract; tag taxonomy extended with strategy, governance, budget, org-design, sourcing, risk, transformation, sovereignty, roi, briefing
 - Public boundary check: leadership pages cite only frameworks, surveys and named public vendors; the briefing page is industry-level with no CV, interview or personal framing (recorded in `AGENTS.md` and `SCHEMA.md`)
 - Rebuilt index: 58 pages, 47 sources, 446 edges; lint clean with 16 private terms checked
+
+## [2026-12-16] update | GitHub Pages site published from docs/
+- Live: https://rjanardan.github.io/llmwiki/ (Pages source: main branch, /docs folder)
+- `scripts/build_pages.py`: copies pages/, index.md, README.md, SCHEMA.md and AGENTS.md into `docs/`, converts [[slug]] to relative Markdown links, strips the duplicated H1, writes `_config.yml` (minima theme, header nav = About / Schema / Agents); jekyll-relative-links renders the links as .html
+- `raw/`, `scripts/`, `skills/` and `sources.yaml` are not published on the site (still in the public repo)
+- Verified: index 200 with 116 page links; incident-response, leadership-briefing and leadership-executive-reporting pages 200; wikilinks fully converted (no literal `[[`); footnotes rendered
+- README and AGENTS.md updated with the site URL and the rebuild step

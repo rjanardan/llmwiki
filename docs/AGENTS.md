@@ -44,6 +44,10 @@ The linter fails on local-path and credential patterns in tracked markdown. It a
 - Do not hand-edit `index.md` or `graph.json`; they are generated.
 - A page that has gone stale is revised in place with `updated` bumped; a corrected forecast is kept with its outcome ("Outlook retrospective"), never deleted.
 
+## The published site
+
+The website (https://rjanardan.github.io/llmwiki/) is generated from `docs/`, which is built by `scripts/build_pages.py` from `pages/`, `index.md`, `README.md`, `SCHEMA.md` and `AGENTS.md` (wikilinks converted to relative links; `raw/`, `scripts/`, `skills/`, `sources.yaml` excluded). After editing any page, run `python3 scripts/build_pages.py` and commit `docs/` with the change; do not edit `docs/` by hand.
+
 ## If you are publishing a site (GitHub Pages)
 
 Pages serves the repository as-is. Before enabling it: confirm `README.md`, `SCHEMA.md`, `log.md`, `raw/articles/` and the git history contain nothing from the list above; check commit authors' email addresses; remember that deleting a file later does not remove it from history or from caches. When in doubt, do not publish the folder to a static site generator — link to the GitHub view instead.
