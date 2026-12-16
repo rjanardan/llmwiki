@@ -19,7 +19,6 @@ relations:
     target: /pages/workflows/provision-a-new-service.md
 ---
 
-# Observability onboarding for a service
 
 > Getting a new service to emit the right metrics, logs, traces and SLOs, with ownership and cost agreed up front.
 

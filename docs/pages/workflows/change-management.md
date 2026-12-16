@@ -19,7 +19,6 @@ relations:
     target: /pages/workflows/application-lifecycle.md
 ---
 
-# Change management through GitOps
 
 > Every production change proposed as a reviewable diff, promoted across environments, with evidence of who approved what.
 

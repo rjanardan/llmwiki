@@ -19,7 +19,6 @@ relations:
     target: /pages/workflows/platform-upgrade.md
 ---
 
-# Infrastructure as code
 
 > Declarative definitions of cloud and on-premises infrastructure, applied through versioned plans.
 

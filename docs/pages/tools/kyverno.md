@@ -17,7 +17,6 @@ relations:
     target: /pages/capabilities/golden-path.md
 ---
 
-# Kyverno
 
 > Policy engine for Kubernetes: admission validation, mutation and generation policies written as YAML.
 

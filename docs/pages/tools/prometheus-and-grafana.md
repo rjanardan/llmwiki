@@ -15,7 +15,6 @@ relations:
     target: /pages/workflows/observability-onboarding.md
 ---
 
-# Prometheus and Grafana
 
 > The default open-source metrics stack: Prometheus for collection and querying, Grafana for dashboards and alerting.
 

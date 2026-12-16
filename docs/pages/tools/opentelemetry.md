@@ -17,7 +17,6 @@ relations:
     target: /pages/workflows/ai-workload-onboarding.md
 ---
 
-# OpenTelemetry
 
 > Vendor-neutral instrumentation standard for traces, metrics, logs and now GenAI spans and metrics.
 

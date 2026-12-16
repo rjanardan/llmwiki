@@ -21,7 +21,6 @@ relations:
     target: /pages/leadership/leadership-executive-reporting.md
 ---
 
-# Leadership briefing: questions and answers for platform engineering directors
 
 > Twenty-two questions a director of platform engineering is asked, with short answers, evidence and the page that goes deeper.
 

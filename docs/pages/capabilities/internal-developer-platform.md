@@ -19,7 +19,6 @@ relations:
     target: /pages/workflows/provision-a-new-service.md
 ---
 
-# Internal developer platform
 
 > The product surface developers use to discover, create and operate services: catalog, templates, portals, scorecards.
 

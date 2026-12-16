@@ -17,7 +17,6 @@ relations:
     target: /pages/tools/terraform.md
 ---
 
-# Crossplane
 
 > Cloud infrastructure expressed as Kubernetes custom resources and reconciled by a controller.
 

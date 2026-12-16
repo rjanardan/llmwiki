@@ -17,7 +17,6 @@ relations:
     target: /pages/workflows/incident-response.md
 ---
 
-# PagerDuty
 
 > Incident response and on-call platform that has extended AIOps features into agent-assisted triage.
 

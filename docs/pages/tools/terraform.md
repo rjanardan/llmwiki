@@ -17,7 +17,6 @@ relations:
     target: /pages/tools/crossplane.md
 ---
 
-# Terraform
 
 > Declarative infrastructure as code with plan and apply, and its community fork OpenTofu.
 

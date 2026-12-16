@@ -19,7 +19,6 @@ relations:
     target: /pages/leadership/leadership-org-design-and-skills.md
 ---
 
-# AI strategy for the platform function
 
 > Where agents belong in a platform organisation, what to fund first, and the governance that has to exist before scale.
 

@@ -19,7 +19,6 @@ relations:
     target: /pages/leadership/leadership-multi-cloud.md
 ---
 
-# Vendor strategy and build versus buy
 
 > Deciding what the platform owns, what it buys, and what it rents — with lock-in, exit cost and contract terms as first-class criteria.
 

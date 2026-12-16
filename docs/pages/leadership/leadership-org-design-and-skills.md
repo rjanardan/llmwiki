@@ -17,7 +17,6 @@ relations:
     target: /pages/leadership/leadership-ai-strategy.md
 ---
 
-# Organisation design, roles and skills
 
 > Platform team shape, the roles a director must staff, and what AI changes about skills and headcount.
 

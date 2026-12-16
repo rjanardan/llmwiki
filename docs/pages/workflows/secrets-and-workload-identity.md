@@ -19,7 +19,6 @@ relations:
     target: /pages/workflows/provision-a-new-service.md
 ---
 
-# Secrets and workload identity
 
 > How workloads get credentials, how long those credentials live, and how agent identities fit the same model.
 

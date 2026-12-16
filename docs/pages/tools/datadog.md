@@ -17,7 +17,6 @@ relations:
     target: /pages/capabilities/aiops.md
 ---
 
-# Datadog
 
 > Observability platform whose Bits AI SRE agent investigates alerts using telemetry, architecture and organisational context.
 

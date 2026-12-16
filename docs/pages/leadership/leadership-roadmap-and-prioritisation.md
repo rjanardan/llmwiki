@@ -19,7 +19,6 @@ relations:
     target: /pages/workflows/application-lifecycle.md
 ---
 
-# Roadmap and prioritisation
 
 > Choosing what the platform builds next: intake, weighted criteria, capacity split and saying no to named customers.
 

@@ -21,7 +21,6 @@ relations:
     target: /pages/workflows/platform-upgrade.md
 ---
 
-# Outlook: platform engineering with AI, January to April 2027
 
 > A cross-workflow forecast for the next quarter, with the evidence behind each call, confidence, and the signals that would falsify it.
 

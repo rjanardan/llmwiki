@@ -17,7 +17,6 @@ relations:
     target: /pages/workflows/application-lifecycle.md
 ---
 
-# Backup, restore and disaster recovery
 
 > Defining recovery time and recovery point objectives, proving restores work, and rehearsing the plan.
 

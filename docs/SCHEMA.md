@@ -2,8 +2,6 @@
 title: "Wiki schema and conventions"
 ---
 
-# Wiki schema and conventions
-
 
 This file is the contract an agent follows when maintaining this wiki. It is the analogue of `CLAUDE.md` / `AGENTS.md` in Karpathy's pattern, with one addition from Google's Open Knowledge Format (OKF): typed pages and typed edges, so the same files can later be exported as a knowledge bundle without re-reading them.
 

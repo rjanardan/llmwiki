@@ -17,7 +17,6 @@ relations:
     target: /pages/tools/kubernetes.md
 ---
 
-# Capacity planning and demand forecasting
 
 > Deciding how much compute to buy or reserve, where it sits, and how it is allocated across tenants and accelerators.
 

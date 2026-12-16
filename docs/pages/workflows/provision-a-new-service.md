@@ -21,7 +21,6 @@ relations:
     target: /pages/workflows/application-lifecycle.md
 ---
 
-# Provision a new service
 
 > A developer declares a new service and gets repo, pipeline, runtime, namespace, catalog entry, dashboards and on-call in one step.
 

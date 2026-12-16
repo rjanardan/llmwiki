@@ -19,7 +19,6 @@ relations:
     target: /pages/capabilities/aiops.md
 ---
 
-# Google Cloud
 
 > Hyperscaler whose Gemini Cloud Assist brings an AI operations agent to Google Kubernetes Engine; also the origin of SRE practice.
 

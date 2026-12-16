@@ -19,7 +19,6 @@ relations:
     target: /pages/leadership/leadership-operating-model.md
 ---
 
-# Budgeting and unit economics
 
 > How to fund a platform and prove its value: cost pools, allocation, unit costs and the numbers a director is asked for.
 

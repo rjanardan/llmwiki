@@ -21,7 +21,6 @@ relations:
     target: /pages/workflows/platform-upgrade.md
 ---
 
-# Cluster provisioning (day 0)
 
 > Creating Kubernetes clusters and their baseline: identity, networking, nodes, policy, add-ons, and the record that proves it.
 

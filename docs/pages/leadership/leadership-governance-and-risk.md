@@ -19,7 +19,6 @@ relations:
     target: /pages/leadership/leadership-ai-strategy.md
 ---
 
-# Governance, risk and audit
 
 > The control set a director owns: change governance, policy-as-code, access, data protection, third-party and AI risk.
 

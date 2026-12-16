@@ -24,6 +24,10 @@ theme: minima
 plugins:
   - jekyll-relative-links
   - jekyll-titles-from-headings
+header_pages:
+  - about.md
+  - SCHEMA.md
+  - AGENTS.md
 relative_links:
   enabled: true
   collections: false
@@ -75,6 +79,7 @@ def main():
     for p in pages:
         src = os.path.join(ROOT, p["_path"])
         raw = open(src, encoding="utf-8").read()
+        raw = re.sub(r"(\n# .*?\n)", "\n", raw, count=1)   # title comes from front matter
         dst = os.path.join(OUT, p["_path"])
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         open(dst, "w", encoding="utf-8").write(convert(raw, p["_path"]))
@@ -82,13 +87,14 @@ def main():
     # catalog as the home page, with a pointer to the about page
     idx = open(os.path.join(ROOT, "index.md"), encoding="utf-8").read()
     idx = idx.replace("> Last built:", "> [About this wiki](about.md) · [Rules and conventions](SCHEMA.md) · Last built:", 1)
+    idx = re.sub(r"^# .*?\n", "", idx, count=1)
     fm = '---\ntitle: "LLM Wiki — Platform Engineering"\n---\n\n'
     open(os.path.join(OUT, "index.md"), "w", encoding="utf-8").write(fm + convert(idx, "index.md"))
 
     # README as the about page
     readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
     readme = re.sub(r"^# .*?\n", "", readme, count=1)
-    about_fm = '---\ntitle: "About this wiki"\npermalink: /about/\n---\n\n# About this wiki\n\n'
+    about_fm = '---\ntitle: "About this wiki"\npermalink: /about/\n---\n\n'
     open(os.path.join(OUT, "about.md"), "w", encoding="utf-8").write(about_fm + convert(readme, "about.md"))
 
     # conventions visible on the site
@@ -96,7 +102,7 @@ def main():
         txt = open(os.path.join(ROOT, fn), encoding="utf-8").read()
         txt = re.sub(r"^# .*?\n", "", txt, count=1)
         open(os.path.join(OUT, fn), "w", encoding="utf-8").write(
-            '---\ntitle: "%s"\n---\n\n# %s\n\n' % (title, title) + convert(txt, fn))
+            '---\ntitle: "%s"\n---\n\n' % (title,) + convert(txt, fn))
 
     open(os.path.join(OUT, "_config.yml"), "w", encoding="utf-8").write(CONFIG)
     n = sum(len(f) for _, _, f in os.walk(OUT))

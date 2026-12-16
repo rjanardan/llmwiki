@@ -19,7 +19,6 @@ relations:
     target: /pages/capabilities/site-reliability-engineering.md
 ---
 
-# AIOps and agentic operations
 
 > Using machine learning and LLM agents to detect, correlate, diagnose and (cautiously) remediate operational problems.
 

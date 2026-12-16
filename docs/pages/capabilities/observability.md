@@ -19,7 +19,6 @@ relations:
     target: /pages/tools/datadog.md
 ---
 
-# Observability
 
 > Metrics, logs, traces and profiles wired so that questions about production can be answered with evidence.
 

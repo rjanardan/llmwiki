@@ -17,7 +17,6 @@ relations:
     target: /pages/workflows/secrets-and-workload-identity.md
 ---
 
-# HashiCorp
 
 > Infrastructure-as-code and secrets vendor (Terraform, Vault), now part of IBM.
 

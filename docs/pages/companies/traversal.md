@@ -17,7 +17,6 @@ relations:
     target: /pages/workflows/incident-response.md
 ---
 
-# Traversal
 
 > AI SRE startup that raised a USD 120 million Series B at a USD 1 billion valuation in December 2026.
 

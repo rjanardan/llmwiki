@@ -17,7 +17,6 @@ relations:
     target: /pages/capabilities/golden-path.md
 ---
 
-# Backstage
 
 > Open-source developer portal from CNCF with a software catalog, scaffolder, plugins and an MCP actions backend.
 

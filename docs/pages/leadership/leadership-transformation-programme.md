@@ -19,7 +19,6 @@ relations:
     target: /pages/workflows/platform-upgrade.md
 ---
 
-# Platform transformation programme
 
 > Turning platform engineering from an idea into a funded programme: sequencing, first wins, migration waves and change resistance.
 

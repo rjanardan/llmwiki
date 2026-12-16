@@ -19,7 +19,6 @@ relations:
     target: /pages/capabilities/kubernetes-platform.md
 ---
 
-# GitOps
 
 > Git as the source of truth for desired state, with a controller reconciling the cluster towards it.
 

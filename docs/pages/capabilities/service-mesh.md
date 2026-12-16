@@ -15,7 +15,6 @@ relations:
     target: /pages/capabilities/kubernetes-platform.md
 ---
 
-# Service mesh
 
 > A data plane and control plane that provide mutual TLS, traffic policy, retries and telemetry between services.
 

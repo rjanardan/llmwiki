@@ -19,7 +19,6 @@ relations:
     target: /pages/capabilities/aiops.md
 ---
 
-# Amazon Web Services (AWS)
 
 > Hyperscaler that shipped AWS DevOps Agent to general availability in March 2026 for incident investigation across AWS, multicloud and on-prem.
 

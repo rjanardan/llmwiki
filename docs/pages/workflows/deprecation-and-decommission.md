@@ -17,7 +17,6 @@ relations:
     target: /pages/workflows/application-lifecycle.md
 ---
 
-# Deprecation and decommission
 
 > Retiring a service, a cluster or a platform capability: removing traffic, data, credentials, cost and the catalog record.
 

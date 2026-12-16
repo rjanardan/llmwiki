@@ -17,7 +17,6 @@ relations:
     target: /pages/capabilities/golden-path.md
 ---
 
-# Port
 
 > Commercial internal developer portal: catalog, self-service actions, scorecards and agent integrations.
 

@@ -15,7 +15,6 @@ relations:
     target: /pages/tools/kubernetes.md
 ---
 
-# Red Hat
 
 > Enterprise Kubernetes and platform vendor (OpenShift) that bundles AI platform capabilities with the distribution.
 

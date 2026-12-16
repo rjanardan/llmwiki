@@ -2,8 +2,6 @@
 title: "Instructions for agents"
 ---
 
-# Instructions for agents
-
 
 This repository is **public** and is published as a website through GitHub Pages. Everything in it — pages, sources, raw captures, logs, commit messages, git history — is readable by anyone, forever. Read `SCHEMA.md` before changing anything: it holds the page contract, the tag taxonomy, the edge vocabulary, the ingest procedure and the honesty rules. This file adds the boundary rules that apply on top of it.
 

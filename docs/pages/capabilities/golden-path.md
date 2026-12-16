@@ -19,7 +19,6 @@ relations:
     target: /pages/tools/argocd.md
 ---
 
-# Golden path (paved road)
 
 > The supported way to build and run a service: templates, defaults and guardrails that make the compliant option the easy one.
 

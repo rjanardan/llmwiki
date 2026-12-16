@@ -17,7 +17,6 @@ relations:
     target: /pages/capabilities/aiops.md
 ---
 
-# Site reliability engineering (SRE)
 
 > Applying software engineering to operations: service level objectives, error budgets, toil reduction and blameless review.
 

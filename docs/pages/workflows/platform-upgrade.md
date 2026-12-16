@@ -21,7 +21,6 @@ relations:
     target: /pages/capabilities/observability.md
 ---
 
-# Platform upgrade: versions, nodes and hardware refresh
 
 > Keeping Kubernetes versions, node images, add-ons and underlying hardware current without breaking tenants.
 

@@ -15,7 +15,6 @@ relations:
     target: /pages/tools/kyverno.md
 ---
 
-# HashiCorp Vault
 
 > Secrets management and identity-based credential brokering, including dynamic database credentials and key management.
 

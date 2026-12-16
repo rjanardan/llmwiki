@@ -19,7 +19,6 @@ relations:
     target: /pages/leadership/leadership-budgeting-and-unit-economics.md
 ---
 
-# Multi-cloud, sovereignty and exit cost
 
 > Why multi-cloud is chosen, what it actually costs, and the regulatory pressures that push decisions in both directions.
 

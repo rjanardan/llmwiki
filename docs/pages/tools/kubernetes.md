@@ -17,7 +17,6 @@ relations:
     target: /pages/tools/crossplane.md
 ---
 
-# Kubernetes
 
 > The container orchestration platform and its API surface, including Dynamic Resource Allocation for accelerators.
 

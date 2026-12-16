@@ -4,6 +4,10 @@ theme: minima
 plugins:
   - jekyll-relative-links
   - jekyll-titles-from-headings
+header_pages:
+  - about.md
+  - SCHEMA.md
+  - AGENTS.md
 relative_links:
   enabled: true
   collections: false

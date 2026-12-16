@@ -21,7 +21,6 @@ relations:
     target: /pages/workflows/capacity-planning.md
 ---
 
-# AI workload onboarding (models and GPUs on the platform)
 
 > Putting inference services, training jobs and GPU-backed workloads through the same platform path as any other service.
 

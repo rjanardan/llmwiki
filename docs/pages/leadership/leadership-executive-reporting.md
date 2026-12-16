@@ -19,7 +19,6 @@ relations:
     target: /pages/workflows/observability-onboarding.md
 ---
 
-# Executive reporting and KPIs
 
 > The small set of measures and the narrative that tells a board or executive committee whether the platform is working.
 

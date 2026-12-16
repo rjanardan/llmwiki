@@ -19,7 +19,6 @@ relations:
     target: /pages/workflows/incident-response.md
 ---
 
-# Sourcing, outsourcing and managed services
 
 > When to use managed services, staff augmentation or an outsourced operations partner, and the control points that make it safe.
 

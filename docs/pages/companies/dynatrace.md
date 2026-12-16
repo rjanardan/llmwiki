@@ -17,7 +17,6 @@ relations:
     target: /pages/capabilities/observability.md
 ---
 
-# Dynatrace
 
 > Observability vendor with a long-running causal AI engine (Davis) and a newer agent layer on top of it.
 

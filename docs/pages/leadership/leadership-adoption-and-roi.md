@@ -19,7 +19,6 @@ relations:
     target: /pages/leadership/leadership-roadmap-and-prioritisation.md
 ---
 
-# Adoption and return on investment
 
 > Getting product teams to use the platform, measuring the return honestly, and knowing when the platform is the wrong answer.
 

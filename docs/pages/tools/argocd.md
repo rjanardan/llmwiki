@@ -17,7 +17,6 @@ relations:
     target: /pages/workflows/application-lifecycle.md
 ---
 
-# Argo CD
 
 > GitOps continuous delivery controller for Kubernetes, with Kargo adding environment promotion and freight.
 

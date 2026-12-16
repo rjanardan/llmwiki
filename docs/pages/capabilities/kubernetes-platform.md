@@ -19,7 +19,6 @@ relations:
     target: /pages/workflows/ai-workload-onboarding.md
 ---
 
-# Kubernetes platform
 
 > Kubernetes as the substrate for application and AI platforms: control plane, scheduling, policy, identity and device management.
 

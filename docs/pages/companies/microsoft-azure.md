@@ -19,7 +19,6 @@ relations:
     target: /pages/capabilities/aiops.md
 ---
 
-# Microsoft Azure
 
 > Hyperscaler shipping Azure SRE Agent for AKS and contributing OpenTelemetry GenAI observability work.
 

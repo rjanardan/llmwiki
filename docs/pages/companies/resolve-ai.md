@@ -17,7 +17,6 @@ relations:
     target: /pages/workflows/incident-response.md
 ---
 
-# Resolve AI
 
 > AI SRE startup that launched a 27-billion-parameter incident model (SRE-1) and a Primary On-call agent service.
 

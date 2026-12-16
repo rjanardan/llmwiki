@@ -15,7 +15,6 @@ relations:
     target: /pages/workflows/capacity-planning.md
 ---
 
-# FinOps
 
 > The practice of making technology spend visible, attributable and optimised, now extended to AI and data-centre costs.
 

@@ -21,7 +21,6 @@ relations:
     target: /pages/workflows/change-management.md
 ---
 
-# Incident response
 
 > Detect, page, triage, mitigate, communicate, review: the on-call loop and where agents are being placed in it.
 

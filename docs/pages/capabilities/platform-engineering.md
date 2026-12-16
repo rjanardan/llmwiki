@@ -19,7 +19,6 @@ relations:
     target: /pages/companies/port.md
 ---
 
-# Platform engineering
 
 > The discipline of building and running an internal product that development teams use to deliver software.
 

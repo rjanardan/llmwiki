@@ -19,7 +19,6 @@ relations:
     target: /pages/leadership/leadership-budgeting-and-unit-economics.md
 ---
 
-# Platform operating model
 
 > How the platform function is organised to serve its customers: funding, intake, service tiers, ownership and decision rights.
 

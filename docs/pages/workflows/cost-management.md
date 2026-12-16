@@ -17,7 +17,6 @@ relations:
     target: /pages/workflows/provision-a-new-service.md
 ---
 
-# Cost management (FinOps) for cloud and AI
 
 > Allocating, forecasting and reducing spend across cloud, SaaS, licensing, data centre and AI tokens.
 

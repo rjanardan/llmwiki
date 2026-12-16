@@ -21,7 +21,6 @@ relations:
     target: /pages/workflows/deprecation-and-decommission.md
 ---
 
-# Application lifecycle: build, release, operate, retire
 
 > The states a service passes through, who owns it at each, and the evidence required to move between them.
 
